@@ -1,7 +1,7 @@
 """Notícias para devs: front page do Hacker News + top artigos do DEV."""
 import export
 
-OUTPUT_FILE = "news_reports.json"
+OUTPUT_FILE = "news_report.json"
 HN_URL = "https://hn.algolia.com/api/v1/search"
 DEVTO_URL = "https://dev.to/api/articles"
 

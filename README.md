@@ -8,7 +8,7 @@ Coleta automática de 4 temas para devs e renderização em uma página estátic
 |---|---|---|
 | Projetos JS | GitHub Search API | `output/javascript_report.json` |
 | Projetos Python | GitHub Search API | `output/python_report.json` |
-| Developer News | Hacker News (Algolia) + DEV | `output/news_reports.json` |
+| Developer News | Hacker News (Algolia) + DEV | `output/news_report.json` |
 | Developer Resources | GitHub Search API | `output/resources_report.json` |
 
 Site publicado: https://liberstack.github.io/scraper-hub/
