@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:10:52Z",
+  "generated_at": "2026-12-20T20:36:27Z",
   "source": "GitHub Search API",
   "count": 30,
   "query": "language:javascript created:>=2026-11-20 stars:>=10",
@@ -19,7 +19,7 @@
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 8673,
+      "stars": 8675,
       "forks": 834,
       "language": "JavaScript",
       "topics": [
@@ -36,7 +36,7 @@
       "name": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 8310,
+      "stars": 8325,
       "forks": 564,
       "language": "JavaScript",
       "topics": [
@@ -53,7 +53,7 @@
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 6544,
+      "stars": 6548,
       "forks": 943,
       "language": "JavaScript",
       "topics": [
@@ -70,12 +70,12 @@
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 5313,
-      "forks": 787,
+      "stars": 5328,
+      "forks": 790,
       "language": "JavaScript",
       "topics": [],
       "created_at": "2026-12-15T16:09:30Z",
-      "updated_at": "2026-12-20T20:06:45Z"
+      "updated_at": "2026-12-20T20:17:03Z"
     },
     {
       "name": "xikhar/papercraft",
@@ -103,7 +103,7 @@
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": 2382,
+      "stars": 2384,
       "forks": 287,
       "language": "JavaScript",
       "topics": [],
@@ -114,7 +114,7 @@
       "name": "Aditya1404Sal/wasmdroid",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
       "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
-      "stars": 2226,
+      "stars": 2227,
       "forks": 259,
       "language": "JavaScript",
       "topics": [
@@ -131,7 +131,7 @@
       "name": "scrolltide/ai-studio-skill",
       "url": "https://github.com/scrolltide/ai-studio-skill",
       "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-      "stars": 1689,
+      "stars": 1691,
       "forks": 188,
       "language": "JavaScript",
       "topics": [
@@ -182,7 +182,7 @@
       "name": "Minglink/Antigravity-jailbreak",
       "url": "https://github.com/Minglink/Antigravity-jailbreak",
       "description": "无限N代反重力破甲 v3.5.1 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 看门狗自愈 + 可回滚可升级。下载见 Releases",
-      "stars": 1268,
+      "stars": 1269,
       "forks": 282,
       "language": "JavaScript",
       "topics": [
@@ -216,7 +216,7 @@
       "name": "SamG-Coder/ProcThreeTree",
       "url": "https://github.com/SamG-Coder/ProcThreeTree",
       "description": "",
-      "stars": 998,
+      "stars": 999,
       "forks": 153,
       "language": "JavaScript",
       "topics": [],
@@ -227,7 +227,7 @@
       "name": "blotato/contentskills",
       "url": "https://github.com/blotato/contentskills",
       "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
-      "stars": 969,
+      "stars": 970,
       "forks": 243,
       "language": "JavaScript",
       "topics": [
@@ -261,7 +261,7 @@
       "name": "lovisdotio/cloud-lab",
       "url": "https://github.com/lovisdotio/cloud-lab",
       "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-      "stars": 954,
+      "stars": 955,
       "forks": 99,
       "language": "JavaScript",
       "topics": [],
@@ -351,7 +351,7 @@
       "name": "flowith-ai/awesome-gpt-6.3-astra",
       "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
       "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-      "stars": 846,
+      "stars": 847,
       "forks": 92,
       "language": "JavaScript",
       "topics": [
@@ -385,7 +385,7 @@
       "name": "vovanphuc/HarmoChrono",
       "url": "https://github.com/vovanphuc/HarmoChrono",
       "description": "Reduce background noise, separate vocals from music, and use a voice sample to keep or mute one speaker in real time. Runs locally on CPU or in the browser with WebGPU or WebAssembly.",
-      "stars": 771,
+      "stars": 772,
       "forks": 132,
       "language": "JavaScript",
       "topics": [
@@ -436,7 +436,7 @@
       "name": "hg552/magpie-armor",
       "url": "https://github.com/hg552/magpie-armor",
       "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-      "stars": 683,
+      "stars": 686,
       "forks": 156,
       "language": "JavaScript",
       "topics": [
