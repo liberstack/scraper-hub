@@ -161,8 +161,7 @@
       { id: "javascript", label: "Projetos JS", file: "output/javascript_report.json", kind: "repo" },
       { id: "python", label: "Projetos Python", file: "output/python_report.json", kind: "repo" },
       { id: "news", label: "Developer News", file: "output/news_report.json", kind: "news" },
-      { id: "resources", label: "Developer Resources", file: "output/resources_report.json", kind: "repo" },
-      { id: "certificates", label: "Certificados", file: "output/certificates_report.json", kind: "repo" }
+      { id: "resources", label: "Developer Resources", file: "output/resources_report.json", kind: "resource" }
     ];
 
     const data = {};
@@ -230,6 +229,22 @@
       ]);
     }
 
+    function renderResource(item) {
+      const parts = [
+        item.provider || "",
+        item.stars != null ? "★ " + item.stars : "",
+        item.updated_at ? "atualizado em " + fmtDate(item.updated_at) : "",
+        item.online === false ? "não respondeu na última checagem" : ""
+      ].filter(Boolean);
+
+      return el("article", {}, [
+        el("h2", {}, [titleLink(item.name, item.url)]),
+        item.description ? el("p", { textContent: item.description }) : "",
+        el("div", { className: "meta", textContent: parts.join(" | ") }),
+        tagList([item.category, item.source].filter(Boolean))
+      ]);
+    }
+
     function renderNews(item) {
       const parts = [
         item.source,
@@ -253,7 +268,7 @@
     }
 
     function searchable(item) {
-      return [item.name, item.title, item.description, item.language, item.author]
+      return [item.name, item.title, item.description, item.language, item.author, item.provider, item.category]
         .concat(item.topics || [], item.tags || [])
         .filter(Boolean)
         .join(" ")
@@ -298,7 +313,7 @@
         return;
       }
 
-      const draw = source.kind === "news" ? renderNews : renderRepo;
+      const draw = { news: renderNews, resource: renderResource, repo: renderRepo }[source.kind];
       items.forEach(function (item) { $list.append(draw(item)); });
     }
 

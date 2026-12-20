@@ -1,6 +1,6 @@
 # Scraper Hub
 
-Coleta automática de 5 temas para devs e renderização em uma página estática. O pipeline roda a cada 12 horas no GitHub Actions, grava os resultados em JSON e o `index.html` lê esses arquivos.
+Coleta automática de 4 temas para devs e renderização em uma página estática. O pipeline roda a cada 12 horas no GitHub Actions, grava os resultados em JSON e o `index.html` lê esses arquivos.
 
 **Temas coletados**
 
@@ -9,8 +9,7 @@ Coleta automática de 5 temas para devs e renderização em uma página estátic
 | Projetos JS | GitHub Search API | `output/javascript_report.json` |
 | Projetos Python | GitHub Search API | `output/python_report.json` |
 | Developer News | Feeds RSS/Atom de sites selecionados + Hacker News filtrado | `output/news_report.json` |
-| Developer Resources | GitHub Search API | `output/resources_report.json` |
-| Certificados | GitHub Search API | `output/certificates_report.json` |
+| Developer Resources | Lista curada de sites oficiais, acadêmicos e cursos gratuitos + repositórios escolhidos | `output/resources_report.json` |
 
 Site publicado: https://liberstack.github.io/scraper-hub/
 
@@ -25,9 +24,8 @@ scraper-hub/
 ├── scripts/
 │   ├── config.json             # limites, queries e timeouts
 │   ├── export.py               # helpers compartilhados (config, HTTP, gravação)
-│   ├── main.py                 # orquestra os 5 scrapers
+│   ├── main.py                 # orquestra os 4 scrapers
 │   ├── requirements.txt
-│   ├── scraper_certificates.py
 │   ├── scraper_javascript.py
 │   ├── scraper_news.py
 │   ├── scraper_python.py
@@ -39,10 +37,10 @@ scraper-hub/
 ## Como funciona
 
 1. O workflow `Pipeline` dispara a cada 12 horas (00:00 e 12:00 UTC) ou manualmente.
-2. `scripts/main.py` roda os 5 scrapers em sequência.
+2. `scripts/main.py` roda os 4 scrapers em sequência.
 3. Cada scraper grava seu JSON em `output/`.
 4. O workflow commita `output/` de volta no repositório, só se algo mudou.
-5. O `index.html` faz `fetch` dos 5 JSONs e mostra tudo em abas, com filtro de texto.
+5. O `index.html` faz `fetch` dos 4 JSONs e mostra tudo em abas, com filtro de texto.
 
 Se um scraper falhar, os outros continuam e o JSON antigo dele é mantido. Um relatório vazio nunca sobrescreve um existente.
 
@@ -65,7 +63,7 @@ Depois abra http://localhost:8000.
 
 ### Token do GitHub (opcional)
 
-Sem token, a GitHub Search API limita a 10 buscas por minuto (o pipeline faz 11, então a última pode falhar sem token). Para rodar local com limite maior:
+Sem token, a GitHub Search API limita a 10 buscas por minuto e a API de repositórios a 60 requisições por hora. Para rodar local com limite maior:
 
 ```bash
 export GITHUB_TOKEN=seu_token
@@ -82,8 +80,7 @@ Tudo fica em `scripts/config.json`:
 |---|---|
 | `javascript` / `python` | janela em dias, mínimo de estrelas e quantidade de itens |
 | `news` | lista de `feeds`, idade máxima das notícias, itens por feed e filtro do Hacker News |
-| `resources` | lista de queries, itens por query e limite total |
-| `certificates` | lista de queries, itens por query e limite total |
+| `resources` | categorias, lista de `sites` e lista de `repos` curados |
 | `github.delay_seconds` | pausa entre buscas, para respeitar o rate limit |
 | `timeout` | timeout das requisições, em segundos |
 
@@ -96,6 +93,16 @@ O News não aceita qualquer link. Só entram posts dos sites listados em `news.f
 - **Desligar o Hacker News**: `"enabled": false`.
 
 Se um feed falhar (bloqueio, URL mudou), os outros continuam e o erro aparece no log do Actions e no campo `errors` do `news_report.json`.
+
+### Curadoria do Developer Resources
+
+O Resources não faz busca por ranking. Só entra o que está listado em `resources.sites` e `resources.repos`, agrupado em três categorias: documentação oficial, acadêmico e cursos e livros gratuitos.
+
+- **Adicionar um site**: inclua `{ "name": "Nome", "url": "https://site.com", "category": "docs", "provider": "Quem mantém", "description": "Uma linha" }` em `resources.sites`. A `category` é uma das chaves de `resources.categories`.
+- **Adicionar um repositório**: inclua `{ "repo": "dono/nome", "category": "courses", "description": "Uma linha" }` em `resources.repos`. Estrelas e data de atualização vêm da API.
+- **Remover**: apague a entrada.
+
+A cada run o scraper abre cada site para ver se está no ar. Quem não responde continua na lista, marcado como "não respondeu na última checagem", e o aviso vai para o campo `errors` do `resources_report.json`. Sites que só bloqueiam robô (403/429) contam como no ar.
 
 ## Deploy
 
