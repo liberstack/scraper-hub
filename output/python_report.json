@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:05:14Z",
+  "generated_at": "2026-12-20T19:11:54Z",
   "source": "GitHub Search API",
   "count": 30,
   "query": "language:python created:>=2026-11-20 stars:>=10",
@@ -8,7 +8,7 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 35762,
+      "stars": 35769,
       "forks": 6092,
       "language": "Python",
       "topics": [
@@ -25,7 +25,7 @@
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 10979,
+      "stars": 10982,
       "forks": 806,
       "language": "Python",
       "topics": [
@@ -59,7 +59,7 @@
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 6221,
+      "stars": 6222,
       "forks": 321,
       "language": "Python",
       "topics": [
@@ -76,7 +76,7 @@
       "name": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
       "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "stars": 5836,
+      "stars": 5837,
       "forks": 484,
       "language": "Python",
       "topics": [],
@@ -193,7 +193,7 @@
       "name": "ThreatDefence/agentic-attack-detections",
       "url": "https://github.com/ThreatDefence/agentic-attack-detections",
       "description": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
-      "stars": 2357,
+      "stars": 2358,
       "forks": 395,
       "language": "Python",
       "topics": [
@@ -210,7 +210,7 @@
       "name": "codeWithNitish01/OpenUltron",
       "url": "https://github.com/codeWithNitish01/OpenUltron",
       "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-      "stars": 2260,
+      "stars": 2265,
       "forks": 361,
       "language": "Python",
       "topics": [
@@ -221,13 +221,13 @@
         "nemotron"
       ],
       "created_at": "2026-11-28T06:10:41Z",
-      "updated_at": "2026-12-20T11:12:41Z"
+      "updated_at": "2026-12-20T19:11:31Z"
     },
     {
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-      "stars": 2258,
+      "stars": 2260,
       "forks": 192,
       "language": "Python",
       "topics": [
@@ -266,7 +266,7 @@
       "name": "emberian/swarmholler",
       "url": "https://github.com/emberian/swarmholler",
       "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "stars": 1903,
+      "stars": 1904,
       "forks": 206,
       "language": "Python",
       "topics": [],
@@ -338,7 +338,7 @@
       "name": "sybil-solutions/skill-distill",
       "url": "https://github.com/sybil-solutions/skill-distill",
       "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
-      "stars": 1593,
+      "stars": 1594,
       "forks": 163,
       "language": "Python",
       "topics": [],
@@ -377,13 +377,13 @@
         "machine-learning"
       ],
       "created_at": "2026-11-26T23:13:51Z",
-      "updated_at": "2026-12-20T19:01:13Z"
+      "updated_at": "2026-12-20T19:05:37Z"
     },
     {
       "name": "TiElixir/blender-anything",
       "url": "https://github.com/TiElixir/blender-anything",
       "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 1525,
+      "stars": 1527,
       "forks": 111,
       "language": "Python",
       "topics": [
@@ -417,7 +417,7 @@
       "name": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "stars": 1466,
+      "stars": 1467,
       "forks": 268,
       "language": "Python",
       "topics": [],

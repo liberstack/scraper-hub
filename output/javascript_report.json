@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:05:11Z",
+  "generated_at": "2026-12-20T19:11:52Z",
   "source": "GitHub Search API",
   "count": 30,
   "query": "language:javascript created:>=2026-11-20 stars:>=10",
@@ -19,7 +19,7 @@
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 8670,
+      "stars": 8671,
       "forks": 834,
       "language": "JavaScript",
       "topics": [
@@ -36,8 +36,8 @@
       "name": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 8298,
-      "forks": 561,
+      "stars": 8299,
+      "forks": 562,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -70,7 +70,7 @@
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 5275,
+      "stars": 5280,
       "forks": 784,
       "language": "JavaScript",
       "topics": [],
@@ -92,7 +92,7 @@
       "name": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
-      "stars": 3312,
+      "stars": 3313,
       "forks": 253,
       "language": "JavaScript",
       "topics": [],
@@ -182,7 +182,7 @@
       "name": "Minglink/Antigravity-jailbreak",
       "url": "https://github.com/Minglink/Antigravity-jailbreak",
       "description": "无限N代反重力破甲 v3.5.1 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 看门狗自愈 + 可回滚可升级。下载见 Releases",
-      "stars": 1266,
+      "stars": 1268,
       "forks": 281,
       "language": "JavaScript",
       "topics": [
@@ -238,7 +238,7 @@
         "codex"
       ],
       "created_at": "2026-11-21T17:15:13Z",
-      "updated_at": "2026-12-20T18:05:58Z"
+      "updated_at": "2026-12-20T19:11:45Z"
     },
     {
       "name": "lumtekvn/lumreels",
@@ -436,7 +436,7 @@
       "name": "hg552/magpie-armor",
       "url": "https://github.com/hg552/magpie-armor",
       "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-      "stars": 680,
+      "stars": 681,
       "forks": 155,
       "language": "JavaScript",
       "topics": [
@@ -454,7 +454,7 @@
       "url": "https://github.com/jd-opensource/AnyDive",
       "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
       "stars": 670,
-      "forks": 59,
+      "forks": 60,
       "language": "JavaScript",
       "topics": [],
       "created_at": "2026-12-17T05:47:05Z",

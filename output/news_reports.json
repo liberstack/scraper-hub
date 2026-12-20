@@ -1,6 +1,812 @@
 {
-  "generated_at": null,
+  "generated_at": "2026-12-20T19:11:55Z",
   "source": "Hacker News (Algolia) + DEV",
-  "count": 0,
-  "items": []
+  "count": 60,
+  "items": [
+    {
+      "title": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+      "discussion_url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+      "source": "DEV",
+      "score": 26,
+      "comments": 4,
+      "author": "Hemapriya Kanagala",
+      "published_at": "2026-12-20T18:26:35Z",
+      "tags": [
+        "discuss",
+        "community",
+        "watercooler",
+        "pets"
+      ]
+    },
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "discussion_url": "https://news.ycombinator.com/item?id=50979897",
+      "source": "Hacker News",
+      "score": 57,
+      "comments": 16,
+      "author": "anigbrowl",
+      "published_at": "2026-12-20T18:22:56Z",
+      "tags": []
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "discussion_url": "https://news.ycombinator.com/item?id=50979750",
+      "source": "Hacker News",
+      "score": 15,
+      "comments": 0,
+      "author": "todsacerdoti",
+      "published_at": "2026-12-20T18:11:16Z",
+      "tags": []
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50979538",
+      "source": "Hacker News",
+      "score": 15,
+      "comments": 0,
+      "author": "kordlessagain",
+      "published_at": "2026-12-20T17:54:24Z",
+      "tags": []
+    },
+    {
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=50979374",
+      "source": "Hacker News",
+      "score": 7,
+      "comments": 1,
+      "author": "indigodaddy",
+      "published_at": "2026-12-20T17:41:43Z",
+      "tags": []
+    },
+    {
+      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+      "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+      "discussion_url": "https://news.ycombinator.com/item?id=50979301",
+      "source": "Hacker News",
+      "score": 58,
+      "comments": 31,
+      "author": "vinyl7",
+      "published_at": "2026-12-20T17:35:58Z",
+      "tags": []
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50978800",
+      "source": "Hacker News",
+      "score": 69,
+      "comments": 33,
+      "author": "giuliomagnifico",
+      "published_at": "2026-12-20T16:57:50Z",
+      "tags": []
+    },
+    {
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50978627",
+      "source": "Hacker News",
+      "score": 511,
+      "comments": 474,
+      "author": "aghuang",
+      "published_at": "2026-12-20T16:41:00Z",
+      "tags": []
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "discussion_url": "https://news.ycombinator.com/item?id=50977830",
+      "source": "Hacker News",
+      "score": 49,
+      "comments": 18,
+      "author": "wallflower",
+      "published_at": "2026-12-20T15:23:44Z",
+      "tags": []
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "discussion_url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News",
+      "score": 66,
+      "comments": 110,
+      "author": "csomar",
+      "published_at": "2026-12-20T15:06:01Z",
+      "tags": []
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "discussion_url": "https://news.ycombinator.com/item?id=50977377",
+      "source": "Hacker News",
+      "score": 82,
+      "comments": 5,
+      "author": "JiachengMiao25",
+      "published_at": "2026-12-20T14:40:15Z",
+      "tags": []
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "discussion_url": "https://news.ycombinator.com/item?id=50977135",
+      "source": "Hacker News",
+      "score": 84,
+      "comments": 169,
+      "author": "Mahdiii",
+      "published_at": "2026-12-20T14:12:38Z",
+      "tags": []
+    },
+    {
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "discussion_url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "source": "DEV",
+      "score": 64,
+      "comments": 7,
+      "author": "EffessDev",
+      "published_at": "2026-12-20T13:51:21Z",
+      "tags": [
+        "ai",
+        "productivity",
+        "programming",
+        "opensource"
+      ]
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+      "source": "Hacker News",
+      "score": 1167,
+      "comments": 474,
+      "author": "ashbreaker",
+      "published_at": "2026-12-20T12:37:23Z",
+      "tags": []
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "discussion_url": "https://news.ycombinator.com/item?id=50975635",
+      "source": "Hacker News",
+      "score": 468,
+      "comments": 263,
+      "author": "ferfumarma",
+      "published_at": "2026-12-20T11:13:15Z",
+      "tags": []
+    },
+    {
+      "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
+      "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+      "discussion_url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+      "source": "DEV",
+      "score": 46,
+      "comments": 60,
+      "author": "Akhouri Anmol Kumar",
+      "published_at": "2026-12-20T10:39:02Z",
+      "tags": [
+        "discuss",
+        "buildinpublic",
+        "showdev",
+        "programming"
+      ]
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50975293",
+      "source": "Hacker News",
+      "score": 152,
+      "comments": 24,
+      "author": "qwertox",
+      "published_at": "2026-12-20T10:20:00Z",
+      "tags": []
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "discussion_url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "Hacker News",
+      "score": 330,
+      "comments": 158,
+      "author": "johndamaia",
+      "published_at": "2026-12-20T09:50:06Z",
+      "tags": []
+    },
+    {
+      "title": "5 tools that helped me stop reaching for my phone between builds",
+      "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+      "discussion_url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+      "source": "DEV",
+      "score": 27,
+      "comments": 8,
+      "author": "James Anderson",
+      "published_at": "2026-12-20T09:22:29Z",
+      "tags": [
+        "productivity",
+        "mentalhealth",
+        "career",
+        "discuss"
+      ]
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "discussion_url": "https://news.ycombinator.com/item?id=50974454",
+      "source": "Hacker News",
+      "score": 450,
+      "comments": 116,
+      "author": "colinmcd",
+      "published_at": "2026-12-20T07:48:49Z",
+      "tags": []
+    },
+    {
+      "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+      "discussion_url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+      "source": "DEV",
+      "score": 50,
+      "comments": 28,
+      "author": "Pratyush Ranjan Roul",
+      "published_at": "2026-12-20T07:36:25Z",
+      "tags": [
+        "productivity",
+        "programming",
+        "tutorial",
+        "career"
+      ]
+    },
+    {
+      "title": "To Ship or Not to Ship... Not Quite",
+      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "discussion_url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "source": "DEV",
+      "score": 39,
+      "comments": 11,
+      "author": "Earl Grey",
+      "published_at": "2026-12-20T01:02:25Z",
+      "tags": [
+        "ai",
+        "showdev",
+        "buildinpublic",
+        "antigravity"
+      ]
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "discussion_url": "https://news.ycombinator.com/item?id=50972208",
+      "source": "Hacker News",
+      "score": 353,
+      "comments": 269,
+      "author": "aghuang",
+      "published_at": "2026-12-20T00:59:15Z",
+      "tags": []
+    },
+    {
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "discussion_url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "source": "DEV",
+      "score": 16,
+      "comments": 31,
+      "author": "Randal L. Schwartz",
+      "published_at": "2026-12-20T00:19:07Z",
+      "tags": [
+        "ai",
+        "programming",
+        "productivity",
+        "softwareengineering"
+      ]
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "discussion_url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "score": 1750,
+      "comments": 519,
+      "author": "f6v",
+      "published_at": "2026-12-19T18:29:30Z",
+      "tags": []
+    },
+    {
+      "title": "Can you prove why your AI declined a customer?",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "discussion_url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "source": "DEV",
+      "score": 73,
+      "comments": 87,
+      "author": "Nnamdi Felix Ibe",
+      "published_at": "2026-12-19T18:19:54Z",
+      "tags": [
+        "discuss",
+        "ai",
+        "programming",
+        "startup"
+      ]
+    },
+    {
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+      "discussion_url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+      "source": "DEV",
+      "score": 19,
+      "comments": 24,
+      "author": "Abhisek Roy",
+      "published_at": "2026-12-19T16:13:11Z",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "opensource",
+        "ai"
+      ]
+    },
+    {
+      "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+      "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+      "discussion_url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+      "source": "DEV",
+      "score": 38,
+      "comments": 29,
+      "author": "Mahmoud 🦀",
+      "published_at": "2026-12-19T15:34:55Z",
+      "tags": [
+        "python",
+        "javascript",
+        "rust",
+        "tutorial"
+      ]
+    },
+    {
+      "title": "When Does an MLflow Span End for a Streamed Response?",
+      "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+      "discussion_url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+      "source": "DEV",
+      "score": 18,
+      "comments": 10,
+      "author": "Raju Dandigam",
+      "published_at": "2026-12-19T14:56:00Z",
+      "tags": [
+        "mlflow",
+        "observability",
+        "typescript",
+        "ai"
+      ]
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "discussion_url": "https://news.ycombinator.com/item?id=50965179",
+      "source": "Hacker News",
+      "score": 86,
+      "comments": 9,
+      "author": "moyer",
+      "published_at": "2026-12-19T14:15:53Z",
+      "tags": []
+    },
+    {
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+      "discussion_url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+      "source": "DEV",
+      "score": 18,
+      "comments": 3,
+      "author": "xbill",
+      "published_at": "2026-12-19T14:08:46Z",
+      "tags": [
+        "gemma",
+        "llm",
+        "finetuning",
+        "agents"
+      ]
+    },
+    {
+      "title": "Leaving a \"Good Enough\" Job Is Weirdly Harder Than Leaving a Bad One",
+      "url": "https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg",
+      "discussion_url": "https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg",
+      "source": "DEV",
+      "score": 19,
+      "comments": 9,
+      "author": "Aryan Choudhary",
+      "published_at": "2026-12-19T13:53:46Z",
+      "tags": [
+        "discuss",
+        "career",
+        "careerdevelopment",
+        "mentalhealth"
+      ]
+    },
+    {
+      "title": "CPM - A Cargo Like Build Tool For C",
+      "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+      "discussion_url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+      "source": "DEV",
+      "score": 50,
+      "comments": 22,
+      "author": "csm",
+      "published_at": "2026-12-19T11:58:14Z",
+      "tags": [
+        "showdev",
+        "rust",
+        "c",
+        "opensource"
+      ]
+    },
+    {
+      "title": "The next version of Bluetooth will stream video",
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50960527",
+      "source": "Hacker News",
+      "score": 36,
+      "comments": 22,
+      "author": "DamnInteresting",
+      "published_at": "2026-12-19T02:13:35Z",
+      "tags": []
+    },
+    {
+      "title": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
+      "url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+      "discussion_url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+      "source": "DEV",
+      "score": 32,
+      "comments": 7,
+      "author": "neitherGalax",
+      "published_at": "2026-12-19T00:46:27Z",
+      "tags": [
+        "devjournal",
+        "beginners",
+        "learning",
+        "programming"
+      ]
+    },
+    {
+      "title": "Billy Debug: a game born from a typo",
+      "url": "https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc",
+      "discussion_url": "https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc",
+      "source": "DEV",
+      "score": 40,
+      "comments": 33,
+      "author": "Antonio ",
+      "published_at": "2026-12-18T22:51:28Z",
+      "tags": [
+        "gamedev",
+        "javascript",
+        "opensource",
+        "webdev"
+      ]
+    },
+    {
+      "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program",
+      "url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+      "discussion_url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+      "source": "DEV",
+      "score": 82,
+      "comments": 13,
+      "author": "Hemapriya Kanagala",
+      "published_at": "2026-12-18T18:27:20Z",
+      "tags": [
+        "discuss",
+        "community",
+        "opportunities",
+        "resources"
+      ]
+    },
+    {
+      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b",
+      "discussion_url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b",
+      "source": "DEV",
+      "score": 17,
+      "comments": 1,
+      "author": "xbill",
+      "published_at": "2026-12-18T17:38:30Z",
+      "tags": [
+        "gemma",
+        "adk",
+        "tpu",
+        "vllm"
+      ]
+    },
+    {
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "discussion_url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "source": "DEV",
+      "score": 97,
+      "comments": 109,
+      "author": "Shubhra Pokhariya",
+      "published_at": "2026-12-18T15:17:01Z",
+      "tags": [
+        "ai",
+        "security",
+        "testing",
+        "discuss"
+      ]
+    },
+    {
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+      "discussion_url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+      "source": "DEV",
+      "score": 23,
+      "comments": 10,
+      "author": "Raju Dandigam",
+      "published_at": "2026-12-18T14:55:00Z",
+      "tags": [
+        "testing",
+        "docker",
+        "postgres",
+        "devops"
+      ]
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50952276",
+      "source": "Hacker News",
+      "score": 83,
+      "comments": 2,
+      "author": "ModelForge",
+      "published_at": "2026-12-18T14:51:24Z",
+      "tags": []
+    },
+    {
+      "title": "What was your win this week?!",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+      "discussion_url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+      "source": "DEV",
+      "score": 92,
+      "comments": 53,
+      "author": "Jess Lee",
+      "published_at": "2026-12-18T14:00:00Z",
+      "tags": [
+        "weeklyretro"
+      ]
+    },
+    {
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "discussion_url": "https://news.ycombinator.com/item?id=50950997",
+      "source": "Hacker News",
+      "score": 146,
+      "comments": 36,
+      "author": "jordanf",
+      "published_at": "2026-12-18T13:13:40Z",
+      "tags": []
+    },
+    {
+      "title": "Great Stalacpipe Organ",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "discussion_url": "https://news.ycombinator.com/item?id=50950128",
+      "source": "Hacker News",
+      "score": 78,
+      "comments": 19,
+      "author": "maxweylandt",
+      "published_at": "2026-12-18T11:46:35Z",
+      "tags": []
+    },
+    {
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "discussion_url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "source": "DEV",
+      "score": 64,
+      "comments": 41,
+      "author": "Daniel Nwaneri",
+      "published_at": "2026-12-18T10:45:00Z",
+      "tags": [
+        "discuss",
+        "ai",
+        "productivity",
+        "programming"
+      ]
+    },
+    {
+      "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+      "url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "discussion_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "source": "DEV",
+      "score": 51,
+      "comments": 47,
+      "author": "Wageesha Tripathi",
+      "published_at": "2026-12-18T10:18:55Z",
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "javascript"
+      ]
+    },
+    {
+      "title": "Open Source: The Fourteen Lines That Changed My Career",
+      "url": "https://dev.to/startupcafe/open-source-the-fourteen-lines-that-changed-my-career-1fco",
+      "discussion_url": "https://dev.to/startupcafe/open-source-the-fourteen-lines-that-changed-my-career-1fco",
+      "source": "DEV",
+      "score": 30,
+      "comments": 8,
+      "author": "Domenico Tenace",
+      "published_at": "2026-12-18T08:00:00Z",
+      "tags": [
+        "opensource",
+        "github",
+        "career",
+        "beginners"
+      ]
+    },
+    {
+      "title": "Code Review in the Age of Coding Agents: Reviewing Code Without Looking at a Single Line of Code",
+      "url": "https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b",
+      "discussion_url": "https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b",
+      "source": "DEV",
+      "score": 15,
+      "comments": 16,
+      "author": "Remo H. Jansen",
+      "published_at": "2026-12-18T07:59:34Z",
+      "tags": [
+        "ai",
+        "agents",
+        "softwareengineering",
+        "discuss"
+      ]
+    },
+    {
+      "title": "My agent's PR passed every test. A human still found the bug.",
+      "url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
+      "discussion_url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
+      "source": "DEV",
+      "score": 19,
+      "comments": 29,
+      "author": "Duck",
+      "published_at": "2026-12-18T07:56:41Z",
+      "tags": [
+        "ai",
+        "testing",
+        "opensource",
+        "discuss"
+      ]
+    },
+    {
+      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
+      "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+      "discussion_url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+      "source": "DEV",
+      "score": 22,
+      "comments": 6,
+      "author": "amananandrai",
+      "published_at": "2026-12-18T07:08:15Z",
+      "tags": [
+        "ai",
+        "agents",
+        "architecture",
+        "llm"
+      ]
+    },
+    {
+      "title": "A Year in a Galaxy Far, Far Away...",
+      "url": "https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj",
+      "discussion_url": "https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj",
+      "source": "DEV",
+      "score": 89,
+      "comments": 34,
+      "author": "Daniel Balcarek",
+      "published_at": "2026-12-18T07:00:12Z",
+      "tags": [
+        "community",
+        "watercooler"
+      ]
+    },
+    {
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
+      "discussion_url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
+      "source": "DEV",
+      "score": 16,
+      "comments": 7,
+      "author": "Miguel Moreno",
+      "published_at": "2026-12-18T02:30:44Z",
+      "tags": [
+        "googlecloud",
+        "kafka",
+        "devops",
+        "architecture"
+      ]
+    },
+    {
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "discussion_url": "https://news.ycombinator.com/item?id=50945998",
+      "source": "Hacker News",
+      "score": 38,
+      "comments": 17,
+      "author": "shagie",
+      "published_at": "2026-12-18T02:05:30Z",
+      "tags": []
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "discussion_url": "https://news.ycombinator.com/item?id=50945257",
+      "source": "Hacker News",
+      "score": 234,
+      "comments": 88,
+      "author": "cauliflower99",
+      "published_at": "2026-12-18T00:31:00Z",
+      "tags": []
+    },
+    {
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "discussion_url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "source": "DEV",
+      "score": 42,
+      "comments": 14,
+      "author": "Tilde A. Thurium",
+      "published_at": "2026-12-17T21:24:34Z",
+      "tags": [
+        "ai",
+        "gemini",
+        "machinelearning",
+        "python"
+      ]
+    },
+    {
+      "title": "What if the genie helped us experience beauty in code?",
+      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "discussion_url": "https://news.ycombinator.com/item?id=50940676",
+      "source": "Hacker News",
+      "score": 31,
+      "comments": 5,
+      "author": "KentBeck",
+      "published_at": "2026-12-17T18:56:02Z",
+      "tags": []
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "discussion_url": "https://news.ycombinator.com/item?id=50939404",
+      "source": "Hacker News",
+      "score": 158,
+      "comments": 49,
+      "author": "asadm",
+      "published_at": "2026-12-17T17:41:40Z",
+      "tags": []
+    },
+    {
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "discussion_url": "https://news.ycombinator.com/item?id=50937697",
+      "source": "Hacker News",
+      "score": 122,
+      "comments": 39,
+      "author": "ibobev",
+      "published_at": "2026-12-17T15:51:17Z",
+      "tags": []
+    },
+    {
+      "title": "Battle of Kadesh",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "discussion_url": "https://news.ycombinator.com/item?id=50934922",
+      "source": "Hacker News",
+      "score": 54,
+      "comments": 63,
+      "author": "redwood",
+      "published_at": "2026-12-17T12:43:59Z",
+      "tags": []
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "discussion_url": "https://news.ycombinator.com/item?id=50929628",
+      "source": "Hacker News",
+      "score": 141,
+      "comments": 15,
+      "author": "Rochus",
+      "published_at": "2026-12-17T02:15:52Z",
+      "tags": []
+    }
+  ]
 }

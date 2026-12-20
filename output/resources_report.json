@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:05:39Z",
+  "generated_at": "2026-12-20T19:12:08Z",
   "source": "GitHub Search API",
   "count": 60,
   "queries": [
@@ -14,7 +14,7 @@
       "name": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stars": 404033,
+      "stars": 404034,
       "forks": 67364,
       "language": "Python",
       "topics": [
@@ -31,7 +31,7 @@
       "name": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "stars": 374189,
+      "stars": 374190,
       "forks": 45511,
       "language": "TypeScript",
       "topics": [
@@ -48,7 +48,7 @@
       "name": "trimstray/the-book-of-secret-knowledge",
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
       "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-      "stars": 267477,
+      "stars": 267479,
       "forks": 15161,
       "language": null,
       "topics": [
@@ -149,7 +149,7 @@
       "url": "https://github.com/OWASP/CheatSheetSeries",
       "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
       "stars": 34559,
-      "forks": 4857,
+      "forks": 4858,
       "language": "JavaScript",
       "topics": [
         "application-security",
