@@ -1,0 +1,937 @@
+{
+  "generated_at": "2026-12-20T19:05:39Z",
+  "source": "GitHub Search API",
+  "count": 60,
+  "queries": [
+    "free programming books in:name,description stars:>=1000",
+    "developer roadmap in:name,description stars:>=1000",
+    "cheatsheet in:name,description stars:>=1000",
+    "learn to code free in:description stars:>=1000",
+    "awesome developer tools in:name stars:>=2000"
+  ],
+  "items": [
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "description": ":books: Freely available programming books",
+      "stars": 404033,
+      "forks": 67364,
+      "language": "Python",
+      "topics": [
+        "books",
+        "education",
+        "hacktoberfest",
+        "list",
+        "resource"
+      ],
+      "created_at": "2013-10-11T06:50:37Z",
+      "updated_at": "2026-12-17T04:14:19Z"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "stars": 374189,
+      "forks": 45511,
+      "language": "TypeScript",
+      "topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap"
+      ],
+      "created_at": "2017-03-15T13:45:52Z",
+      "updated_at": "2026-12-18T17:30:58Z"
+    },
+    {
+      "name": "trimstray/the-book-of-secret-knowledge",
+      "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+      "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "stars": 267477,
+      "forks": 15161,
+      "language": null,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bsd",
+        "cheatsheets",
+        "devops"
+      ],
+      "created_at": "2018-06-23T10:43:14Z",
+      "updated_at": "2024-11-19T14:00:38Z"
+    },
+    {
+      "name": "justjavac/free-programming-books-zh_CN",
+      "url": "https://github.com/justjavac/free-programming-books-zh_CN",
+      "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
+      "stars": 119856,
+      "forks": 28190,
+      "language": null,
+      "topics": [
+        "android",
+        "angular",
+        "books",
+        "free",
+        "ios"
+      ],
+      "created_at": "2013-11-04T01:59:19Z",
+      "updated_at": "2026-07-29T00:39:06Z"
+    },
+    {
+      "name": "tldr-pages/tldr",
+      "url": "https://github.com/tldr-pages/tldr",
+      "description": "Collaborative cheatsheets for console commands 📚.",
+      "stars": 64456,
+      "forks": 5667,
+      "language": "Markdown",
+      "topics": [
+        "android",
+        "bsd",
+        "cheatsheet",
+        "cheatsheets",
+        "cli"
+      ],
+      "created_at": "2013-12-08T07:34:43Z",
+      "updated_at": "2026-12-20T17:38:49Z"
+    },
+    {
+      "name": "typescript-cheatsheets/react",
+      "url": "https://github.com/typescript-cheatsheets/react",
+      "description": "Cheatsheets for experienced React developers getting started with TypeScript",
+      "stars": 47086,
+      "forks": 4254,
+      "language": "TypeScript",
+      "topics": [
+        "cheatsheet",
+        "guide",
+        "react",
+        "typescript"
+      ],
+      "created_at": "2018-06-02T04:08:16Z",
+      "updated_at": "2026-09-09T17:26:52Z"
+    },
+    {
+      "name": "LeCoupa/awesome-cheatsheets",
+      "url": "https://github.com/LeCoupa/awesome-cheatsheets",
+      "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
+      "stars": 46797,
+      "forks": 6668,
+      "language": "JavaScript",
+      "topics": [
+        "backend",
+        "bash",
+        "cheatsheet",
+        "cheatsheets",
+        "database"
+      ],
+      "created_at": "2017-11-09T02:47:15Z",
+      "updated_at": "2026-12-15T21:47:29Z"
+    },
+    {
+      "name": "gto76/python-cheatsheet",
+      "url": "https://github.com/gto76/python-cheatsheet",
+      "description": "Comprehensive Python Cheatsheet",
+      "stars": 39123,
+      "forks": 6687,
+      "language": "Python",
+      "topics": [
+        "cheatsheet",
+        "python",
+        "python-cheatsheet",
+        "reference"
+      ],
+      "created_at": "2018-01-25T04:16:53Z",
+      "updated_at": "2026-07-29T14:56:37Z"
+    },
+    {
+      "name": "OWASP/CheatSheetSeries",
+      "url": "https://github.com/OWASP/CheatSheetSeries",
+      "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+      "stars": 34559,
+      "forks": 4857,
+      "language": "JavaScript",
+      "topics": [
+        "application-security",
+        "appsec",
+        "best-practices",
+        "cheatsheets",
+        "code"
+      ],
+      "created_at": "2018-12-21T14:26:43Z",
+      "updated_at": "2026-12-20T13:35:35Z"
+    },
+    {
+      "name": "mbeaudru/modern-js-cheatsheet",
+      "url": "https://github.com/mbeaudru/modern-js-cheatsheet",
+      "description": "Cheatsheet for the JavaScript knowledge you will frequently encounter in modern projects.",
+      "stars": 25548,
+      "forks": 3126,
+      "language": null,
+      "topics": [
+        "es6",
+        "javascript"
+      ],
+      "created_at": "2017-09-18T14:56:00Z",
+      "updated_at": "2024-10-15T14:33:12Z"
+    },
+    {
+      "name": "AnthonyCalandra/modern-cpp-features",
+      "url": "https://github.com/AnthonyCalandra/modern-cpp-features",
+      "description": "A cheatsheet of modern C++ language and library features.",
+      "stars": 21979,
+      "forks": 2259,
+      "language": null,
+      "topics": [
+        "cpp",
+        "cpp11",
+        "cpp14",
+        "cpp17",
+        "cpp20"
+      ],
+      "created_at": "2016-10-31T03:34:22Z",
+      "updated_at": "2026-10-24T22:02:16Z"
+    },
+    {
+      "name": "afshinea/stanford-cs-229-machine-learning",
+      "url": "https://github.com/afshinea/stanford-cs-229-machine-learning",
+      "description": "VIP cheatsheets for Stanford's CS 229 Machine Learning",
+      "stars": 20455,
+      "forks": 4258,
+      "language": null,
+      "topics": [
+        "cheatsheet",
+        "cs229",
+        "data-science",
+        "deep-learning",
+        "machine-learning"
+      ],
+      "created_at": "2018-08-04T23:01:00Z",
+      "updated_at": "2020-05-20T04:57:25Z"
+    },
+    {
+      "name": "MoienTajik/AspNetCore-Developer-Roadmap",
+      "url": "https://github.com/MoienTajik/AspNetCore-Developer-Roadmap",
+      "description": "Roadmap to becoming an ASP.NET Core developer in 2026",
+      "stars": 19674,
+      "forks": 2515,
+      "language": null,
+      "topics": [
+        "asp-net-core",
+        "aspnet-core",
+        "aspnetcore",
+        "blazor",
+        "csharp"
+      ],
+      "created_at": "2019-02-06T07:50:13Z",
+      "updated_at": "2026-12-15T08:34:38Z"
+    },
+    {
+      "name": "adam-golab/react-developer-roadmap",
+      "url": "https://github.com/adam-golab/react-developer-roadmap",
+      "description": "Roadmap to becoming a React developer",
+      "stars": 18886,
+      "forks": 1978,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2018-06-16T13:40:50Z",
+      "updated_at": "2024-02-16T12:34:44Z"
+    },
+    {
+      "name": "trekhleb/learn-python",
+      "url": "https://github.com/trekhleb/learn-python",
+      "description": "📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations.",
+      "stars": 18767,
+      "forks": 3039,
+      "language": "Python",
+      "topics": [
+        "learning",
+        "learning-by-doing",
+        "learning-python",
+        "programming-language",
+        "python"
+      ],
+      "created_at": "2018-08-29T15:20:05Z",
+      "updated_at": "2026-04-06T16:03:15Z"
+    },
+    {
+      "name": "darius-khll/golang-developer-roadmap",
+      "url": "https://github.com/darius-khll/golang-developer-roadmap",
+      "description": "Roadmap to becoming a Go developer in 2020",
+      "stars": 18429,
+      "forks": 2158,
+      "language": null,
+      "topics": [
+        "go",
+        "golang",
+        "roadmap"
+      ],
+      "created_at": "2019-04-15T10:14:22Z",
+      "updated_at": "2023-02-13T08:08:20Z"
+    },
+    {
+      "name": "denisidoro/navi",
+      "url": "https://github.com/denisidoro/navi",
+      "description": "An interactive cheatsheet tool for the command-line",
+      "stars": 17945,
+      "forks": 588,
+      "language": "Rust",
+      "topics": [
+        "bash",
+        "cheatsheets",
+        "cli",
+        "command-line",
+        "rust"
+      ],
+      "created_at": "2019-09-20T13:38:20Z",
+      "updated_at": "2026-10-16T11:52:42Z"
+    },
+    {
+      "name": "FavioVazquez/ds-cheatsheets",
+      "url": "https://github.com/FavioVazquez/ds-cheatsheets",
+      "description": "List of Data Science Cheatsheets to rule the world",
+      "stars": 16389,
+      "forks": 4011,
+      "language": null,
+      "topics": [
+        "cheatsheet",
+        "datascience",
+        "jupyter",
+        "programming",
+        "python"
+      ],
+      "created_at": "2018-12-20T17:02:46Z",
+      "updated_at": "2024-07-18T03:39:29Z"
+    },
+    {
+      "name": "kailashahirwar/cheatsheets-ai",
+      "url": "https://github.com/kailashahirwar/cheatsheets-ai",
+      "description": "Essential Cheat Sheets for deep learning and machine learning researchers https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5",
+      "stars": 15442,
+      "forks": 3350,
+      "language": null,
+      "topics": [
+        "artificial-intelligence",
+        "deep-learning",
+        "keras",
+        "machine-learning",
+        "matplotlib"
+      ],
+      "created_at": "2017-05-24T12:06:56Z",
+      "updated_at": "2019-10-19T12:33:06Z"
+    },
+    {
+      "name": "rstacruz/cheatsheets",
+      "url": "https://github.com/rstacruz/cheatsheets",
+      "description": "Cheatsheets for web development - devhints.io",
+      "stars": 14510,
+      "forks": 3547,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2012-03-16T06:17:34Z",
+      "updated_at": "2026-12-19T11:10:27Z"
+    },
+    {
+      "name": "kettanaito/naming-cheatsheet",
+      "url": "https://github.com/kettanaito/naming-cheatsheet",
+      "description": "Comprehensive language-agnostic guidelines on variables naming. Home of the A/HC/LC pattern.",
+      "stars": 14208,
+      "forks": 941,
+      "language": null,
+      "topics": [
+        "action",
+        "cheatsheet",
+        "guideline",
+        "guidelines",
+        "high-context"
+      ],
+      "created_at": "2017-06-30T07:46:04Z",
+      "updated_at": "2024-03-13T22:39:17Z"
+    },
+    {
+      "name": "cheat/cheat",
+      "url": "https://github.com/cheat/cheat",
+      "description": "cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind *nix system administrators of options for commands that they use frequently, but not frequently enough to remember.",
+      "stars": 13537,
+      "forks": 850,
+      "language": "Go",
+      "topics": [
+        "bash",
+        "cheat",
+        "cheatsheet",
+        "cheatsheets",
+        "documentation"
+      ],
+      "created_at": "2013-07-30T01:32:12Z",
+      "updated_at": "2026-05-19T16:11:23Z"
+    },
+    {
+      "name": "DrkSephy/es6-cheatsheet",
+      "url": "https://github.com/DrkSephy/es6-cheatsheet",
+      "description": "ES2015 [ES6] cheatsheet containing tips, tricks, best practices and code snippets",
+      "stars": 13280,
+      "forks": 1102,
+      "language": "JavaScript",
+      "topics": [
+        "cheatsheet",
+        "es6-javascript",
+        "javascript"
+      ],
+      "created_at": "2016-01-21T20:23:15Z",
+      "updated_at": "2022-10-08T07:44:38Z"
+    },
+    {
+      "name": "skywind3000/awesome-cheatsheets",
+      "url": "https://github.com/skywind3000/awesome-cheatsheets",
+      "description": "超级速查表 - 编程语言、框架和开发工具的速查表，单个文件包含一切你需要知道的东西 :zap:",
+      "stars": 12628,
+      "forks": 2076,
+      "language": "Shell",
+      "topics": [
+        "adb",
+        "awesome",
+        "bash",
+        "cheatsheet",
+        "gdb"
+      ],
+      "created_at": "2018-02-10T04:12:42Z",
+      "updated_at": "2026-09-02T06:36:18Z"
+    },
+    {
+      "name": "OffcierCia/DeFi-Developer-Road-Map",
+      "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
+      "description": "DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references! ",
+      "stars": 10910,
+      "forks": 1350,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "blockchain",
+        "curated-list",
+        "defi"
+      ],
+      "created_at": "2021-06-20T01:34:08Z",
+      "updated_at": "2026-11-03T17:59:50Z"
+    },
+    {
+      "name": "detailyang/awesome-cheatsheet",
+      "url": "https://github.com/detailyang/awesome-cheatsheet",
+      "description": ":beers: awesome cheatsheet",
+      "stars": 8737,
+      "forks": 1085,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "cheatsheet"
+      ],
+      "created_at": "2013-10-22T08:35:19Z",
+      "updated_at": "2026-11-05T04:45:41Z"
+    },
+    {
+      "name": "skydoves/android-developer-roadmap",
+      "url": "https://github.com/skydoves/android-developer-roadmap",
+      "description": " 🗺 The Android Developer Roadmap offers comprehensive learning paths to help you understand Android ecosystems.",
+      "stars": 7803,
+      "forks": 720,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-development",
+        "jetpack",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "created_at": "2021-12-01T02:24:44Z",
+      "updated_at": "2026-05-08T06:31:34Z"
+    },
+    {
+      "name": "matplotlib/cheatsheets",
+      "url": "https://github.com/matplotlib/cheatsheets",
+      "description": "Official Matplotlib cheat sheets",
+      "stars": 7758,
+      "forks": 916,
+      "language": "Python",
+      "topics": [
+        "cheatsheet",
+        "matplotlib",
+        "python"
+      ],
+      "created_at": "2020-05-05T15:50:03Z",
+      "updated_at": "2026-08-04T21:36:05Z"
+    },
+    {
+      "name": "0nn0/terminal-mac-cheatsheet",
+      "url": "https://github.com/0nn0/terminal-mac-cheatsheet",
+      "description": "List of my most used commands and shortcuts in the terminal for Mac",
+      "stars": 7441,
+      "forks": 1942,
+      "language": null,
+      "topics": [],
+      "created_at": "2012-01-12T14:12:15Z",
+      "updated_at": "2024-05-17T14:36:20Z"
+    },
+    {
+      "name": "afshinea/stanford-cs-230-deep-learning",
+      "url": "https://github.com/afshinea/stanford-cs-230-deep-learning",
+      "description": "VIP cheatsheets for Stanford's CS 230 Deep Learning",
+      "stars": 7167,
+      "forks": 1443,
+      "language": null,
+      "topics": [
+        "cheatsheet",
+        "convolutional-neural-networks",
+        "data-science",
+        "deep-learning",
+        "recurrent-neural-networks"
+      ],
+      "created_at": "2018-11-27T05:12:37Z",
+      "updated_at": "2020-05-20T04:23:57Z"
+    },
+    {
+      "name": "Elfocrash/.NET-Backend-Developer-Roadmap",
+      "url": "https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap",
+      "description": "Roadmap for a .NET Backend Developer working with Microservices",
+      "stars": 6873,
+      "forks": 560,
+      "language": null,
+      "topics": [
+        "aspnet-core",
+        "aspnetcore",
+        "dotnet",
+        "dotnet-core",
+        "kubernetes"
+      ],
+      "created_at": "2022-01-12T23:55:51Z",
+      "updated_at": "2023-06-22T07:36:46Z"
+    },
+    {
+      "name": "EdOverflow/bugbounty-cheatsheet",
+      "url": "https://github.com/EdOverflow/bugbounty-cheatsheet",
+      "description": "A list of interesting payloads, tips and tricks for bug bounty hunters.",
+      "stars": 6607,
+      "forks": 1622,
+      "language": null,
+      "topics": [
+        "bugbounty",
+        "infosec",
+        "payloads",
+        "security"
+      ],
+      "created_at": "2017-07-13T16:50:31Z",
+      "updated_at": "2023-09-14T05:50:48Z"
+    },
+    {
+      "name": "rstudio/cheatsheets",
+      "url": "https://github.com/rstudio/cheatsheets",
+      "description": "Posit Cheat Sheets - Can also be found at https://posit.co/resources/cheatsheets/.",
+      "stars": 6460,
+      "forks": 1938,
+      "language": "TeX",
+      "topics": [],
+      "created_at": "2017-01-04T18:04:05Z",
+      "updated_at": "2026-09-10T17:22:27Z"
+    },
+    {
+      "name": "BohdanOrlov/iOS-Developer-Roadmap",
+      "url": "https://github.com/BohdanOrlov/iOS-Developer-Roadmap",
+      "description": "Roadmap to becoming an iOS developer in 2018.",
+      "stars": 6407,
+      "forks": 1337,
+      "language": "Swift",
+      "topics": [
+        "architecture",
+        "interview",
+        "ios",
+        "materials",
+        "objective-c"
+      ],
+      "created_at": "2018-02-18T16:50:01Z",
+      "updated_at": "2024-01-25T09:57:30Z"
+    },
+    {
+      "name": "utilForever/game-developer-roadmap",
+      "url": "https://github.com/utilForever/game-developer-roadmap",
+      "description": "Roadmap to becoming a game developer in 2022",
+      "stars": 5798,
+      "forks": 490,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2017-05-02T14:38:04Z",
+      "updated_at": "2025-01-31T14:57:17Z"
+    },
+    {
+      "name": "OlivierLaflamme/Cheatsheet-God",
+      "url": "https://github.com/OlivierLaflamme/Cheatsheet-God",
+      "description": "Penetration Testing Reference Bank - OSCP / PTP & PTX  Cheatsheet",
+      "stars": 5704,
+      "forks": 1252,
+      "language": null,
+      "topics": [
+        "awesome",
+        "cheatsheet",
+        "cheatsheet-god",
+        "hacking",
+        "hacking-code"
+      ],
+      "created_at": "2018-08-02T03:41:17Z",
+      "updated_at": "2024-12-12T23:39:00Z"
+    },
+    {
+      "name": "enochtangg/quick-SQL-cheatsheet",
+      "url": "https://github.com/enochtangg/quick-SQL-cheatsheet",
+      "description": "A quick reminder of all SQL queries and examples on how to use them. ",
+      "stars": 5507,
+      "forks": 776,
+      "language": null,
+      "topics": [],
+      "created_at": "2018-10-01T00:57:07Z",
+      "updated_at": "2020-10-01T19:54:00Z"
+    },
+    {
+      "name": "aaronwangy/Data-Science-Cheatsheet",
+      "url": "https://github.com/aaronwangy/Data-Science-Cheatsheet",
+      "description": "A helpful 5-page machine learning cheatsheet to assist with exam reviews, interview prep, and anything in-between.",
+      "stars": 5467,
+      "forks": 760,
+      "language": "TeX",
+      "topics": [
+        "cheatsheet",
+        "data-science",
+        "machine-learning"
+      ],
+      "created_at": "2021-02-05T06:01:57Z",
+      "updated_at": "2023-03-15T22:16:54Z"
+    },
+    {
+      "name": "tanprathan/MobileApp-Pentest-Cheatsheet",
+      "url": "https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet",
+      "description": "The Mobile App Pentest cheat sheet was created to provide concise collection of high value information on specific mobile application penetration testing topics.",
+      "stars": 5330,
+      "forks": 1318,
+      "language": null,
+      "topics": [
+        "android-application",
+        "dynamic-analysis",
+        "ios-app",
+        "mobile-app",
+        "network-analysis"
+      ],
+      "created_at": "2015-10-01T08:11:57Z",
+      "updated_at": "2024-02-08T14:18:04Z"
+    },
+    {
+      "name": "tchapi/markdown-cheatsheet",
+      "url": "https://github.com/tchapi/markdown-cheatsheet",
+      "description": "Markdown Cheatsheet for Github Readme.md",
+      "stars": 5319,
+      "forks": 6327,
+      "language": null,
+      "topics": [
+        "markdown",
+        "markdown-cheatsheet"
+      ],
+      "created_at": "2012-10-10T09:50:48Z",
+      "updated_at": "2025-08-31T20:33:42Z"
+    },
+    {
+      "name": "afshinea/stanford-cme-295-transformers-large-language-models",
+      "url": "https://github.com/afshinea/stanford-cme-295-transformers-large-language-models",
+      "description": "VIP cheatsheet for Stanford's CME 295 Transformers and Large Language Models",
+      "stars": 5255,
+      "forks": 758,
+      "language": null,
+      "topics": [],
+      "created_at": "2025-03-23T16:21:44Z",
+      "updated_at": "2026-09-13T18:21:48Z"
+    },
+    {
+      "name": "aliyr/Nodejs-Developer-Roadmap",
+      "url": "https://github.com/aliyr/Nodejs-Developer-Roadmap",
+      "description": "A Developer Roadmap to becoming a Node.js developer in 2019",
+      "stars": 4779,
+      "forks": 563,
+      "language": null,
+      "topics": [],
+      "created_at": "2019-02-25T09:07:14Z",
+      "updated_at": "2022-09-12T21:05:33Z"
+    },
+    {
+      "name": "s4kibs4mi/java-developer-roadmap",
+      "url": "https://github.com/s4kibs4mi/java-developer-roadmap",
+      "description": "Roadmap to becoming a Java developer in 2027",
+      "stars": 4557,
+      "forks": 562,
+      "language": "Java",
+      "topics": [
+        "guidelines",
+        "java",
+        "jee",
+        "roadmap",
+        "software-architecture"
+      ],
+      "created_at": "2019-04-23T06:42:13Z",
+      "updated_at": "2026-12-11T21:12:48Z"
+    },
+    {
+      "name": "Quorafind/golang-developer-roadmap-cn-2021",
+      "url": "https://github.com/Quorafind/golang-developer-roadmap-cn-2021",
+      "description": "[UNMAINTAINED] 在 2019 成为一名 Go 开发者的路线图。为学习 Go 的人而准备。",
+      "stars": 4341,
+      "forks": 648,
+      "language": null,
+      "topics": [],
+      "created_at": "2019-04-23T23:41:01Z",
+      "updated_at": "2019-08-02T02:11:46Z"
+    },
+    {
+      "name": "mobile-roadmap/android-developer-roadmap",
+      "url": "https://github.com/mobile-roadmap/android-developer-roadmap",
+      "description": "Android Developer Roadmap 2020",
+      "stars": 4076,
+      "forks": 487,
+      "language": null,
+      "topics": [
+        "android",
+        "development",
+        "learning"
+      ],
+      "created_at": "2019-04-21T15:09:08Z",
+      "updated_at": "2021-01-18T14:03:21Z"
+    },
+    {
+      "name": "milanm/DotNet-Developer-Roadmap",
+      "url": "https://github.com/milanm/DotNet-Developer-Roadmap",
+      "description": "The comprehensive .NET Developer Roadmap for 2026 by seniority level.",
+      "stars": 3784,
+      "forks": 440,
+      "language": "Shell",
+      "topics": [
+        "asp-net",
+        "asp-net-core",
+        "aspnet",
+        "aspnetcore",
+        "blazor"
+      ],
+      "created_at": "2023-10-29T13:02:02Z",
+      "updated_at": "2026-09-07T18:09:12Z"
+    },
+    {
+      "name": "thecodeholic/php-developer-roadmap",
+      "url": "https://github.com/thecodeholic/php-developer-roadmap",
+      "description": "This is PHP Developer Roadmap ",
+      "stars": 3640,
+      "forks": 749,
+      "language": null,
+      "topics": [],
+      "created_at": "2020-12-09T20:15:48Z",
+      "updated_at": "2023-09-06T13:00:32Z"
+    },
+    {
+      "name": "salmer/CppDeveloperRoadmap",
+      "url": "https://github.com/salmer/CppDeveloperRoadmap",
+      "description": "The roadmap for learning the C++ programming language for beginners and experienced devs.",
+      "stars": 3592,
+      "forks": 324,
+      "language": "Python",
+      "topics": [
+        "cpp",
+        "developer-experience",
+        "diy",
+        "gitbook",
+        "junior"
+      ],
+      "created_at": "2021-05-12T13:16:12Z",
+      "updated_at": "2026-09-03T10:09:38Z"
+    },
+    {
+      "name": "stemmlerjs/software-design-and-architecture-roadmap",
+      "url": "https://github.com/stemmlerjs/software-design-and-architecture-roadmap",
+      "description": "🧱 The software design and architecture roadmap for any developer",
+      "stars": 3417,
+      "forks": 412,
+      "language": null,
+      "topics": [
+        "architecture",
+        "roadmap",
+        "software-design"
+      ],
+      "created_at": "2019-09-28T22:42:09Z",
+      "updated_at": "2023-02-10T16:48:46Z"
+    },
+    {
+      "name": "wx-chevalier/Developer-Zero-To-Mastery",
+      "url": "https://github.com/wx-chevalier/Developer-Zero-To-Mastery",
+      "description": ":books: To Be Professional Developer From Zero To Mastery, Interactive MindMap, RoadMap(Learning Path/Interview Questions), xCompass, Weekly for Developer, to Learn Everything in ITCS  :dizzy: 程序员的技术视野、知识管理与职业规划，提高个人与团队的研发效能",
+      "stars": 3193,
+      "forks": 348,
+      "language": "HTML",
+      "topics": [
+        "coder",
+        "knowledge-graph",
+        "technology-management",
+        "weekly"
+      ],
+      "created_at": "2016-03-15T02:26:03Z",
+      "updated_at": "2026-05-13T09:59:18Z"
+    },
+    {
+      "name": "astorfi/Deep-Learning-Roadmap",
+      "url": "https://github.com/astorfi/Deep-Learning-Roadmap",
+      "description": ":satellite: Organized Resources for Deep Learning Researchers and Developers",
+      "stars": 3175,
+      "forks": 307,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "reinforcement-learning"
+      ],
+      "created_at": "2018-08-12T22:12:56Z",
+      "updated_at": "2022-12-22T21:26:37Z"
+    },
+    {
+      "name": "skills/secure-code-game",
+      "url": "https://github.com/skills/secure-code-game",
+      "description": "Learn to code securely while having fun through our popular open source in-editor experience, designed for developers, students, and anyone curious about security. Get started for free in under 2 minutes, playing right from your browser.",
+      "stars": 2877,
+      "forks": 401,
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "ai-security",
+        "code-security",
+        "coding-training",
+        "cybersecurity"
+      ],
+      "created_at": "2023-03-21T15:35:53Z",
+      "updated_at": "2026-11-01T05:53:29Z"
+    },
+    {
+      "name": "amitshekhariitbhu/android-developer-roadmap",
+      "url": "https://github.com/amitshekhariitbhu/android-developer-roadmap",
+      "description": "Android Developer Roadmap - A complete roadmap to learn Android App Development",
+      "stars": 2870,
+      "forks": 486,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-architecture",
+        "android-developer",
+        "android-development"
+      ],
+      "created_at": "2019-07-28T19:16:36Z",
+      "updated_at": "2026-01-28T09:28:06Z"
+    },
+    {
+      "name": "aluismoya/EbookFoundation-free-programming-books",
+      "url": "https://github.com/aluismoya/EbookFoundation-free-programming-books",
+      "description": "",
+      "stars": 2821,
+      "forks": 357,
+      "language": null,
+      "topics": [],
+      "created_at": "2017-07-10T14:17:55Z",
+      "updated_at": "2024-01-31T13:59:05Z"
+    },
+    {
+      "name": "EbookFoundation/free-science-books",
+      "url": "https://github.com/EbookFoundation/free-science-books",
+      "description": "Inspired by free-programming-books, here's free-science-books",
+      "stars": 2360,
+      "forks": 314,
+      "language": null,
+      "topics": [
+        "books",
+        "hacktoberfest",
+        "science-books"
+      ],
+      "created_at": "2015-09-04T14:16:09Z",
+      "updated_at": "2025-10-30T16:57:45Z"
+    },
+    {
+      "name": "orsanawwad/awesome-roadmaps",
+      "url": "https://github.com/orsanawwad/awesome-roadmaps",
+      "description": "View roadmaps about developer roles to help you learn",
+      "stars": 1991,
+      "forks": 215,
+      "language": null,
+      "topics": [
+        "app-developer",
+        "awesome",
+        "career-guide",
+        "devops",
+        "mobile-developer"
+      ],
+      "created_at": "2017-04-10T16:15:00Z",
+      "updated_at": "2023-03-02T15:22:40Z"
+    },
+    {
+      "name": "DasyDong/developer-roadmap",
+      "url": "https://github.com/DasyDong/developer-roadmap",
+      "description": "developer-roadmap",
+      "stars": 1963,
+      "forks": 258,
+      "language": "Python",
+      "topics": [
+        "developer-roadmap",
+        "devops",
+        "devops-roadmap",
+        "interview",
+        "roadmap"
+      ],
+      "created_at": "2019-03-12T14:54:41Z",
+      "updated_at": "2021-12-07T03:46:17Z"
+    },
+    {
+      "name": "changh95/visual-slam-roadmap",
+      "url": "https://github.com/changh95/visual-slam-roadmap",
+      "description": "Roadmap to become a Visual-SLAM developer in 2026",
+      "stars": 1844,
+      "forks": 183,
+      "language": "Astro",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "computer-vision",
+        "deep-learning",
+        "rgb-d"
+      ],
+      "created_at": "2021-01-19T12:29:14Z",
+      "updated_at": "2026-12-08T11:01:02Z"
+    },
+    {
+      "name": "anshulrgoyal/rust-web-developer-roadmap",
+      "url": "https://github.com/anshulrgoyal/rust-web-developer-roadmap",
+      "description": "Roadmap to becoming a Rust Web Developer in 2022",
+      "stars": 1839,
+      "forks": 110,
+      "language": "Rust",
+      "topics": [
+        "backend",
+        "roadmap",
+        "rust",
+        "web"
+      ],
+      "created_at": "2019-04-30T02:24:42Z",
+      "updated_at": "2023-04-27T05:13:14Z"
+    },
+    {
+      "name": "zachgoll/fullstack-roadmap-series",
+      "url": "https://github.com/zachgoll/fullstack-roadmap-series",
+      "description": "Renamed to \"Frontend Web Development for Beginners\", this will help you build a solid foundation in HTML, CSS, and JavaScript as a web developer.",
+      "stars": 1777,
+      "forks": 265,
+      "language": "JavaScript",
+      "topics": [
+        "css",
+        "html",
+        "javascript",
+        "react",
+        "typescript"
+      ],
+      "created_at": "2020-12-09T14:00:43Z",
+      "updated_at": "2024-05-04T08:13:59Z"
+    }
+  ]
+}

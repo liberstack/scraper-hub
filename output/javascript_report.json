@@ -1,0 +1,464 @@
+{
+  "generated_at": "2026-12-20T19:05:11Z",
+  "source": "GitHub Search API",
+  "count": 30,
+  "query": "language:javascript created:>=2026-11-20 stars:>=10",
+  "items": [
+    {
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "stars": 9243,
+      "forks": 306,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-11-21T23:16:41Z",
+      "updated_at": "2026-12-11T19:53:09Z"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 8670,
+      "forks": 834,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning"
+      ],
+      "created_at": "2026-12-06T05:12:35Z",
+      "updated_at": "2026-12-20T15:57:22Z"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 8298,
+      "forks": 561,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review"
+      ],
+      "created_at": "2026-11-23T11:06:07Z",
+      "updated_at": "2026-12-19T09:13:59Z"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "stars": 6530,
+      "forks": 937,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent"
+      ],
+      "created_at": "2026-12-14T22:23:08Z",
+      "updated_at": "2026-12-20T19:03:53Z"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "stars": 5275,
+      "forks": 784,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-15T16:09:30Z",
+      "updated_at": "2026-12-20T17:39:04Z"
+    },
+    {
+      "name": "xikhar/papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "stars": 4998,
+      "forks": 493,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-11-21T00:29:56Z",
+      "updated_at": "2026-12-20T03:04:57Z"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "stars": 3312,
+      "forks": 253,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-04T00:52:37Z",
+      "updated_at": "2026-12-19T17:03:18Z"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "stars": 2381,
+      "forks": 287,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-16T14:01:50Z",
+      "updated_at": "2026-12-20T03:08:52Z"
+    },
+    {
+      "name": "Aditya1404Sal/wasmdroid",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+      "stars": 2226,
+      "forks": 259,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "android-emulator",
+        "apk",
+        "arm64",
+        "browser"
+      ],
+      "created_at": "2026-12-06T06:16:11Z",
+      "updated_at": "2026-12-20T16:41:39Z"
+    },
+    {
+      "name": "scrolltide/ai-studio-skill",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "stars": 1685,
+      "forks": 188,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-website-builder",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "created_at": "2026-11-23T15:23:25Z",
+      "updated_at": "2026-12-03T12:30:00Z"
+    },
+    {
+      "name": "chen9965/shift",
+      "url": "https://github.com/chen9965/shift",
+      "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+      "stars": 1391,
+      "forks": 96,
+      "language": "JavaScript",
+      "topics": [
+        "agent-harness",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agent"
+      ],
+      "created_at": "2026-11-30T17:27:36Z",
+      "updated_at": "2026-12-20T10:08:34Z"
+    },
+    {
+      "name": "DeadInternetStudios/unslop-godot",
+      "url": "https://github.com/DeadInternetStudios/unslop-godot",
+      "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "stars": 1349,
+      "forks": 22,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent-skills",
+        "ai-code-review",
+        "claude-code-skill",
+        "code-review"
+      ],
+      "created_at": "2026-12-03T14:50:15Z",
+      "updated_at": "2026-12-16T21:47:00Z"
+    },
+    {
+      "name": "Minglink/Antigravity-jailbreak",
+      "url": "https://github.com/Minglink/Antigravity-jailbreak",
+      "description": "无限N代反重力破甲 v3.5.1 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 看门狗自愈 + 可回滚可升级。下载见 Releases",
+      "stars": 1266,
+      "forks": 281,
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "armor",
+        "electron",
+        "jailbreak",
+        "open-source"
+      ],
+      "created_at": "2026-12-01T13:58:45Z",
+      "updated_at": "2026-12-20T16:34:08Z"
+    },
+    {
+      "name": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "stars": 1112,
+      "forks": 138,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "claude-code",
+        "education",
+        "explainer"
+      ],
+      "created_at": "2026-11-25T09:26:33Z",
+      "updated_at": "2026-11-25T13:53:35Z"
+    },
+    {
+      "name": "SamG-Coder/ProcThreeTree",
+      "url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "description": "",
+      "stars": 998,
+      "forks": 152,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-11T20:35:36Z",
+      "updated_at": "2026-12-20T01:34:11Z"
+    },
+    {
+      "name": "blotato/contentskills",
+      "url": "https://github.com/blotato/contentskills",
+      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
+      "stars": 968,
+      "forks": 243,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-video-editing",
+        "claude-code",
+        "claude-skills",
+        "codex"
+      ],
+      "created_at": "2026-11-21T17:15:13Z",
+      "updated_at": "2026-12-20T18:05:58Z"
+    },
+    {
+      "name": "lumtekvn/lumreels",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
+      "stars": 964,
+      "forks": 289,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-video",
+        "claude",
+        "claude-code",
+        "faceless-video"
+      ],
+      "created_at": "2026-11-27T17:34:40Z",
+      "updated_at": "2026-12-18T15:17:02Z"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "stars": 953,
+      "forks": 99,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-12T17:49:42Z",
+      "updated_at": "2026-12-14T19:06:23Z"
+    },
+    {
+      "name": "huladabang/luci-theme-maofan",
+      "url": "https://github.com/huladabang/luci-theme-maofan",
+      "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+      "stars": 938,
+      "forks": 112,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-02T13:34:33Z",
+      "updated_at": "2026-12-19T14:07:55Z"
+    },
+    {
+      "name": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "stars": 928,
+      "forks": 69,
+      "language": "JavaScript",
+      "topics": [
+        "architecture",
+        "claude-code",
+        "claude-code-plugin",
+        "codebase-map",
+        "git-history"
+      ],
+      "created_at": "2026-12-07T16:42:54Z",
+      "updated_at": "2026-12-19T20:29:53Z"
+    },
+    {
+      "name": "Fanch-hui/agy-lab",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+      "stars": 918,
+      "forks": 72,
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-plugin",
+        "antigravity-plugins",
+        "chatgpt"
+      ],
+      "created_at": "2026-11-26T08:04:30Z",
+      "updated_at": "2026-12-20T16:13:16Z"
+    },
+    {
+      "name": "erkamyaman/rea-games",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "stars": 897,
+      "forks": 193,
+      "language": "JavaScript",
+      "topics": [
+        "2048",
+        "agent-skills",
+        "bevy",
+        "canvas",
+        "claude-code"
+      ],
+      "created_at": "2026-11-25T06:44:20Z",
+      "updated_at": "2026-12-20T09:23:56Z"
+    },
+    {
+      "name": "seek0999v2/Polaris",
+      "url": "https://github.com/seek0999v2/Polaris",
+      "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+      "stars": 858,
+      "forks": 5,
+      "language": "JavaScript",
+      "topics": [
+        "cue4parse",
+        "datamining",
+        "electron",
+        "fortnite",
+        "fortnite-api"
+      ],
+      "created_at": "2026-12-10T09:14:48Z",
+      "updated_at": "2026-12-20T06:27:14Z"
+    },
+    {
+      "name": "flowith-ai/awesome-gpt-6.3-astra",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "stars": 845,
+      "forks": 91,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "awesome",
+        "awesome-list",
+        "blender"
+      ],
+      "created_at": "2026-12-12T02:31:50Z",
+      "updated_at": "2026-12-14T09:13:16Z"
+    },
+    {
+      "name": "mixooo/Soranix",
+      "url": "https://github.com/mixooo/Soranix",
+      "description": "Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidrome, TuneIn, internet radio and local files",
+      "stars": 829,
+      "forks": 89,
+      "language": "JavaScript",
+      "topics": [
+        "butterchurn",
+        "desktop-app",
+        "electron",
+        "lyrics",
+        "milkdrop"
+      ],
+      "created_at": "2026-11-22T23:06:44Z",
+      "updated_at": "2026-12-20T00:51:59Z"
+    },
+    {
+      "name": "vovanphuc/HarmoChrono",
+      "url": "https://github.com/vovanphuc/HarmoChrono",
+      "description": "Reduce background noise, separate vocals from music, and use a voice sample to keep or mute one speaker in real time. Runs locally on CPU or in the browser with WebGPU or WebAssembly.",
+      "stars": 770,
+      "forks": 132,
+      "language": "JavaScript",
+      "topics": [
+        "audio",
+        "chrome-extension",
+        "livekit",
+        "music-source-separation",
+        "noise-suppression"
+      ],
+      "created_at": "2026-12-07T05:11:50Z",
+      "updated_at": "2026-12-20T05:22:58Z"
+    },
+    {
+      "name": "guanmo-ai/ui-moments",
+      "url": "https://github.com/guanmo-ai/ui-moments",
+      "description": "A hands-on gallery of interactive UI and motion",
+      "stars": 741,
+      "forks": 74,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "design",
+        "gallery",
+        "micro-interactions",
+        "motion"
+      ],
+      "created_at": "2026-11-26T09:44:40Z",
+      "updated_at": "2026-12-11T15:09:34Z"
+    },
+    {
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+      "stars": 738,
+      "forks": 35,
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity"
+      ],
+      "created_at": "2026-11-29T15:09:21Z",
+      "updated_at": "2026-12-05T14:11:12Z"
+    },
+    {
+      "name": "hg552/magpie-armor",
+      "url": "https://github.com/hg552/magpie-armor",
+      "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "stars": 680,
+      "forks": 155,
+      "language": "JavaScript",
+      "topics": [
+        "ai-red-teaming",
+        "alignment-bypass",
+        "byok",
+        "guardrail-bypass",
+        "jailbreak"
+      ],
+      "created_at": "2026-12-10T08:32:12Z",
+      "updated_at": "2026-12-20T06:33:21Z"
+    },
+    {
+      "name": "jd-opensource/AnyDive",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "stars": 670,
+      "forks": 59,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-17T05:47:05Z",
+      "updated_at": "2026-12-20T16:02:42Z"
+    }
+  ]
+}

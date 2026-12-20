@@ -1,0 +1,34 @@
+{
+  "user_agent": "scraper-hub/1.0 (+https://github.com)",
+  "timeout": 20,
+  "github": {
+    "token_env": "GITHUB_TOKEN",
+    "delay_seconds": 2
+  },
+  "javascript": {
+    "days": 30,
+    "min_stars": 10,
+    "limit": 30
+  },
+  "python": {
+    "days": 30,
+    "min_stars": 10,
+    "limit": 30
+  },
+  "news": {
+    "hackernews_limit": 30,
+    "devto_limit": 30,
+    "devto_top_days": 3
+  },
+  "resources": {
+    "limit": 60,
+    "per_query": 30,
+    "queries": [
+      "free programming books in:name,description stars:>=1000",
+      "developer roadmap in:name,description stars:>=1000",
+      "cheatsheet in:name,description stars:>=1000",
+      "learn to code free in:description stars:>=1000",
+      "awesome developer tools in:name stars:>=2000"
+    ]
+  }
+}
