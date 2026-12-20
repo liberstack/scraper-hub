@@ -97,5 +97,15 @@
       "learn to code free in:description stars:>=1000",
       "awesome developer tools in:name stars:>=2000"
     ]
+  },
+  "certificates": {
+    "limit": 60,
+    "per_query": 30,
+    "queries": [
+      "free certifications in:name,description stars:>=300",
+      "free courses with certificate in:name,description stars:>=300",
+      "free certificate courses in:description stars:>=200",
+      "awesome certifications in:name,description stars:>=300"
+    ]
   }
 }

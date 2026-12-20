@@ -1,4 +1,4 @@
-"""Orquestra os 4 scrapers e grava os relatórios em output/.
+"""Orquestra os 5 scrapers e grava os relatórios em output/.
 
 Uso (da raiz do projeto):
     python scripts/main.py
@@ -8,6 +8,7 @@ Se um scraper falhar, os outros continuam e o relatório antigo dele é mantido.
 import sys
 
 import export
+import scraper_certificates
 import scraper_javascript
 import scraper_news
 import scraper_python
@@ -18,6 +19,7 @@ SCRAPERS = [
     ("python", scraper_python),
     ("news", scraper_news),
     ("resources", scraper_resources),
+    ("certificates", scraper_certificates),
 ]
 
 

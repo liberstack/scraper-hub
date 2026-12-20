@@ -1,6 +1,6 @@
 # Scraper Hub
 
-Coleta automática de 4 temas para devs e renderização em uma página estática. O pipeline roda a cada 12 horas no GitHub Actions, grava os resultados em JSON e o `index.html` lê esses arquivos.
+Coleta automática de 5 temas para devs e renderização em uma página estática. O pipeline roda a cada 12 horas no GitHub Actions, grava os resultados em JSON e o `index.html` lê esses arquivos.
 
 **Temas coletados**
 
@@ -10,6 +10,7 @@ Coleta automática de 4 temas para devs e renderização em uma página estátic
 | Projetos Python | GitHub Search API | `output/python_report.json` |
 | Developer News | Feeds RSS/Atom de sites selecionados + Hacker News filtrado | `output/news_report.json` |
 | Developer Resources | GitHub Search API | `output/resources_report.json` |
+| Certificados | GitHub Search API | `output/certificates_report.json` |
 
 Site publicado: https://liberstack.github.io/scraper-hub/
 
@@ -24,8 +25,9 @@ scraper-hub/
 ├── scripts/
 │   ├── config.json             # limites, queries e timeouts
 │   ├── export.py               # helpers compartilhados (config, HTTP, gravação)
-│   ├── main.py                 # orquestra os 4 scrapers
+│   ├── main.py                 # orquestra os 5 scrapers
 │   ├── requirements.txt
+│   ├── scraper_certificates.py
 │   ├── scraper_javascript.py
 │   ├── scraper_news.py
 │   ├── scraper_python.py
@@ -37,10 +39,10 @@ scraper-hub/
 ## Como funciona
 
 1. O workflow `Pipeline` dispara a cada 12 horas (00:00 e 12:00 UTC) ou manualmente.
-2. `scripts/main.py` roda os 4 scrapers em sequência.
+2. `scripts/main.py` roda os 5 scrapers em sequência.
 3. Cada scraper grava seu JSON em `output/`.
 4. O workflow commita `output/` de volta no repositório, só se algo mudou.
-5. O `index.html` faz `fetch` dos 4 JSONs e mostra tudo em abas, com filtro de texto.
+5. O `index.html` faz `fetch` dos 5 JSONs e mostra tudo em abas, com filtro de texto.
 
 Se um scraper falhar, os outros continuam e o JSON antigo dele é mantido. Um relatório vazio nunca sobrescreve um existente.
 
@@ -63,7 +65,7 @@ Depois abra http://localhost:8000.
 
 ### Token do GitHub (opcional)
 
-Sem token, a GitHub Search API limita a 10 buscas por minuto. Para rodar local com limite maior:
+Sem token, a GitHub Search API limita a 10 buscas por minuto (o pipeline faz 11, então a última pode falhar sem token). Para rodar local com limite maior:
 
 ```bash
 export GITHUB_TOKEN=seu_token
@@ -81,6 +83,7 @@ Tudo fica em `scripts/config.json`:
 | `javascript` / `python` | janela em dias, mínimo de estrelas e quantidade de itens |
 | `news` | lista de `feeds`, idade máxima das notícias, itens por feed e filtro do Hacker News |
 | `resources` | lista de queries, itens por query e limite total |
+| `certificates` | lista de queries, itens por query e limite total |
 | `github.delay_seconds` | pausa entre buscas, para respeitar o rate limit |
 | `timeout` | timeout das requisições, em segundos |
 
