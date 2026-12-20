@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:11:52Z",
+  "generated_at": "2026-12-20T20:10:52Z",
   "source": "GitHub Search API",
   "count": 30,
   "query": "language:javascript created:>=2026-11-20 stars:>=10",
@@ -8,7 +8,7 @@
       "name": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
       "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "stars": 9243,
+      "stars": 9244,
       "forks": 306,
       "language": "JavaScript",
       "topics": [],
@@ -19,7 +19,7 @@
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 8671,
+      "stars": 8673,
       "forks": 834,
       "language": "JavaScript",
       "topics": [
@@ -36,8 +36,8 @@
       "name": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 8299,
-      "forks": 562,
+      "stars": 8310,
+      "forks": 564,
       "language": "JavaScript",
       "topics": [
         "agent-skill",
@@ -53,8 +53,8 @@
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 6530,
-      "forks": 937,
+      "stars": 6544,
+      "forks": 943,
       "language": "JavaScript",
       "topics": [
         "ai-agent",
@@ -64,24 +64,24 @@
         "desktop-agent"
       ],
       "created_at": "2026-12-14T22:23:08Z",
-      "updated_at": "2026-12-20T19:03:53Z"
+      "updated_at": "2026-12-20T19:57:27Z"
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "stars": 5280,
-      "forks": 784,
+      "stars": 5313,
+      "forks": 787,
       "language": "JavaScript",
       "topics": [],
       "created_at": "2026-12-15T16:09:30Z",
-      "updated_at": "2026-12-20T17:39:04Z"
+      "updated_at": "2026-12-20T20:06:45Z"
     },
     {
       "name": "xikhar/papercraft",
       "url": "https://github.com/xikhar/papercraft",
       "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-      "stars": 4998,
+      "stars": 4999,
       "forks": 493,
       "language": "JavaScript",
       "topics": [],
@@ -92,7 +92,7 @@
       "name": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
-      "stars": 3313,
+      "stars": 3315,
       "forks": 253,
       "language": "JavaScript",
       "topics": [],
@@ -103,7 +103,7 @@
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": 2381,
+      "stars": 2382,
       "forks": 287,
       "language": "JavaScript",
       "topics": [],
@@ -131,7 +131,7 @@
       "name": "scrolltide/ai-studio-skill",
       "url": "https://github.com/scrolltide/ai-studio-skill",
       "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-      "stars": 1685,
+      "stars": 1689,
       "forks": 188,
       "language": "JavaScript",
       "topics": [
@@ -183,7 +183,7 @@
       "url": "https://github.com/Minglink/Antigravity-jailbreak",
       "description": "无限N代反重力破甲 v3.5.1 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 看门狗自愈 + 可回滚可升级。下载见 Releases",
       "stars": 1268,
-      "forks": 281,
+      "forks": 282,
       "language": "JavaScript",
       "topics": [
         "antigravity",
@@ -217,7 +217,7 @@
       "url": "https://github.com/SamG-Coder/ProcThreeTree",
       "description": "",
       "stars": 998,
-      "forks": 152,
+      "forks": 153,
       "language": "JavaScript",
       "topics": [],
       "created_at": "2026-12-11T20:35:36Z",
@@ -227,7 +227,7 @@
       "name": "blotato/contentskills",
       "url": "https://github.com/blotato/contentskills",
       "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
-      "stars": 968,
+      "stars": 969,
       "forks": 243,
       "language": "JavaScript",
       "topics": [
@@ -238,13 +238,13 @@
         "codex"
       ],
       "created_at": "2026-11-21T17:15:13Z",
-      "updated_at": "2026-12-20T19:11:45Z"
+      "updated_at": "2026-12-20T19:12:28Z"
     },
     {
       "name": "lumtekvn/lumreels",
       "url": "https://github.com/lumtekvn/lumreels",
       "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
-      "stars": 964,
+      "stars": 965,
       "forks": 289,
       "language": "JavaScript",
       "topics": [
@@ -261,7 +261,7 @@
       "name": "lovisdotio/cloud-lab",
       "url": "https://github.com/lovisdotio/cloud-lab",
       "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-      "stars": 953,
+      "stars": 954,
       "forks": 99,
       "language": "JavaScript",
       "topics": [],
@@ -283,7 +283,7 @@
       "name": "papapitufo/atlas",
       "url": "https://github.com/papapitufo/atlas",
       "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
-      "stars": 928,
+      "stars": 930,
       "forks": 69,
       "language": "JavaScript",
       "topics": [
@@ -334,7 +334,7 @@
       "name": "seek0999v2/Polaris",
       "url": "https://github.com/seek0999v2/Polaris",
       "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
-      "stars": 858,
+      "stars": 857,
       "forks": 5,
       "language": "JavaScript",
       "topics": [
@@ -351,8 +351,8 @@
       "name": "flowith-ai/awesome-gpt-6.3-astra",
       "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
       "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-      "stars": 845,
-      "forks": 91,
+      "stars": 846,
+      "forks": 92,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -385,7 +385,7 @@
       "name": "vovanphuc/HarmoChrono",
       "url": "https://github.com/vovanphuc/HarmoChrono",
       "description": "Reduce background noise, separate vocals from music, and use a voice sample to keep or mute one speaker in real time. Runs locally on CPU or in the browser with WebGPU or WebAssembly.",
-      "stars": 770,
+      "stars": 771,
       "forks": 132,
       "language": "JavaScript",
       "topics": [
@@ -436,8 +436,8 @@
       "name": "hg552/magpie-armor",
       "url": "https://github.com/hg552/magpie-armor",
       "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
-      "stars": 681,
-      "forks": 155,
+      "stars": 683,
+      "forks": 156,
       "language": "JavaScript",
       "topics": [
         "ai-red-teaming",
@@ -453,7 +453,7 @@
       "name": "jd-opensource/AnyDive",
       "url": "https://github.com/jd-opensource/AnyDive",
       "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-      "stars": 670,
+      "stars": 671,
       "forks": 60,
       "language": "JavaScript",
       "topics": [],

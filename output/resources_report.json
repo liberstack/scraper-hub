@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:12:08Z",
+  "generated_at": "2026-12-20T20:11:09Z",
   "source": "GitHub Search API",
   "count": 60,
   "queries": [
@@ -15,7 +15,7 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "stars": 404034,
-      "forks": 67364,
+      "forks": 67365,
       "language": "Python",
       "topics": [
         "books",
@@ -32,7 +32,7 @@
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "stars": 374190,
-      "forks": 45511,
+      "forks": 45512,
       "language": "TypeScript",
       "topics": [
         "angular-roadmap",
@@ -48,7 +48,7 @@
       "name": "trimstray/the-book-of-secret-knowledge",
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
       "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-      "stars": 267479,
+      "stars": 267492,
       "forks": 15161,
       "language": null,
       "topics": [
@@ -65,7 +65,7 @@
       "name": "justjavac/free-programming-books-zh_CN",
       "url": "https://github.com/justjavac/free-programming-books-zh_CN",
       "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
-      "stars": 119856,
+      "stars": 119855,
       "forks": 28190,
       "language": null,
       "topics": [
@@ -83,7 +83,7 @@
       "url": "https://github.com/tldr-pages/tldr",
       "description": "Collaborative cheatsheets for console commands 📚.",
       "stars": 64456,
-      "forks": 5667,
+      "forks": 5666,
       "language": "Markdown",
       "topics": [
         "android",
@@ -132,8 +132,8 @@
       "name": "gto76/python-cheatsheet",
       "url": "https://github.com/gto76/python-cheatsheet",
       "description": "Comprehensive Python Cheatsheet",
-      "stars": 39123,
-      "forks": 6687,
+      "stars": 39124,
+      "forks": 6688,
       "language": "Python",
       "topics": [
         "cheatsheet",
@@ -241,7 +241,7 @@
       "name": "trekhleb/learn-python",
       "url": "https://github.com/trekhleb/learn-python",
       "description": "📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations.",
-      "stars": 18767,
+      "stars": 18768,
       "forks": 3039,
       "language": "Python",
       "topics": [
@@ -607,7 +607,7 @@
       "name": "tanprathan/MobileApp-Pentest-Cheatsheet",
       "url": "https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet",
       "description": "The Mobile App Pentest cheat sheet was created to provide concise collection of high value information on specific mobile application penetration testing topics.",
-      "stars": 5330,
+      "stars": 5331,
       "forks": 1318,
       "language": null,
       "topics": [
@@ -731,7 +731,7 @@
       "name": "salmer/CppDeveloperRoadmap",
       "url": "https://github.com/salmer/CppDeveloperRoadmap",
       "description": "The roadmap for learning the C++ programming language for beginners and experienced devs.",
-      "stars": 3592,
+      "stars": 3593,
       "forks": 324,
       "language": "Python",
       "topics": [
