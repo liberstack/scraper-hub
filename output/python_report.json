@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:36:30Z",
+  "generated_at": "2026-12-20T20:54:09Z",
   "source": "GitHub Search API",
   "count": 30,
   "query": "language:python created:>=2026-11-20 stars:>=10",
@@ -8,8 +8,8 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 35870,
-      "forks": 6108,
+      "stars": 35890,
+      "forks": 6109,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -25,7 +25,7 @@
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 10996,
+      "stars": 10997,
       "forks": 806,
       "language": "Python",
       "topics": [
@@ -42,7 +42,7 @@
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 8241,
+      "stars": 8240,
       "forks": 893,
       "language": "Python",
       "topics": [
@@ -59,8 +59,8 @@
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 6225,
-      "forks": 323,
+      "stars": 6227,
+      "forks": 324,
       "language": "Python",
       "topics": [
         "llama-cpp",
@@ -129,7 +129,7 @@
         "linux"
       ],
       "created_at": "2026-12-08T11:49:20Z",
-      "updated_at": "2026-12-20T20:29:41Z"
+      "updated_at": "2026-12-20T20:49:08Z"
     },
     {
       "name": "Covex-Code/covex-neuron",
@@ -166,8 +166,8 @@
       "name": "zhojyu/nedo",
       "url": "https://github.com/zhojyu/nedo",
       "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-      "stars": 2480,
-      "forks": 264,
+      "stars": 2481,
+      "forks": 265,
       "language": "Python",
       "topics": [
         "neural-network",
@@ -210,7 +210,7 @@
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-      "stars": 2296,
+      "stars": 2302,
       "forks": 194,
       "language": "Python",
       "topics": [
@@ -227,8 +227,8 @@
       "name": "codeWithNitish01/OpenUltron",
       "url": "https://github.com/codeWithNitish01/OpenUltron",
       "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-      "stars": 2284,
-      "forks": 363,
+      "stars": 2289,
+      "forks": 364,
       "language": "Python",
       "topics": [
         "ai-assistant",
@@ -266,7 +266,7 @@
       "name": "emberian/swarmholler",
       "url": "https://github.com/emberian/swarmholler",
       "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "stars": 1929,
+      "stars": 1938,
       "forks": 210,
       "language": "Python",
       "topics": [],
@@ -346,28 +346,11 @@
       "updated_at": "2026-11-21T03:48:01Z"
     },
     {
-      "name": "NVlabs/nanolize",
-      "url": "https://github.com/NVlabs/nanolize",
-      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-      "stars": 1545,
-      "forks": 96,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm"
-      ],
-      "created_at": "2026-12-04T16:03:58Z",
-      "updated_at": "2026-12-20T04:50:53Z"
-    },
-    {
       "name": "TiElixir/blender-anything",
       "url": "https://github.com/TiElixir/blender-anything",
       "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 1543,
-      "forks": 113,
+      "stars": 1549,
+      "forks": 114,
       "language": "Python",
       "topics": [
         "3d-reconstruction",
@@ -380,11 +363,28 @@
       "updated_at": "2026-12-18T18:14:00Z"
     },
     {
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+      "stars": 1546,
+      "forks": 97,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm"
+      ],
+      "created_at": "2026-12-04T16:03:58Z",
+      "updated_at": "2026-12-20T04:50:53Z"
+    },
+    {
       "name": "Gradiated/grad",
       "url": "https://github.com/Gradiated/grad",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-      "stars": 1534,
-      "forks": 90,
+      "stars": 1535,
+      "forks": 91,
       "language": "Python",
       "topics": [
         "ai",
@@ -394,14 +394,14 @@
         "machine-learning"
       ],
       "created_at": "2026-11-26T23:13:51Z",
-      "updated_at": "2026-12-20T20:29:05Z"
+      "updated_at": "2026-12-20T20:49:22Z"
     },
     {
       "name": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "stars": 1501,
-      "forks": 273,
+      "stars": 1506,
+      "forks": 274,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-19T10:07:18Z",
