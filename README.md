@@ -8,7 +8,7 @@ Coleta automática de 4 temas para devs e renderização em uma página estátic
 |---|---|---|
 | Projetos JS | GitHub Search API | `output/javascript_report.json` |
 | Projetos Python | GitHub Search API | `output/python_report.json` |
-| Developer News | Hacker News (Algolia) + DEV | `output/news_report.json` |
+| Developer News | Feeds RSS/Atom de sites selecionados + Hacker News filtrado | `output/news_report.json` |
 | Developer Resources | GitHub Search API | `output/resources_report.json` |
 
 Site publicado: https://liberstack.github.io/scraper-hub/
@@ -79,10 +79,20 @@ Tudo fica em `scripts/config.json`:
 | Chave | O que controla |
 |---|---|
 | `javascript` / `python` | janela em dias, mínimo de estrelas e quantidade de itens |
-| `news` | quantidade por fonte e janela de dias do top do DEV |
+| `news` | lista de `feeds`, idade máxima das notícias, itens por feed e filtro do Hacker News |
 | `resources` | lista de queries, itens por query e limite total |
 | `github.delay_seconds` | pausa entre buscas, para respeitar o rate limit |
 | `timeout` | timeout das requisições, em segundos |
+
+### Curadoria do Developer News
+
+O News não aceita qualquer link. Só entram posts dos sites listados em `news.feeds` (RSS/Atom) e links do front page do Hacker News cujo domínio esteja em `news.hackernews.allowed_domains` e que tenham pelo menos `min_points` pontos.
+
+- **Adicionar um site**: inclua `{ "name": "Nome", "url": "https://site.com/feed" }` em `news.feeds`.
+- **Remover um site**: apague a linha dele.
+- **Desligar o Hacker News**: `"enabled": false`.
+
+Se um feed falhar (bloqueio, URL mudou), os outros continuam e o erro aparece no log do Actions e no campo `errors` do `news_report.json`.
 
 ## Deploy
 

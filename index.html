@@ -231,8 +231,8 @@
     function renderNews(item) {
       const parts = [
         item.source,
-        item.score + " pontos",
-        item.comments + " comentários",
+        item.score ? item.score + " pontos" : "",
+        item.comments ? item.comments + " comentários" : "",
         item.author || "",
         fmtDateTime(item.published_at)
       ].filter(Boolean);

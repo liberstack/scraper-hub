@@ -16,9 +16,76 @@
     "limit": 30
   },
   "news": {
-    "hackernews_limit": 30,
-    "devto_limit": 30,
-    "devto_top_days": 3
+    "max_age_days": 14,
+    "max_per_feed": 5,
+    "limit": 60,
+    "feeds": [
+      {
+        "name": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/feed/"
+      },
+      {
+        "name": "GitHub Blog",
+        "url": "https://github.blog/feed/"
+      },
+      {
+        "name": "InfoQ",
+        "url": "https://feed.infoq.com/"
+      },
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/rss/"
+      },
+      {
+        "name": "The New Stack",
+        "url": "https://thenewstack.io/feed/"
+      },
+      {
+        "name": "Martin Fowler",
+        "url": "https://martinfowler.com/feed.atom"
+      },
+      {
+        "name": "Smashing Magazine",
+        "url": "https://www.smashingmagazine.com/feed/"
+      },
+      {
+        "name": "Mozilla Hacks",
+        "url": "https://hacks.mozilla.org/feed/"
+      },
+      {
+        "name": "Node.js Blog",
+        "url": "https://nodejs.org/en/feed/blog.xml"
+      },
+      {
+        "name": "Real Python",
+        "url": "https://realpython.com/atom.xml"
+      }
+    ],
+    "hackernews": {
+      "enabled": true,
+      "min_points": 150,
+      "allowed_domains": [
+        "stackoverflow.blog",
+        "github.blog",
+        "infoq.com",
+        "cloudflare.com",
+        "thenewstack.io",
+        "martinfowler.com",
+        "smashingmagazine.com",
+        "mozilla.org",
+        "nodejs.org",
+        "realpython.com",
+        "python.org",
+        "arstechnica.com",
+        "netflixtechblog.com",
+        "engineering.fb.com",
+        "aws.amazon.com",
+        "blog.google",
+        "developers.googleblog.com",
+        "openai.com",
+        "anthropic.com"
+      ]
+    }
   },
   "resources": {
     "limit": 60,
