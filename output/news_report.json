@@ -1,186 +1,350 @@
 {
-  "generated_at": "2026-12-21T03:47:46Z",
+  "generated_at": "2026-12-21T20:44:42Z",
   "source": "Feeds RSS/Atom de sites selecionados + Hacker News (filtrado)",
-  "count": 42,
+  "count": 47,
   "items": [
     {
-      "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
-      "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+      "title": "Fragments: December 21",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "discussion_url": null,
+      "source": "Martin Fowler",
+      "score": null,
+      "comments": null,
+      "author": "Martin Fowler",
+      "published_at": "2026-12-21T20:38:00Z",
+      "tags": []
+    },
+    {
+      "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+      "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
       "discussion_url": null,
       "source": "The New Stack",
       "score": null,
       "comments": null,
-      "author": "Adrian Bridgwater",
-      "published_at": "2026-12-20T19:30:00Z",
+      "author": "Amanda Caswell",
+      "published_at": "2026-12-21T20:30:00Z",
+      "tags": [
+        "AI Agents",
+        "AI Models",
+        "Security"
+      ]
+    },
+    {
+      "title": "Deploying durable Kubernetes in the AI era",
+      "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Alex Wilhelm",
+      "published_at": "2026-12-21T20:22:23Z",
+      "tags": [
+        "Containers",
+        "Kubernetes",
+        "Platform Engineering",
+        "Podcast"
+      ]
+    },
+    {
+      "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+      "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Ritoban Mukherjee",
+      "published_at": "2026-12-21T20:00:00Z",
       "tags": [
         "AI"
       ]
     },
     {
-      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-      "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "discussion_url": "https://news.ycombinator.com/item?id=50995718",
+      "source": "Hacker News",
+      "score": 409,
+      "comments": 349,
+      "author": "_hmj",
+      "published_at": "2026-12-21T19:36:02Z",
+      "tags": [
+        "anthropic.com"
+      ]
+    },
+    {
+      "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+      "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Frederic Lardinois",
+      "published_at": "2026-12-21T19:30:00Z",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Large Language Models"
+      ]
+    },
+    {
+      "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+      "url": "https://thenewstack.io/claude-3d-builds-cad/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Amanda Caswell",
+      "published_at": "2026-12-21T19:30:00Z",
+      "tags": [
+        "AI Models",
+        "Emerging technologies",
+        "Hardware"
+      ]
+    },
+    {
+      "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "discussion_url": null,
       "source": "InfoQ",
       "score": null,
       "comments": null,
-      "author": "Sergio De Simone",
-      "published_at": "2026-12-20T18:00:00Z",
+      "author": "Michael Redlich",
+      "published_at": "2026-12-21T18:20:00Z",
       "tags": [
-        "AI coding agents",
-        "copilot",
-        "Large language models",
-        "github"
+        "Grails",
+        "JDK 28",
+        "Eclipse Conatia",
+        "Jakarta EE"
       ]
     },
     {
-      "title": "Your AI agent finished the job. Why does it still have access?",
-      "url": "https://thenewstack.io/1password-agents-standing-access/",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "discussion_url": null,
-      "source": "The New Stack",
+      "source": "GitHub Blog",
       "score": null,
       "comments": null,
-      "author": "Jennifer Riggins",
-      "published_at": "2026-12-20T18:00:00Z",
+      "author": "Elijah Newren",
+      "published_at": "2026-12-21T17:30:16Z",
       "tags": [
-        "AI",
-        "AI Agents",
-        "AI Engineering",
-        "Developer tools"
+        "Open Source",
+        "Git"
       ]
     },
     {
-      "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
-      "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+      "title": "So Your Agent Is Testing Its Own Assumptions",
+      "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
       "discussion_url": null,
-      "source": "The New Stack",
+      "source": "Stack Overflow Blog",
       "score": null,
       "comments": null,
-      "author": "Paul Sawers",
-      "published_at": "2026-12-20T14:58:30Z",
+      "author": "Saqib Jan",
+      "published_at": "2026-12-21T17:17:53Z",
       "tags": [
-        "AI",
-        "Developer tools",
+        "cc-by-sa",
+        "contributed",
+        "ai"
+      ]
+    },
+    {
+      "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+      "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+      "discussion_url": null,
+      "source": "Stack Overflow Blog",
+      "score": null,
+      "comments": null,
+      "author": "Erin Yepis",
+      "published_at": "2026-12-21T16:07:31Z",
+      "tags": [
+        "developer-survey"
+      ]
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "discussion_url": null,
+      "source": "GitHub Blog",
+      "score": null,
+      "comments": null,
+      "author": "Ashley Wolf",
+      "published_at": "2026-12-21T16:00:00Z",
+      "tags": [
+        "AI & ML",
+        "GitHub Copilot"
+      ]
+    },
+    {
+      "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+      "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Daniel Curtis",
+      "published_at": "2026-12-21T15:39:00Z",
+      "tags": [
+        "TypeScript",
         "JavaScript",
-        "TypeScript"
+        "Documentation",
+        "Agents"
       ]
     },
     {
-      "title": "Python's deque: Implement Efficient Queues and Stacks",
-      "url": "https://realpython.com/python-deque/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-20T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Exploring HTTPS With Python",
-      "url": "https://realpython.com/python-https/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-20T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Python's sum(): The Pythonic Way to Sum Values",
-      "url": "https://realpython.com/python-sum-function/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-20T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Invalid Syntax in Python: What It Means and How to Fix It",
-      "url": "https://realpython.com/invalid-syntax-python/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-20T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Build an LLM RAG Chatbot With LangChain",
-      "url": "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-20T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
-      "url": "https://thenewstack.io/ai-code-review-rubric-2/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Zziwa Raymond Ian",
-      "published_at": "2026-12-19T16:30:00Z",
-      "tags": [
-        "AI Engineering",
-        "Developer tools",
-        "Software Development",
-        "sponsor-andela"
-      ]
-    },
-    {
-      "title": "Your agent’s answer was wrong. Every dashboard showed green.",
-      "url": "https://thenewstack.io/ai-agent-observability-decisions/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Sonam Jain",
-      "published_at": "2026-12-19T15:30:00Z",
-      "tags": [
-        "AI Agents",
-        "AI Operations",
-        "Observability",
-        "sponsor-acceldata"
-      ]
-    },
-    {
-      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+      "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "discussion_url": null,
       "source": "InfoQ",
       "score": null,
       "comments": null,
-      "author": "Andrew Hoblitzell",
-      "published_at": "2026-12-19T14:17:00Z",
+      "author": "Leela Kumili",
+      "published_at": "2026-12-21T14:36:00Z",
       "tags": [
-        "AI coding agents",
-        "QCon AI New York 2026",
-        "AI, ML & Data Engineering",
-        "Culture & Methods"
+        "Safety",
+        "Event Driven Architecture",
+        "Apache Flink",
+        "Event Stream Processing"
       ]
     },
     {
-      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "discussion_url": null,
+      "source": "Cloudflare Blog",
+      "score": null,
+      "comments": null,
+      "author": "Andrew Jeffery",
+      "published_at": "2026-12-21T14:00:00Z",
+      "tags": [
+        "DDoS",
+        "Engineering",
+        "Product News",
+        "Security"
+      ]
+    },
+    {
+      "title": "Linear Algebra in Python: Matrix Inverses and Least Squares",
+      "url": "https://realpython.com/python-linear-algebra/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-21T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Using the \"and\" Boolean Operator in Python",
+      "url": "https://realpython.com/python-and-operator/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-21T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Using the \"not\" Boolean Operator in Python",
+      "url": "https://realpython.com/python-not-operator/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-21T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Django Templates: Built-in Tags and Filters",
+      "url": "https://realpython.com/django-templates-tags-filters/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-21T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Representing Rational Numbers With Python Fractions",
+      "url": "https://realpython.com/python-fractions/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-21T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50990681",
+      "source": "Hacker News",
+      "score": 451,
+      "comments": 344,
+      "author": "thm",
+      "published_at": "2026-12-21T13:58:01Z",
+      "tags": [
+        "openai.com"
+      ]
+    },
+    {
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50990663",
+      "source": "Hacker News",
+      "score": 280,
+      "comments": 115,
+      "author": "chaos_emergent",
+      "published_at": "2026-12-21T13:56:21Z",
+      "tags": [
+        "openai.com"
+      ]
+    },
+    {
+      "title": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability",
+      "url": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "discussion_url": null,
       "source": "InfoQ",
       "score": null,
       "comments": null,
-      "author": "Renato Losio",
-      "published_at": "2026-12-19T10:29:00Z",
+      "author": "Craig Risi",
+      "published_at": "2026-12-21T12:00:00Z",
       "tags": [
-        "Cloud Computing",
-        "Serverless",
-        "Cost Optimization",
-        "FinOps"
+        "Big Data",
+        "S3",
+        "migration",
+        "AWS"
+      ]
+    },
+    {
+      "title": "What Can We Do to Stay Human in the Age of AI",
+      "url": "https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Ben Linders",
+      "published_at": "2026-12-21T11:19:00Z",
+      "tags": [
+        "Safety",
+        "StoryTeller",
+        "Ethical AI",
+        "Agile Conferences"
+      ]
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50982847",
+      "source": "Hacker News",
+      "score": 549,
+      "comments": 578,
+      "author": "hatgfx",
+      "published_at": "2026-12-20T23:00:07Z",
+      "tags": [
+        "openai.com"
       ]
     },
     {
@@ -214,22 +378,6 @@
       ]
     },
     {
-      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Andrew Hoblitzell",
-      "published_at": "2026-12-18T16:18:00Z",
-      "tags": [
-        "Security",
-        "Agents",
-        "QCon AI New York 2026",
-        "AI, ML & Data Engineering"
-      ]
-    },
-    {
       "title": "Adding custom CodeQL queries to Code Scanning",
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
       "discussion_url": null,
@@ -257,22 +405,6 @@
         "contributed",
         "cc-by-sa",
         "ai"
-      ]
-    },
-    {
-      "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
-      "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Leela Kumili",
-      "published_at": "2026-12-18T14:16:00Z",
-      "tags": [
-        "Database",
-        "Oracle",
-        "Deployment / Datacenter",
-        "Evolutionary Architecture"
       ]
     },
     {
@@ -427,21 +559,6 @@
       ]
     },
     {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "discussion_url": null,
-      "source": "GitHub Blog",
-      "score": null,
-      "comments": null,
-      "author": "Paull Young",
-      "published_at": "2026-12-15T16:00:00Z",
-      "tags": [
-        "AI & ML",
-        "GitHub Copilot",
-        "sustainability"
-      ]
-    },
-    {
       "title": "Fragments: December 15",
       "url": "https://martinfowler.com/fragments/2026-12-15.html",
       "discussion_url": null,
@@ -464,54 +581,6 @@
       "tags": []
     },
     {
-      "title": "Data is a civil liberties issue",
-      "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
-      "discussion_url": null,
-      "source": "Stack Overflow Blog",
-      "score": null,
-      "comments": null,
-      "author": "Phoebe Sajor",
-      "published_at": "2026-12-15T08:40:00Z",
-      "tags": [
-        "podcast",
-        "se-tech",
-        "se-stackoverflow",
-        "governance"
-      ]
-    },
-    {
-      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "discussion_url": null,
-      "source": "Cloudflare Blog",
-      "score": null,
-      "comments": null,
-      "author": "Halsey Bertenthal",
-      "published_at": "2026-12-14T17:16:25Z",
-      "tags": [
-        "AI",
-        "Bots",
-        "Legal",
-        "Security"
-      ]
-    },
-    {
-      "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
-      "url": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/",
-      "discussion_url": null,
-      "source": "Stack Overflow Blog",
-      "score": null,
-      "comments": null,
-      "author": "Ryan Donovan",
-      "published_at": "2026-12-14T16:04:08Z",
-      "tags": [
-        "qa",
-        "security",
-        "running-software",
-        "se-tech"
-      ]
-    },
-    {
       "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
       "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
       "discussion_url": null,
@@ -521,19 +590,6 @@
       "author": "hello@smashingmagazine.com (Soumyo Chaki)",
       "published_at": "2026-12-11T08:00:00Z",
       "tags": []
-    },
-    {
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "discussion_url": null,
-      "source": "GitHub Blog",
-      "score": null,
-      "comments": null,
-      "author": "Alexis Wales",
-      "published_at": "2026-12-10T22:01:44Z",
-      "tags": [
-        "Security"
-      ]
     },
     {
       "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",

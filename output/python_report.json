@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:47:44Z",
+  "generated_at": "2026-12-21T20:44:40Z",
   "source": "GitHub Search API",
   "count": 30,
   "query": "language:python created:>=2026-11-21 stars:>=10",
@@ -8,8 +8,8 @@
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 36538,
-      "forks": 6207,
+      "stars": 38338,
+      "forks": 6463,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -19,14 +19,14 @@
         "gemini"
       ],
       "created_at": "2026-12-15T00:03:35Z",
-      "updated_at": "2026-12-18T07:10:27Z"
+      "updated_at": "2026-12-21T03:58:22Z"
     },
     {
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 11038,
-      "forks": 808,
+      "stars": 11197,
+      "forks": 817,
       "language": "Python",
       "topics": [
         "ccpa",
@@ -36,14 +36,14 @@
         "gdpr"
       ],
       "created_at": "2026-11-26T17:53:07Z",
-      "updated_at": "2026-12-21T00:36:34Z"
+      "updated_at": "2026-12-21T16:47:55Z"
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 8269,
-      "forks": 900,
+      "stars": 8343,
+      "forks": 915,
       "language": "Python",
       "topics": [
         "abliterated",
@@ -53,14 +53,14 @@
         "local-ai"
       ],
       "created_at": "2026-12-10T16:25:28Z",
-      "updated_at": "2026-12-18T20:22:39Z"
+      "updated_at": "2026-12-21T07:18:02Z"
     },
     {
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "stars": 6504,
-      "forks": 331,
+      "stars": 7072,
+      "forks": 346,
       "language": "Python",
       "topics": [
         "llama-cpp",
@@ -70,14 +70,14 @@
         "music-generation"
       ],
       "created_at": "2026-12-11T04:21:45Z",
-      "updated_at": "2026-12-21T02:05:23Z"
+      "updated_at": "2026-12-21T13:18:21Z"
     },
     {
       "name": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
       "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "stars": 5865,
-      "forks": 486,
+      "stars": 5931,
+      "forks": 489,
       "language": "Python",
       "topics": [],
       "created_at": "2026-11-25T03:33:15Z",
@@ -87,8 +87,8 @@
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4756,
-      "forks": 706,
+      "stars": 4769,
+      "forks": 707,
       "language": "Python",
       "topics": [
         "algorithmic-trading",
@@ -101,8 +101,8 @@
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 4117,
-      "forks": 894,
+      "stars": 4128,
+      "forks": 895,
       "language": "Python",
       "topics": [
         "algorithmic-trading",
@@ -118,7 +118,7 @@
       "name": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
       "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
-      "stars": 3720,
+      "stars": 3738,
       "forks": 341,
       "language": "Python",
       "topics": [
@@ -129,14 +129,14 @@
         "linux"
       ],
       "created_at": "2026-12-08T11:49:20Z",
-      "updated_at": "2026-12-20T23:39:52Z"
+      "updated_at": "2026-12-21T20:42:33Z"
     },
     {
       "name": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
       "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "stars": 3460,
-      "forks": 1788,
+      "stars": 3453,
+      "forks": 1780,
       "language": "Python",
       "topics": [
         "aws-trainium",
@@ -146,14 +146,14 @@
         "nki"
       ],
       "created_at": "2026-12-05T14:06:06Z",
-      "updated_at": "2026-12-20T18:37:57Z"
+      "updated_at": "2026-12-21T20:37:10Z"
     },
     {
       "name": "RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": 3307,
-      "forks": 397,
+      "stars": 3327,
+      "forks": 401,
       "language": "Python",
       "topics": [
         "awesome-list",
@@ -163,11 +163,45 @@
       "updated_at": "2026-12-10T21:54:21Z"
     },
     {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "stars": 2794,
+      "forks": 241,
+      "language": "Python",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools"
+      ],
+      "created_at": "2026-12-18T20:56:48Z",
+      "updated_at": "2026-12-21T20:33:15Z"
+    },
+    {
+      "name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+      "stars": 2648,
+      "forks": 413,
+      "language": "Python",
+      "topics": [
+        "ai-assistant",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron"
+      ],
+      "created_at": "2026-11-28T06:10:41Z",
+      "updated_at": "2026-12-21T19:09:29Z"
+    },
+    {
       "name": "zhojyu/nedo",
       "url": "https://github.com/zhojyu/nedo",
       "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-      "stars": 2496,
-      "forks": 268,
+      "stars": 2530,
+      "forks": 275,
       "language": "Python",
       "topics": [
         "neural-network",
@@ -179,122 +213,105 @@
       "updated_at": "2026-12-14T13:23:39Z"
     },
     {
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
-      "stars": 2465,
-      "forks": 212,
-      "language": "Python",
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools"
-      ],
-      "created_at": "2026-12-18T20:56:48Z",
-      "updated_at": "2026-12-21T00:10:59Z"
-    },
-    {
-      "name": "codeWithNitish01/OpenUltron",
-      "url": "https://github.com/codeWithNitish01/OpenUltron",
-      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-      "stars": 2367,
-      "forks": 374,
-      "language": "Python",
-      "topics": [
-        "ai-assistant",
-        "jarvis",
-        "llm",
-        "local-first",
-        "nemotron"
-      ],
-      "created_at": "2026-11-28T06:10:41Z",
-      "updated_at": "2026-12-21T00:41:49Z"
-    },
-    {
       "name": "LumineResearch/Lumine2",
       "url": "https://github.com/LumineResearch/Lumine2",
       "description": "",
-      "stars": 2365,
-      "forks": 290,
+      "stars": 2384,
+      "forks": 292,
       "language": "Python",
       "topics": [],
       "created_at": "2026-11-30T13:16:58Z",
       "updated_at": "2026-12-21T02:10:36Z"
     },
     {
-      "name": "datawhalechina/how-agentic",
-      "url": "https://github.com/datawhalechina/how-agentic",
-      "description": "📚 《从零开始设计智能体》",
-      "stars": 2094,
-      "forks": 221,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-04T11:00:47Z",
-      "updated_at": "2026-12-21T02:16:18Z"
-    },
-    {
-      "name": "emberian/swarmholler",
-      "url": "https://github.com/emberian/swarmholler",
-      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "stars": 2069,
-      "forks": 224,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-16T21:24:57Z",
-      "updated_at": "2026-12-17T01:41:57Z"
-    },
-    {
-      "name": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "stars": 2041,
-      "forks": 261,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-02T20:52:39Z",
-      "updated_at": "2026-12-03T20:44:32Z"
-    },
-    {
       "name": "shengshu-ai/Vidu-S3",
       "url": "https://github.com/shengshu-ai/Vidu-S3",
       "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-      "stars": 1964,
-      "forks": 259,
+      "stars": 2369,
+      "forks": 308,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-07T12:41:56Z",
       "updated_at": "2026-12-10T06:09:27Z"
     },
     {
-      "name": "wespreadjam/openaeo",
-      "url": "https://github.com/wespreadjam/openaeo",
-      "description": "",
-      "stars": 1832,
-      "forks": 183,
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "stars": 2283,
+      "forks": 3,
+      "language": "Python",
+      "topics": [
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-girl",
+        "ai-waifu",
+        "aigirl"
+      ],
+      "created_at": "2026-12-17T18:51:24Z",
+      "updated_at": "2026-12-17T18:51:53Z"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "stars": 2275,
+      "forks": 252,
       "language": "Python",
       "topics": [],
-      "created_at": "2026-11-29T19:24:32Z",
-      "updated_at": "2026-12-01T08:18:23Z"
+      "created_at": "2026-12-16T21:24:57Z",
+      "updated_at": "2026-12-17T01:41:57Z"
+    },
+    {
+      "name": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "stars": 2206,
+      "forks": 232,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-04T11:00:47Z",
+      "updated_at": "2026-12-21T02:16:18Z"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 2053,
+      "forks": 266,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-02T20:52:39Z",
+      "updated_at": "2026-12-03T20:44:32Z"
     },
     {
       "name": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "stars": 1700,
-      "forks": 297,
+      "stars": 1937,
+      "forks": 332,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-19T10:07:18Z",
       "updated_at": "2026-12-19T10:30:45Z"
     },
     {
+      "name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "description": "",
+      "stars": 1849,
+      "forks": 185,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-29T19:24:32Z",
+      "updated_at": "2026-12-01T08:18:23Z"
+    },
+    {
       "name": "TiElixir/blender-anything",
       "url": "https://github.com/TiElixir/blender-anything",
       "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 1646,
-      "forks": 120,
+      "stars": 1838,
+      "forks": 138,
       "language": "Python",
       "topics": [
         "3d-reconstruction",
@@ -304,13 +321,13 @@
         "claude-code"
       ],
       "created_at": "2026-12-16T12:56:18Z",
-      "updated_at": "2026-12-21T02:13:38Z"
+      "updated_at": "2026-12-21T19:24:42Z"
     },
     {
       "name": "Dgkncn/g1-acq-plus",
       "url": "https://github.com/Dgkncn/g1-acq-plus",
       "description": "🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub",
-      "stars": 1640,
+      "stars": 1641,
       "forks": 367,
       "language": "Python",
       "topics": [],
@@ -318,10 +335,21 @@
       "updated_at": "2026-12-06T23:30:34Z"
     },
     {
+      "name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "stars": 1638,
+      "forks": 476,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-30T23:33:35Z",
+      "updated_at": "2026-12-01T15:02:46Z"
+    },
+    {
       "name": "seeARMS/keystone",
       "url": "https://github.com/seeARMS/keystone",
       "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
-      "stars": 1630,
+      "stars": 1637,
       "forks": 185,
       "language": "Python",
       "topics": [
@@ -332,24 +360,13 @@
         "home-assistant"
       ],
       "created_at": "2026-12-01T19:40:17Z",
-      "updated_at": "2026-12-21T02:57:04Z"
-    },
-    {
-      "name": "NebuSec/ArtexPot",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "description": "Honeypots that hack the hacking agent back",
-      "stars": 1622,
-      "forks": 473,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-30T23:33:35Z",
-      "updated_at": "2026-12-01T15:02:46Z"
+      "updated_at": "2026-12-21T20:30:38Z"
     },
     {
       "name": "sybil-solutions/skill-distill",
       "url": "https://github.com/sybil-solutions/skill-distill",
       "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
-      "stars": 1601,
+      "stars": 1616,
       "forks": 165,
       "language": "Python",
       "topics": [],
@@ -360,8 +377,8 @@
       "name": "NVlabs/nanolize",
       "url": "https://github.com/NVlabs/nanolize",
       "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-      "stars": 1558,
-      "forks": 98,
+      "stars": 1576,
+      "forks": 99,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -371,14 +388,14 @@
         "llm"
       ],
       "created_at": "2026-12-04T16:03:58Z",
-      "updated_at": "2026-12-20T04:50:53Z"
+      "updated_at": "2026-12-21T20:27:07Z"
     },
     {
       "name": "Gradiated/grad",
       "url": "https://github.com/Gradiated/grad",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-      "stars": 1541,
-      "forks": 91,
+      "stars": 1568,
+      "forks": 94,
       "language": "Python",
       "topics": [
         "ai",
@@ -388,14 +405,14 @@
         "machine-learning"
       ],
       "created_at": "2026-11-26T23:13:51Z",
-      "updated_at": "2026-12-21T00:54:36Z"
+      "updated_at": "2026-12-21T20:44:32Z"
     },
     {
       "name": "mikutyan4/P-Accept",
       "url": "https://github.com/mikutyan4/P-Accept",
       "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-      "stars": 1493,
-      "forks": 88,
+      "stars": 1555,
+      "forks": 95,
       "language": "Python",
       "topics": [
         "academic-writing",
@@ -405,35 +422,24 @@
         "llm-evaluation"
       ],
       "created_at": "2026-12-08T08:20:41Z",
-      "updated_at": "2026-12-20T05:19:18Z"
+      "updated_at": "2026-12-21T15:46:37Z"
     },
     {
-      "name": "RX-003/g1-multiline-research",
-      "url": "https://github.com/RX-003/g1-multiline-research",
-      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-      "stars": 1395,
-      "forks": 507,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-03T15:07:52Z",
-      "updated_at": "2026-12-07T13:19:51Z"
-    },
-    {
-      "name": "maobao-ai/banana3-25d-parallax",
-      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
-      "stars": 1374,
-      "forks": 138,
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "stars": 1440,
+      "forks": 0,
       "language": "Python",
       "topics": [
-        "2-5d",
-        "agent-skills",
-        "ai-video",
-        "antigravity",
-        "ffmpeg"
+        "9anime",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-generator-tools"
       ],
-      "created_at": "2026-12-09T16:31:18Z",
-      "updated_at": "2026-12-15T15:16:31Z"
+      "created_at": "2026-12-17T18:20:29Z",
+      "updated_at": "2026-12-17T18:21:20Z"
     }
   ]
 }
