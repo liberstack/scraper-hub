@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:54:28Z",
+  "generated_at": "2026-12-21T03:48:04Z",
   "source": "Fontes curadas: documentação oficial, acadêmico e cursos gratuitos",
   "count": 30,
   "items": [
@@ -122,7 +122,7 @@
       "source": "GitHub",
       "stars": 11228,
       "online": true,
-      "updated_at": "2026-12-20T16:12:42Z"
+      "updated_at": "2026-12-21T02:49:12Z"
     },
     {
       "name": "CS50",
@@ -197,7 +197,7 @@
       "category": "Acadêmico",
       "provider": "ossu",
       "source": "GitHub",
-      "stars": 213788,
+      "stars": 213800,
       "online": true,
       "updated_at": "2026-12-09T03:50:07Z"
     },
@@ -285,7 +285,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "EbookFoundation",
       "source": "GitHub",
-      "stars": 404033,
+      "stars": 404040,
       "online": true,
       "updated_at": "2026-12-17T04:14:19Z"
     },
@@ -296,7 +296,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "kamranahmedse",
       "source": "GitHub",
-      "stars": 374191,
+      "stars": 374201,
       "online": true,
       "updated_at": "2026-12-18T17:30:58Z"
     },
@@ -307,7 +307,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "freeCodeCamp",
       "source": "GitHub",
-      "stars": 460427,
+      "stars": 460430,
       "online": true,
       "updated_at": "2026-12-20T04:31:40Z"
     },
@@ -329,7 +329,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "microsoft",
       "source": "GitHub",
-      "stars": 97346,
+      "stars": 97348,
       "online": true,
       "updated_at": "2026-12-11T01:21:34Z"
     }
