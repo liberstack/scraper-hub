@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-12-21T20:44:42Z",
+  "generated_at": "2026-12-22T05:22:34Z",
   "source": "Feeds RSS/Atom de sites selecionados + Hacker News (filtrado)",
-  "count": 47,
+  "count": 46,
   "items": [
+    {
+      "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+      "url": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Mark Silvester",
+      "published_at": "2026-12-21T22:12:00Z",
+      "tags": [
+        "Observability",
+        "Agents",
+        "Incident Response",
+        "DevOps"
+      ]
+    },
     {
       "title": "Fragments: December 21",
       "url": "https://martinfowler.com/fragments/2026-12-21.html",
@@ -63,8 +79,8 @@
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "discussion_url": "https://news.ycombinator.com/item?id=50995718",
       "source": "Hacker News",
-      "score": 409,
-      "comments": 349,
+      "score": 1084,
+      "comments": 1230,
       "author": "_hmj",
       "published_at": "2026-12-21T19:36:02Z",
       "tags": [
@@ -111,10 +127,10 @@
       "author": "Michael Redlich",
       "published_at": "2026-12-21T18:20:00Z",
       "tags": [
-        "Grails",
+        "Jakarta EE",
         "JDK 28",
-        "Eclipse Conatia",
-        "Jakarta EE"
+        "Java",
+        "Grails"
       ]
     },
     {
@@ -184,9 +200,9 @@
       "published_at": "2026-12-21T15:39:00Z",
       "tags": [
         "TypeScript",
-        "JavaScript",
         "Documentation",
-        "Agents"
+        "Agents",
+        "JavaScript"
       ]
     },
     {
@@ -199,10 +215,10 @@
       "author": "Leela Kumili",
       "published_at": "2026-12-21T14:36:00Z",
       "tags": [
-        "Safety",
-        "Event Driven Architecture",
+        "Real Time",
         "Apache Flink",
-        "Event Stream Processing"
+        "Event Driven Architecture",
+        "Safety"
       ]
     },
     {
@@ -281,8 +297,8 @@
       "url": "https://openai.com/index/voyager/",
       "discussion_url": "https://news.ycombinator.com/item?id=50990681",
       "source": "Hacker News",
-      "score": 451,
-      "comments": 344,
+      "score": 587,
+      "comments": 401,
       "author": "thm",
       "published_at": "2026-12-21T13:58:01Z",
       "tags": [
@@ -294,8 +310,8 @@
       "url": "https://openai.com/index/gpt-ada-physics/",
       "discussion_url": "https://news.ycombinator.com/item?id=50990663",
       "source": "Hacker News",
-      "score": 280,
-      "comments": 115,
+      "score": 353,
+      "comments": 163,
       "author": "chaos_emergent",
       "published_at": "2026-12-21T13:56:21Z",
       "tags": [
@@ -312,39 +328,10 @@
       "author": "Craig Risi",
       "published_at": "2026-12-21T12:00:00Z",
       "tags": [
-        "Big Data",
-        "S3",
         "migration",
-        "AWS"
-      ]
-    },
-    {
-      "title": "What Can We Do to Stay Human in the Age of AI",
-      "url": "https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Ben Linders",
-      "published_at": "2026-12-21T11:19:00Z",
-      "tags": [
-        "Safety",
-        "StoryTeller",
-        "Ethical AI",
-        "Agile Conferences"
-      ]
-    },
-    {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50982847",
-      "source": "Hacker News",
-      "score": 549,
-      "comments": 578,
-      "author": "hatgfx",
-      "published_at": "2026-12-20T23:00:07Z",
-      "tags": [
-        "openai.com"
+        "AWS",
+        "S3",
+        "Big Data"
       ]
     },
     {

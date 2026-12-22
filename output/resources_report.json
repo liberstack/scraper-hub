@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:45:01Z",
+  "generated_at": "2026-12-22T05:22:53Z",
   "source": "Fontes curadas: documentação oficial, acadêmico e cursos gratuitos",
   "count": 30,
   "items": [
@@ -120,9 +120,9 @@
       "category": "Documentação oficial",
       "provider": "mdn",
       "source": "GitHub",
-      "stars": 11228,
+      "stars": 11232,
       "online": true,
-      "updated_at": "2026-12-21T14:02:27Z"
+      "updated_at": "2026-12-22T00:53:27Z"
     },
     {
       "name": "CS50",
@@ -197,7 +197,7 @@
       "category": "Acadêmico",
       "provider": "ossu",
       "source": "GitHub",
-      "stars": 213844,
+      "stars": 213875,
       "online": true,
       "updated_at": "2026-12-09T03:50:07Z"
     },
@@ -285,9 +285,9 @@
       "category": "Cursos e livros gratuitos",
       "provider": "EbookFoundation",
       "source": "GitHub",
-      "stars": 404092,
+      "stars": 404131,
       "online": true,
-      "updated_at": "2026-12-21T18:16:00Z"
+      "updated_at": "2026-12-21T23:07:30Z"
     },
     {
       "name": "nilbuild/developer-roadmap",
@@ -296,7 +296,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "kamranahmedse",
       "source": "GitHub",
-      "stars": 374231,
+      "stars": 374279,
       "online": true,
       "updated_at": "2026-12-21T17:30:44Z"
     },
@@ -307,9 +307,9 @@
       "category": "Cursos e livros gratuitos",
       "provider": "freeCodeCamp",
       "source": "GitHub",
-      "stars": 460447,
+      "stars": 460464,
       "online": true,
-      "updated_at": "2026-12-21T17:48:47Z"
+      "updated_at": "2026-12-21T21:36:28Z"
     },
     {
       "name": "TheOdinProject/curriculum",
@@ -329,7 +329,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "microsoft",
       "source": "GitHub",
-      "stars": 97347,
+      "stars": 97352,
       "online": true,
       "updated_at": "2026-12-11T01:21:34Z"
     }
