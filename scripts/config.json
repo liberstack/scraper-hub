@@ -2,9 +2,9 @@
   "user_agent": "scraper-hub/1.0 (+https://github.com)",
   "timeout": 20,
   "news": {
-    "max_age_days": 14,
-    "max_per_feed": 5,
-    "limit": 60,
+    "max_age_days": 30,
+    "max_per_feed": 10,
+    "limit": 300,
     "feeds": [
       {
         "name": "Stack Overflow Blog",
@@ -41,11 +41,107 @@
       {
         "name": "Node.js Blog",
         "url": "https://nodejs.org/en/feed/blog.xml"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"
+      },
+      {
+        "name": "The Register",
+        "url": "https://www.theregister.com/headlines.atom"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/feed/"
+      },
+      {
+        "name": "BBC Technology",
+        "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+      },
+      {
+        "name": "The Guardian Tech",
+        "url": "https://www.theguardian.com/uk/technology/rss"
+      },
+      {
+        "name": "Computer Weekly",
+        "url": "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml"
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/"
+      },
+      {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/feeds/topic/computing.rss"
+      },
+      {
+        "name": "SD Times",
+        "url": "https://sdtimes.com/feed/"
+      },
+      {
+        "name": "LWN",
+        "url": "https://lwn.net/headlines/rss"
+      },
+      {
+        "name": "The Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/feed"
+      },
+      {
+        "name": "AWS News Blog",
+        "url": "https://aws.amazon.com/blogs/aws/feed/"
+      },
+      {
+        "name": "Microsoft DevBlogs",
+        "url": "https://devblogs.microsoft.com/feed/"
+      },
+      {
+        "name": "TypeScript Blog",
+        "url": "https://devblogs.microsoft.com/typescript/feed/"
+      },
+      {
+        "name": "Meta Engineering",
+        "url": "https://engineering.fb.com/feed/"
+      },
+      {
+        "name": "Netflix TechBlog",
+        "url": "https://netflixtechblog.com/feed"
+      },
+      {
+        "name": "Chrome Developers",
+        "url": "https://developer.chrome.com/static/blog/feed.xml"
+      },
+      {
+        "name": "web.dev",
+        "url": "https://web.dev/static/blog/feed.xml"
+      },
+      {
+        "name": "WebKit",
+        "url": "https://webkit.org/feed/"
+      },
+      {
+        "name": "CSS-Tricks",
+        "url": "https://css-tricks.com/feed/"
+      },
+      {
+        "name": "Rust Blog",
+        "url": "https://blog.rust-lang.org/feed.xml"
+      },
+      {
+        "name": "Go Blog",
+        "url": "https://go.dev/blog/feed.atom"
+      },
+      {
+        "name": "Docker Blog",
+        "url": "https://www.docker.com/blog/feed/"
+      },
+      {
+        "name": "Kubernetes Blog",
+        "url": "https://kubernetes.io/feed.xml"
       }
     ],
     "hackernews": {
       "enabled": true,
-      "min_points": 150,
+      "min_points": 100,
       "allowed_domains": [
         "stackoverflow.blog",
         "github.blog",
@@ -64,7 +160,19 @@
         "blog.google",
         "developers.googleblog.com",
         "openai.com",
-        "anthropic.com"
+        "anthropic.com",
+        "theregister.com",
+        "techcrunch.com",
+        "bbc.com",
+        "bbc.co.uk",
+        "theguardian.com",
+        "technologyreview.com",
+        "ieee.org",
+        "lwn.net",
+        "rust-lang.org",
+        "go.dev",
+        "webkit.org",
+        "microsoft.com"
       ]
     },
     "block_title": [
@@ -75,7 +183,15 @@
       "privacy policy",
       "\\bQ&A on\\b.*hiring",
       "^fragments:",
-      "\\b(giveaway|discount|coupon|black friday)\\b"
-    ]
+      "\\b(giveaway|discount|coupon|black friday)\\b",
+      "\\bdeals?\\b",
+      "\\bpodcast\\b",
+      "\\bbest .+ (to buy|of 20\\d\\d)"
+    ],
+    "min_items": 100,
+    "stackoverflow": {
+      "enabled": true,
+      "limit": 30
+    }
   }
 }

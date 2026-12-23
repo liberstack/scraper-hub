@@ -7,6 +7,7 @@ Em vez de aceitar qualquer link, só entram:
 
 Para adicionar ou remover uma fonte, edite o config.json (não precisa mexer aqui).
 """
+import html
 import re
 import sys
 import time
@@ -22,6 +23,7 @@ import export
 
 OUTPUT_FILE = "news_report.json"
 HN_URL = "https://hn.algolia.com/api/v1/search"
+SO_URL = "https://api.stackexchange.com/2.3/questions"
 DATE_FORMAT = "%Y-%m-%dT%H:%M:%SZ"
 
 
@@ -219,6 +221,24 @@ def fetch_hackernews(config):
     return items
 
 
+def fetch_stackoverflow(config):
+    """Perguntas em alta no Stack Overflow, pela API oficial."""
+    data = export.fetch_json(SO_URL, config, params={
+        "site": "stackoverflow", "sort": "hot", "order": "desc",
+        "pagesize": config["news"]["stackoverflow"]["limit"]})
+    return [{
+        "title": html.unescape(q["title"]),
+        "url": q["link"],
+        "discussion_url": None,
+        "source": "Stack Overflow (perguntas)",
+        "score": q.get("score"),
+        "comments": q.get("answer_count"),
+        "author": None,
+        "published_at": datetime.fromtimestamp(q["creation_date"], timezone.utc).strftime(DATE_FORMAT),
+        "tags": q.get("tags", [])[:4],
+    } for q in data.get("items", [])]
+
+
 # ---------------------------------------------------------------- qualidade
 
 def is_junk(title, patterns):
@@ -274,8 +294,14 @@ def run(config):
         except RuntimeError as exc:
             errors.append({"source": "Hacker News", "url": HN_URL, "error": str(exc)})
 
+    if cfg["stackoverflow"]["enabled"]:
+        try:
+            items.extend(fetch_stackoverflow(config))
+        except RuntimeError as exc:
+            errors.append({"source": "Stack Overflow", "url": SO_URL, "error": str(exc)})
+
     items = dedupe([i for i in items if not is_junk(i["title"], cfg["block_title"])])
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=16) as pool:
         checked = list(pool.map(lambda i: check_link(i, config), items))
     good = dedupe([i for i in checked if i])
     print(f"{len(items) - len(good)} links descartados")

@@ -21,6 +21,11 @@ Gera `output/news_report.json` e `output/news_report.md`.
 
 Cada link é aberto na coleta; 404, erro de servidor, timeout e redirecionamento para a home são descartados. 401/403/429 ficam, pois costumam ser bloqueio a robô.
 
+- `stackoverflow`: perguntas em alta via API oficial.
+- `min_items`: abaixo disso o Actions mostra um aviso.
+
+O relatório traz `trends`: os termos mais repetidos nos títulos.
+
 ## Testes
 
     python -m unittest discover -s scripts

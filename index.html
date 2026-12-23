@@ -15,7 +15,8 @@ h1{margin:0;font:700 clamp(2.8rem,12vw,4.5rem)/1 Newsreader,Georgia,serif}
 a{color:var(--accent)}
 .meta{color:var(--muted);font-size:.85rem;margin:4px 0}
 .bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-input,select,.btn{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg)}
+input,select,#trends button{font:inherit;font-size:.85rem;padding:2px 10px;border:1px solid var(--line);border-radius:4px;background:none;color:var(--fg);cursor:pointer}
+.btn{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg)}
 input{flex:1 1 200px}
 .btn{background:var(--accent);border-color:var(--accent);color:var(--on);text-decoration:none;font-weight:600}
 h2{font-size:.95rem;margin:28px 0 0;border-bottom:1px solid var(--fg)}
@@ -37,6 +38,7 @@ h3 a:hover{color:var(--accent);text-decoration:underline}
   <a class="btn" href="output/news_report.json" download>Baixar JSON</a>
   <a class="btn" href="output/news_report.md" download>Baixar Markdown</a>
 </div>
+<div class="bar" id="trends" aria-label="Tendências"></div>
 <main id="list" aria-live="polite">Carregando notícias…</main>
 <script>
 const $ = id => document.getElementById(id);
@@ -68,6 +70,9 @@ fetch("output/news_report.json", { cache: "no-cache" })
     $("updated").textContent = `${items.length} notícias, atualizado em ${new Date(report.generated_at).toLocaleString("pt-BR")}.`;
     [...new Set(items.map(i => i.source))].sort().forEach(s => $("src").append(new Option(s, s)));
     $("q").oninput = $("src").onchange = render;
+    for (const t of report.trends || []) $("trends").append(el("button", { type: "button",
+      textContent: `${t.term} (${t.count})`,
+      onclick: () => { $("q").value = $("q").value === t.term ? "" : t.term; render(); } }));
     render();
   })
   .catch(() => { $("list").textContent = "Não carregou o relatório. Rode python scripts/main.py e sirva com python -m http.server."; });
