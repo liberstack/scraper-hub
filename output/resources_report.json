@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:42:25Z",
+  "generated_at": "2026-12-23T04:39:23Z",
   "source": "Fontes curadas: documentação oficial, acadêmico e cursos gratuitos",
   "count": 30,
   "items": [
@@ -120,9 +120,9 @@
       "category": "Documentação oficial",
       "provider": "mdn",
       "source": "GitHub",
-      "stars": 11233,
+      "stars": 11234,
       "online": true,
-      "updated_at": "2026-12-22T14:02:42Z"
+      "updated_at": "2026-12-23T00:07:56Z"
     },
     {
       "name": "CS50",
@@ -197,7 +197,7 @@
       "category": "Acadêmico",
       "provider": "ossu",
       "source": "GitHub",
-      "stars": 213912,
+      "stars": 213920,
       "online": true,
       "updated_at": "2026-12-09T03:50:07Z"
     },
@@ -285,7 +285,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "EbookFoundation",
       "source": "GitHub",
-      "stars": 404177,
+      "stars": 404208,
       "online": true,
       "updated_at": "2026-12-21T23:07:30Z"
     },
@@ -296,7 +296,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "kamranahmedse",
       "source": "GitHub",
-      "stars": 374372,
+      "stars": 374402,
       "online": true,
       "updated_at": "2026-12-22T12:39:32Z"
     },
@@ -307,9 +307,9 @@
       "category": "Cursos e livros gratuitos",
       "provider": "freeCodeCamp",
       "source": "GitHub",
-      "stars": 460498,
+      "stars": 460507,
       "online": true,
-      "updated_at": "2026-12-22T17:37:11Z"
+      "updated_at": "2026-12-22T23:44:17Z"
     },
     {
       "name": "TheOdinProject/curriculum",
@@ -318,7 +318,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "TheOdinProject",
       "source": "GitHub",
-      "stars": 13373,
+      "stars": 13372,
       "online": true,
       "updated_at": "2026-12-22T15:43:08Z"
     },
@@ -329,7 +329,7 @@
       "category": "Cursos e livros gratuitos",
       "provider": "microsoft",
       "source": "GitHub",
-      "stars": 97355,
+      "stars": 97357,
       "online": true,
       "updated_at": "2026-12-11T01:21:34Z"
     }

@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-22T18:42:07Z",
+  "generated_at": "2026-12-23T04:39:05Z",
   "source": "Feeds RSS/Atom de sites selecionados + Hacker News (filtrado)",
-  "count": 43,
+  "count": 44,
   "items": [
+    {
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "discussion_url": null,
+      "source": "Cloudflare Blog",
+      "score": null,
+      "comments": null,
+      "author": "Juan Miguel Cejuela (Juanmi)",
+      "published_at": "2026-12-22T20:50:57Z",
+      "tags": [
+        "AI",
+        "Security",
+        "Threat Intelligence",
+        "WAF"
+      ]
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51012173",
+      "source": "Hacker News",
+      "score": 318,
+      "comments": 135,
+      "author": "xnx",
+      "published_at": "2026-12-22T19:47:35Z",
+      "tags": [
+        "blog.google"
+      ]
+    },
     {
       "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
       "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
@@ -221,8 +250,8 @@
       "author": "Anthony Alford",
       "published_at": "2026-12-22T13:00:00Z",
       "tags": [
-        "AWS",
         "Agents",
+        "AWS",
         "AI, ML & Data Engineering",
         "news"
       ]
@@ -500,22 +529,6 @@
       "author": "The Node.js Project",
       "published_at": "2026-12-17T00:00:00Z",
       "tags": []
-    },
-    {
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "discussion_url": null,
-      "source": "Cloudflare Blog",
-      "score": null,
-      "comments": null,
-      "author": "Lai Yi Ohlsen",
-      "published_at": "2026-12-16T14:01:07Z",
-      "tags": [
-        "AI",
-        "Bots",
-        "Internet Traffic",
-        "Radar"
-      ]
     },
     {
       "title": "Fragments: December 15",
