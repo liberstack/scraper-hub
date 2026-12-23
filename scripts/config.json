@@ -1,20 +1,6 @@
 {
   "user_agent": "scraper-hub/1.0 (+https://github.com)",
   "timeout": 20,
-  "github": {
-    "token_env": "GITHUB_TOKEN",
-    "delay_seconds": 2
-  },
-  "javascript": {
-    "days": 30,
-    "min_stars": 10,
-    "limit": 30
-  },
-  "python": {
-    "days": 30,
-    "min_stars": 10,
-    "limit": 30
-  },
   "news": {
     "max_age_days": 14,
     "max_per_feed": 5,
@@ -55,10 +41,6 @@
       {
         "name": "Node.js Blog",
         "url": "https://nodejs.org/en/feed/blog.xml"
-      },
-      {
-        "name": "Real Python",
-        "url": "https://realpython.com/atom.xml"
       }
     ],
     "hackernews": {
@@ -74,7 +56,6 @@
         "smashingmagazine.com",
         "mozilla.org",
         "nodejs.org",
-        "realpython.com",
         "python.org",
         "arstechnica.com",
         "netflixtechblog.com",
@@ -85,214 +66,16 @@
         "openai.com",
         "anthropic.com"
       ]
-    }
-  },
-  "resources": {
-    "workers": 8,
-    "categories": {
-      "docs": "Documentação oficial",
-      "academic": "Acadêmico",
-      "courses": "Cursos e livros gratuitos"
     },
-    "sites": [
-      {
-        "name": "MDN Web Docs",
-        "url": "https://developer.mozilla.org/",
-        "category": "docs",
-        "provider": "Mozilla",
-        "description": "Referência oficial de HTML, CSS, JavaScript e das APIs da web."
-      },
-      {
-        "name": "Documentação do Python",
-        "url": "https://docs.python.org/3/",
-        "category": "docs",
-        "provider": "Python Software Foundation",
-        "description": "Tutorial, referência da linguagem e biblioteca padrão do Python."
-      },
-      {
-        "name": "TypeScript Docs",
-        "url": "https://www.typescriptlang.org/docs/",
-        "category": "docs",
-        "provider": "Microsoft",
-        "description": "Handbook e referência oficial do TypeScript."
-      },
-      {
-        "name": "Node.js API",
-        "url": "https://nodejs.org/docs/latest/api/",
-        "category": "docs",
-        "provider": "Node.js",
-        "description": "Referência oficial da API do Node.js."
-      },
-      {
-        "name": "web.dev Learn",
-        "url": "https://web.dev/learn",
-        "category": "docs",
-        "provider": "Google",
-        "description": "Guias e cursos oficiais do Google sobre HTML, CSS, acessibilidade e performance."
-      },
-      {
-        "name": "GitHub Docs",
-        "url": "https://docs.github.com/",
-        "category": "docs",
-        "provider": "GitHub",
-        "description": "Documentação oficial de Git, GitHub, Actions e Pages."
-      },
-      {
-        "name": "Pro Git",
-        "url": "https://git-scm.com/book/pt-br/v2",
-        "category": "docs",
-        "provider": "Git",
-        "description": "Livro oficial do Git, gratuito e em português."
-      },
-      {
-        "name": "Cloudflare Docs",
-        "url": "https://developers.cloudflare.com/",
-        "category": "docs",
-        "provider": "Cloudflare",
-        "description": "Documentação oficial de Pages, Workers e demais serviços da Cloudflare."
-      },
-      {
-        "name": "Vercel Docs",
-        "url": "https://vercel.com/docs",
-        "category": "docs",
-        "provider": "Vercel",
-        "description": "Documentação oficial de deploy, funções e domínios na Vercel."
-      },
-      {
-        "name": "Netlify Docs",
-        "url": "https://docs.netlify.com/",
-        "category": "docs",
-        "provider": "Netlify",
-        "description": "Documentação oficial de deploy, redirects e funções na Netlify."
-      },
-      {
-        "name": "CS50",
-        "url": "https://cs50.harvard.edu/x/",
-        "category": "academic",
-        "provider": "Harvard",
-        "description": "Introdução à ciência da computação, gratuita, com aulas, notas e exercícios."
-      },
-      {
-        "name": "MIT OpenCourseWare",
-        "url": "https://ocw.mit.edu/",
-        "category": "academic",
-        "provider": "MIT",
-        "description": "Material de cursos do MIT, aberto e gratuito, incluindo ciência da computação."
-      },
-      {
-        "name": "The Missing Semester",
-        "url": "https://missing.csail.mit.edu/",
-        "category": "academic",
-        "provider": "MIT",
-        "description": "Aulas sobre shell, Git, depuração e outras ferramentas que a graduação costuma pular."
-      },
-      {
-        "name": "Full Stack Open",
-        "url": "https://fullstackopen.com/",
-        "category": "academic",
-        "provider": "Universidade de Helsinque",
-        "description": "Curso gratuito de desenvolvimento web moderno com React, Node.js e TypeScript."
-      },
-      {
-        "name": "CS 61A",
-        "url": "https://cs61a.org/",
-        "category": "academic",
-        "provider": "UC Berkeley",
-        "description": "Estrutura e interpretação de programas, com materiais abertos."
-      },
-      {
-        "name": "Nand2Tetris",
-        "url": "https://www.nand2tetris.org/",
-        "category": "academic",
-        "provider": "Universidade Hebraica de Jerusalém",
-        "description": "Monte um computador do zero, das portas lógicas ao sistema operacional."
-      },
-      {
-        "name": "freeCodeCamp",
-        "url": "https://www.freecodecamp.org/learn/",
-        "category": "courses",
-        "provider": "freeCodeCamp",
-        "description": "Currículo gratuito com projetos e certificações em web, Python e dados."
-      },
-      {
-        "name": "The Odin Project",
-        "url": "https://www.theodinproject.com/",
-        "category": "courses",
-        "provider": "The Odin Project",
-        "description": "Currículo gratuito e open source de desenvolvimento web full stack."
-      },
-      {
-        "name": "Microsoft Learn",
-        "url": "https://learn.microsoft.com/pt-br/training/",
-        "category": "courses",
-        "provider": "Microsoft",
-        "description": "Trilhas e módulos gratuitos de desenvolvimento, nuvem e dados."
-      },
-      {
-        "name": "Kaggle Learn",
-        "url": "https://www.kaggle.com/learn",
-        "category": "courses",
-        "provider": "Kaggle",
-        "description": "Microcursos gratuitos de Python, SQL, machine learning e dados, com certificado."
-      },
-      {
-        "name": "Escola Virtual",
-        "url": "https://www.ev.org.br/",
-        "category": "courses",
-        "provider": "Fundação Bradesco",
-        "description": "Cursos online gratuitos com certificado, incluindo tecnologia e programação."
-      },
-      {
-        "name": "Curso em Vídeo",
-        "url": "https://www.cursoemvideo.com/",
-        "category": "courses",
-        "provider": "Curso em Vídeo",
-        "description": "Cursos gratuitos em português de lógica, Python, HTML, CSS e JavaScript."
-      },
-      {
-        "name": "Khan Academy Computação",
-        "url": "https://pt.khanacademy.org/computing",
-        "category": "courses",
-        "provider": "Khan Academy",
-        "description": "Aulas gratuitas de programação, algoritmos e como a internet funciona."
-      }
-    ],
-    "repos": [
-      {
-        "repo": "EbookFoundation/free-programming-books",
-        "category": "courses",
-        "description": "Lista colaborativa de livros, cursos e tutoriais gratuitos de programação, em vários idiomas."
-      },
-      {
-        "repo": "kamranahmedse/developer-roadmap",
-        "category": "courses",
-        "description": "Roadmaps interativos (roadmap.sh) para cada carreira e tecnologia de desenvolvimento."
-      },
-      {
-        "repo": "freeCodeCamp/freeCodeCamp",
-        "category": "courses",
-        "description": "Código aberto do currículo e da plataforma do freeCodeCamp."
-      },
-      {
-        "repo": "TheOdinProject/curriculum",
-        "category": "courses",
-        "description": "Currículo aberto do The Odin Project para desenvolvimento web."
-      },
-      {
-        "repo": "microsoft/Web-Dev-For-Beginners",
-        "category": "courses",
-        "description": "Currículo oficial da Microsoft com 24 aulas de desenvolvimento web para iniciantes."
-      },
-      {
-        "repo": "ossu/computer-science",
-        "category": "academic",
-        "description": "Graduação em ciência da computação autodidata, montada só com cursos gratuitos de universidades."
-      },
-      {
-        "repo": "mdn/content",
-        "category": "docs",
-        "description": "Repositório oficial do conteúdo do MDN Web Docs."
-      }
+    "block_title": [
+      "\\b(alpha|beta|nightly|rc\\d*)\\b",
+      "\\bwebinar\\b",
+      "\\bsponsored\\b",
+      "smashing (book|conf|workshop)",
+      "privacy policy",
+      "\\bQ&A on\\b.*hiring",
+      "^fragments:",
+      "\\b(giveaway|discount|coupon|black friday)\\b"
     ]
   }
 }

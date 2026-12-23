@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-12-23T18:37:03Z",
-  "source": "Feeds RSS/Atom de sites selecionados + Hacker News (filtrado)",
-  "count": 42,
+  "generated_at": "2026-12-23T22:21:50Z",
+  "source": "Feeds RSS/Atom selecionados + Hacker News (filtrado)",
+  "count": 32,
+  "errors": [],
   "items": [
+    {
+      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Mark Silvester",
+      "published_at": "2026-12-23T22:00:00Z",
+      "tags": [
+        "Agentic AI Architecture",
+        "QCon AI New York 2026",
+        "Development",
+        "Architecture & Design"
+      ]
+    },
+    {
+      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Sergio De Simone",
+      "published_at": "2026-12-23T21:00:00Z",
+      "tags": [
+        "Android",
+        "Cross Platform",
+        "MacOS",
+        "Mobile"
+      ]
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "discussion_url": null,
+      "source": "Cloudflare Blog",
+      "score": null,
+      "comments": null,
+      "author": "Kaushik Chatterjee",
+      "published_at": "2026-12-23T20:11:04Z",
+      "tags": [
+        "AI",
+        "Developers",
+        "Inference",
+        "Infrastructure"
+      ]
+    },
     {
       "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
       "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
@@ -50,17 +99,6 @@
       ]
     },
     {
-      "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
-      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
-      "discussion_url": null,
-      "source": "Node.js Blog",
-      "score": null,
-      "comments": null,
-      "author": "Antoine du Hamel",
-      "published_at": "2026-12-23T16:19:39Z",
-      "tags": []
-    },
-    {
       "title": "Agentic AI resilience requires more than automating SRE firefighting",
       "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
       "discussion_url": null,
@@ -92,63 +130,8 @@
       ]
     },
     {
-      "title": "Python's all(): Check Your Iterables for Truthiness",
-      "url": "https://realpython.com/python-all/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-23T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Prettify Your Data Structures With Pretty Print in Python",
-      "url": "https://realpython.com/python-pretty-print/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-23T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
-      "url": "https://realpython.com/python-zip-import/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-23T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Modulo String Formatting in Python",
-      "url": "https://realpython.com/python-modulo-string-formatting/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-23T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Providing Multiple Constructors in Your Python Classes",
-      "url": "https://realpython.com/python-multiple-constructors/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-23T14:00:00Z",
-      "tags": []
-    },
-    {
       "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
-      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/",
       "discussion_url": null,
       "source": "InfoQ",
       "score": null,
@@ -164,7 +147,7 @@
     },
     {
       "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
-      "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/",
       "discussion_url": null,
       "source": "InfoQ",
       "score": null,
@@ -180,7 +163,7 @@
     },
     {
       "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
       "discussion_url": null,
       "source": "InfoQ",
       "score": null,
@@ -192,38 +175,6 @@
         "Large language models",
         "Artificial Intelligence",
         "AI, ML & Data Engineering"
-      ]
-    },
-    {
-      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Matt Saunders",
-      "published_at": "2026-12-23T09:00:00Z",
-      "tags": [
-        "Cloud Security",
-        "Terraform",
-        "Hashicorp",
-        "DevOps"
-      ]
-    },
-    {
-      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
-      "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Daniel Curtis",
-      "published_at": "2026-12-23T07:21:00Z",
-      "tags": [
-        "TypeScript",
-        "JavaScript",
-        "Web Development",
-        "Node.js"
       ]
     },
     {
@@ -321,7 +272,7 @@
     },
     {
       "title": "Designing AI Recommendations Users Can Own",
-      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
       "discussion_url": null,
       "source": "Smashing Magazine",
       "score": null,
@@ -345,17 +296,6 @@
         "se-stackoverflow",
         "ai"
       ]
-    },
-    {
-      "title": "Fragments: December 21",
-      "url": "https://martinfowler.com/fragments/2026-12-21.html",
-      "discussion_url": null,
-      "source": "Martin Fowler",
-      "score": null,
-      "comments": null,
-      "author": "Martin Fowler",
-      "published_at": "2026-12-21T20:38:00Z",
-      "tags": []
     },
     {
       "title": "Highlights from Git 2.98",
@@ -430,21 +370,6 @@
       ]
     },
     {
-      "title": "Observing BGP during an RPKI outage",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "discussion_url": null,
-      "source": "Cloudflare Blog",
-      "score": null,
-      "comments": null,
-      "author": "Bryton Herdes",
-      "published_at": "2026-12-18T16:45:08Z",
-      "tags": [
-        "BGP",
-        "Routing Security",
-        "RPKI"
-      ]
-    },
-    {
       "title": "Adding custom CodeQL queries to Code Scanning",
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
       "discussion_url": null,
@@ -476,17 +401,6 @@
       ]
     },
     {
-      "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
-      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
-      "discussion_url": null,
-      "source": "Node.js Blog",
-      "score": null,
-      "comments": null,
-      "author": "Antoine du Hamel",
-      "published_at": "2026-12-17T17:29:37Z",
-      "tags": []
-    },
-    {
       "title": "Node.js 26.15.1 (LTS)",
       "url": "https://nodejs.org/en/blog/release/v26.15.1",
       "discussion_url": null,
@@ -510,7 +424,7 @@
     },
     {
       "title": "The Accessibility Debt Of Vibe Coding",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
       "discussion_url": null,
       "source": "Smashing Magazine",
       "score": null,
@@ -531,19 +445,8 @@
       "tags": []
     },
     {
-      "title": "Fragments: December 15",
-      "url": "https://martinfowler.com/fragments/2026-12-15.html",
-      "discussion_url": null,
-      "source": "Martin Fowler",
-      "score": null,
-      "comments": null,
-      "author": "Martin Fowler",
-      "published_at": "2026-12-15T14:29:00Z",
-      "tags": []
-    },
-    {
       "title": "Debugging Mobile Applications On Real Devices",
-      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "url": "https://www.smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
       "discussion_url": null,
       "source": "Smashing Magazine",
       "score": null,
@@ -554,24 +457,13 @@
     },
     {
       "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "url": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
       "discussion_url": null,
       "source": "Smashing Magazine",
       "score": null,
       "comments": null,
       "author": "hello@smashingmagazine.com (Soumyo Chaki)",
       "published_at": "2026-12-11T08:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
-      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
-      "discussion_url": null,
-      "source": "Node.js Blog",
-      "score": null,
-      "comments": null,
-      "author": "Antoine du Hamel",
-      "published_at": "2026-12-09T23:46:58Z",
       "tags": []
     }
   ]

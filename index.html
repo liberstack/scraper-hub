@@ -1,345 +1,76 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Scraper Hub</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #ffffff;
-      --fg: #1f2328;
-      --muted: #656d76;
-      --border: #d0d7de;
-      --link: #0969da;
-      --active: #0969da;
-      --active-fg: #ffffff;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0d1117;
-        --fg: #e6edf3;
-        --muted: #8d96a0;
-        --border: #30363d;
-        --link: #58a6ff;
-        --active: #1f6feb;
-        --active-fg: #ffffff;
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      padding: 24px 16px 48px;
-      background: var(--bg);
-      color: var(--fg);
-      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    }
-
-    .wrap {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    h1 {
-      margin: 0 0 4px;
-      font-size: 1.6rem;
-    }
-
-    #updated {
-      margin: 0 0 20px;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    nav button {
-      padding: 6px 12px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: transparent;
-      color: var(--fg);
-      font: inherit;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    nav button[aria-selected="true"] {
-      background: var(--active);
-      border-color: var(--active);
-      color: var(--active-fg);
-    }
-
-    nav button:focus-visible,
-    input:focus-visible,
-    a:focus-visible {
-      outline: 2px solid var(--link);
-      outline-offset: 2px;
-    }
-
-    input[type="search"] {
-      width: 100%;
-      margin-bottom: 8px;
-      padding: 8px 10px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: transparent;
-      color: var(--fg);
-      font: inherit;
-    }
-
-    article {
-      padding: 14px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    article h2 {
-      margin: 0 0 4px;
-      font-size: 1.05rem;
-      font-weight: 600;
-    }
-
-    article p {
-      margin: 0 0 6px;
-    }
-
-    a {
-      color: var(--link);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .meta {
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    .tag {
-      display: inline-block;
-      margin: 0 4px 0 0;
-      padding: 0 6px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
-
-    #status {
-      padding: 24px 0;
-      color: var(--muted);
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevNews</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7fa;--fg:#14202e;--muted:#5b6878;--line:#cfd7e1;--accent:#1d46c4;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#101722;--fg:#e4eaf2;--muted:#93a1b5;--line:#2a3648;--accent:#8aabff;--on:#101722}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:760px;padding:28px 16px 60px;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+header{border-bottom:4px double var(--fg);padding-bottom:12px}
+h1{margin:0;font:700 clamp(2.8rem,12vw,4.5rem)/1 Newsreader,Georgia,serif}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:4px 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+input,select,.btn{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg)}
+input{flex:1 1 200px}
+.btn{background:var(--accent);border-color:var(--accent);color:var(--on);text-decoration:none;font-weight:600}
+h2{font-size:.95rem;margin:28px 0 0;border-bottom:1px solid var(--fg)}
+article{padding:12px 0;border-bottom:1px solid var(--line)}
+h3{margin:0;font:500 1.3rem/1.3 Newsreader,Georgia,serif}
+h3 a{color:var(--fg);text-decoration:none}
+h3 a:hover{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
 </head>
-
 <body>
-  <div class="wrap">
-    <h1>Scraper Hub</h1>
-    <a href="https://github.com/liberstack" target="_blank" rel="noopener noreferrer">github.com/liberstack</a>
-    <p id="updated"></p>
-    <nav id="tabs" role="tablist" aria-label="Temas"></nav>
-    <input id="filter" type="search" placeholder="Filtrar por título, descrição ou tag" aria-label="Filtrar itens">
-    <div id="status"></div>
-    <main id="list"></main>
-  </div>
+<header>
+  <h1>DevNews</h1>
+  <p class="meta"><span id="updated"></span> <a href="https://github.com/liberstack" target="_blank" rel="noopener">github.com/liberstack</a></p>
+</header>
+<div class="bar">
+  <input id="q" type="search" placeholder="Buscar notícia ou tag" aria-label="Buscar">
+  <select id="src" aria-label="Fonte"><option value="">Todas as fontes</option></select>
+  <a class="btn" href="output/news_report.json" download>Baixar JSON</a>
+  <a class="btn" href="output/news_report.md" download>Baixar Markdown</a>
+</div>
+<main id="list" aria-live="polite">Carregando notícias…</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+let items = [];
 
-  <script>
-    const SOURCES = [
-      { id: "javascript", label: "Projetos JS", file: "output/javascript_report.json", kind: "repo" },
-      { id: "python", label: "Projetos Python", file: "output/python_report.json", kind: "repo" },
-      { id: "news", label: "Developer News", file: "output/news_report.json", kind: "news" },
-      { id: "resources", label: "Developer Resources", file: "output/resources_report.json", kind: "resource" }
-    ];
+function render() {
+  const term = $("q").value.trim().toLowerCase();
+  const source = $("src").value;
+  const found = items.filter(i => (!source || i.source === source) &&
+    [i.title, i.source, ...(i.tags || [])].join(" ").toLowerCase().includes(term));
+  $("list").replaceChildren();
+  let day;
+  for (const i of found) {
+    const date = new Date(i.published_at).toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
+    if (date !== day) $("list").append(el("h2", { textContent: day = date }));
+    const href = /^https?:\/\//i.test(i.url) ? i.url : "#";
+    const meta = el("p", { className: "meta" }, i.source + (i.score ? `, ${i.score} pontos` : ""));
+    if (/^https:\/\//.test(i.discussion_url || "")) meta.append(", ", el("a", { href: i.discussion_url, target: "_blank", rel: "noopener", textContent: "discussão" }));
+    $("list").append(el("article", {}, el("h3", {}, el("a", { href, target: "_blank", rel: "noopener noreferrer", textContent: i.title })), meta));
+  }
+  if (!found.length) $("list").textContent = "Nenhuma notícia com esse filtro. Limpe a busca ou troque a fonte.";
+}
 
-    const data = {};
-    let active = SOURCES[0].id;
-
-    const $tabs = document.getElementById("tabs");
-    const $list = document.getElementById("list");
-    const $status = document.getElementById("status");
-    const $updated = document.getElementById("updated");
-    const $filter = document.getElementById("filter");
-
-    function el(tag, props, children) {
-      const node = document.createElement(tag);
-      Object.assign(node, props || {});
-      (children || []).forEach(function (c) {
-        node.append(c);
-      });
-      return node;
-    }
-
-    function safeUrl(url) {
-      return typeof url === "string" && /^https?:\/\//i.test(url) ? url : null;
-    }
-
-    function fmtDate(iso) {
-      if (!iso) return "";
-      const d = new Date(iso);
-      return isNaN(d) ? "" : d.toLocaleDateString("pt-BR");
-    }
-
-    function fmtDateTime(iso) {
-      if (!iso) return "";
-      const d = new Date(iso);
-      return isNaN(d) ? "" : d.toLocaleString("pt-BR");
-    }
-
-    function titleLink(text, url) {
-      const href = safeUrl(url);
-      if (!href) return document.createTextNode(text);
-      return el("a", { href: href, target: "_blank", rel: "noopener noreferrer", textContent: text });
-    }
-
-    function tagList(tags) {
-      const box = el("div");
-      (tags || []).forEach(function (t) {
-        box.append(el("span", { className: "tag", textContent: t }));
-      });
-      return box;
-    }
-
-    function renderRepo(item) {
-      const parts = [
-        "★ " + item.stars,
-        item.forks + " forks",
-        item.language || "",
-        item.created_at ? "criado em " + fmtDate(item.created_at) : "",
-        item.updated_at ? "atualizado em " + fmtDate(item.updated_at) : ""
-      ].filter(Boolean);
-
-      return el("article", {}, [
-        el("h2", {}, [titleLink(item.name, item.url)]),
-        item.description ? el("p", { textContent: item.description }) : "",
-        el("div", { className: "meta", textContent: parts.join(" | ") }),
-        tagList(item.topics)
-      ]);
-    }
-
-    function renderResource(item) {
-      const parts = [
-        item.provider || "",
-        item.stars != null ? "★ " + item.stars : "",
-        item.updated_at ? "atualizado em " + fmtDate(item.updated_at) : "",
-        item.online === false ? "não respondeu na última checagem" : ""
-      ].filter(Boolean);
-
-      return el("article", {}, [
-        el("h2", {}, [titleLink(item.name, item.url)]),
-        item.description ? el("p", { textContent: item.description }) : "",
-        el("div", { className: "meta", textContent: parts.join(" | ") }),
-        tagList([item.category, item.source].filter(Boolean))
-      ]);
-    }
-
-    function renderNews(item) {
-      const parts = [
-        item.source,
-        item.score ? item.score + " pontos" : "",
-        item.comments ? item.comments + " comentários" : "",
-        item.author || "",
-        fmtDateTime(item.published_at)
-      ].filter(Boolean);
-
-      const meta = el("div", { className: "meta" }, [parts.join(" | ")]);
-      const discussion = safeUrl(item.discussion_url);
-      if (discussion && discussion !== item.url) {
-        meta.append(" | ", el("a", { href: discussion, target: "_blank", rel: "noopener noreferrer", textContent: "discussão" }));
-      }
-
-      return el("article", {}, [
-        el("h2", {}, [titleLink(item.title, item.url)]),
-        meta,
-        tagList(item.tags)
-      ]);
-    }
-
-    function searchable(item) {
-      return [item.name, item.title, item.description, item.language, item.author, item.provider, item.category]
-        .concat(item.topics || [], item.tags || [])
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
-    }
-
-    function render() {
-      const source = SOURCES.find(function (s) { return s.id === active; });
-      const report = data[active];
-      $list.replaceChildren();
-      $status.textContent = "";
-
-      Array.from($tabs.children).forEach(function (btn) {
-        btn.setAttribute("aria-selected", String(btn.dataset.id === active));
-        const r = data[btn.dataset.id];
-        btn.textContent = SOURCES.find(function (s) { return s.id === btn.dataset.id; }).label +
-          (r && r.items ? " (" + r.items.length + ")" : "");
-      });
-
-      if (!report) {
-        $updated.textContent = "";
-        $status.textContent = "Não foi possível carregar " + source.file + ". Se abriu o arquivo direto no navegador, rode um servidor local (python -m http.server) ou publique no GitHub Pages.";
-        return;
-      }
-
-      $updated.textContent = report.generated_at
-        ? "Atualizado em " + fmtDateTime(report.generated_at) + " | fonte: " + report.source
-        : "";
-
-      if (!report.items.length) {
-        $status.textContent = "Ainda sem dados neste tema. Rode python scripts/main.py ou dispare o workflow Pipeline em Actions.";
-        return;
-      }
-
-      const term = $filter.value.trim().toLowerCase();
-      const items = report.items.filter(function (item) {
-        return !term || searchable(item).includes(term);
-      });
-
-      if (!items.length) {
-        $status.textContent = "Nenhum item encontrado para \"" + $filter.value + "\".";
-        return;
-      }
-
-      const draw = { news: renderNews, resource: renderResource, repo: renderRepo }[source.kind];
-      items.forEach(function (item) { $list.append(draw(item)); });
-    }
-
-    SOURCES.forEach(function (s) {
-      const btn = el("button", { type: "button", textContent: s.label });
-      btn.dataset.id = s.id;
-      btn.setAttribute("role", "tab");
-      btn.addEventListener("click", function () {
-        active = s.id;
-        render();
-      });
-      $tabs.append(btn);
-    });
-
-    $filter.addEventListener("input", render);
-
-    Promise.all(SOURCES.map(function (s) {
-      return fetch(s.file, { cache: "no-cache" })
-        .then(function (res) {
-          if (!res.ok) throw new Error(res.status);
-          return res.json();
-        })
-        .then(function (json) { data[s.id] = json; })
-        .catch(function () { data[s.id] = null; });
-    })).then(render);
-  </script>
+fetch("output/news_report.json", { cache: "no-cache" })
+  .then(r => { if (!r.ok) throw r.status; return r.json(); })
+  .then(report => {
+    items = report.items;
+    $("updated").textContent = `${items.length} notícias, atualizado em ${new Date(report.generated_at).toLocaleString("pt-BR")}.`;
+    [...new Set(items.map(i => i.source))].sort().forEach(s => $("src").append(new Option(s, s)));
+    $("q").oninput = $("src").onchange = render;
+    render();
+  })
+  .catch(() => { $("list").textContent = "Não carregou o relatório. Rode python scripts/main.py e sirva com python -m http.server."; });
+</script>
 </body>
-
 </html>

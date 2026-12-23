@@ -1,41 +1,48 @@
-"""Orquestra os 4 scrapers e grava os relatórios em output/.
+"""Coleta as notícias e exporta JSON + Markdown em output/.
 
-Uso (da raiz do projeto):
-    python scripts/main.py
-
-Se um scraper falhar, os outros continuam e o relatório antigo dele é mantido.
+Uso (da raiz): python scripts/main.py
 """
 import sys
 
 import export
-import scraper_javascript
 import scraper_news
-import scraper_python
-import scraper_resources
 
-SCRAPERS = [
-    ("javascript", scraper_javascript),
-    ("python", scraper_python),
-    ("news", scraper_news),
-    ("resources", scraper_resources),
-]
+SOURCE = "Feeds RSS/Atom selecionados + Hacker News (filtrado)"
+
+
+def esc(text):
+    return text.replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]").replace("<", "&lt;")
+
+
+def to_markdown(report):
+    lines = ["# DevNews", "", f"Atualizado em {report['generated_at']} (UTC) · {report['count']} notícias"]
+    day = None
+    for item in report["items"]:
+        date = item["published_at"][:10]
+        if date != day:
+            day = date
+            lines += ["", f"## {'/'.join(reversed(date.split('-')))}", ""]
+        lines.append(f"- [{esc(item['title'])}](<{item['url']}>) ({item['source']})")
+    if report.get("errors"):
+        lines += ["", "---", "", "Fontes que falharam:", ""]
+        lines += [f"- {e['source']}: <{e['url']}>" for e in report["errors"]]
+    return "\n".join(lines) + "\n"
+
+
+def export_reports(items, errors):
+    report = export.save_report("news_report.json", SOURCE, items, {"errors": errors})
+    (export.OUTPUT / "news_report.md").write_text(to_markdown(report), encoding="utf-8")
+    return report
 
 
 def main():
-    config = export.load_config()
-    ok = 0
-
-    for name, module in SCRAPERS:
-        try:
-            payload = module.run(config)
-            print(f"[ok] {name}: {payload['count']} itens")
-            ok += 1
-        except Exception as exc:  # um scraper quebrado não derruba os outros
-            print(f"[erro] {name}: {exc}", file=sys.stderr)
-            print(f"::warning::scraper {name} falhou: {exc}")
-
-    print(f"{ok}/{len(SCRAPERS)} scrapers concluídos")
-    return 0 if ok else 1
+    try:
+        report = export_reports(*scraper_news.run(export.load_config()))
+    except Exception as exc:
+        print(f"::error::scraper falhou: {exc}", file=sys.stderr)
+        return 1
+    print(f"[ok] {report['count']} notícias em output/")
+    return 0
 
 
 if __name__ == "__main__":

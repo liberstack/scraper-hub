@@ -7,8 +7,10 @@ Em vez de aceitar qualquer link, só entram:
 
 Para adicionar ou remover uma fonte, edite o config.json (não precisa mexer aqui).
 """
+import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -170,11 +172,12 @@ def collect_feeds(config):
         try:
             parsed = parse_feed(fetch_text(feed["url"], config), feed["name"])
         except (RuntimeError, ET.ParseError) as exc:
-            errors.append(f"{feed['name']}: {exc}")
+            errors.append({"source": feed["name"], "url": feed["url"], "error": str(exc)})
             print(f"[aviso] feed {feed['name']}: {exc}", file=sys.stderr)
             continue
 
-        recent = [i for i in parsed if i["published_at"] >= cutoff]
+        recent = [i for i in parsed if i["published_at"] >= cutoff
+                  and not is_junk(i["title"], cfg["block_title"])]
         recent.sort(key=lambda i: i["published_at"], reverse=True)
         items.extend(recent[: cfg["max_per_feed"]])
 
@@ -216,9 +219,52 @@ def fetch_hackernews(config):
     return items
 
 
+# ---------------------------------------------------------------- qualidade
+
+def is_junk(title, patterns):
+    return any(re.search(p, title, re.IGNORECASE) for p in patterns)
+
+
+def clean_url(url):
+    """Remove parâmetros de rastreio (utm_*) e âncora."""
+    p = urlparse(url)
+    query = "&".join(q for q in p.query.split("&") if q and not q.startswith("utm_"))
+    return p._replace(query=query, fragment="").geturl()
+
+
+def check_link(item, config):
+    """Devolve o item com a URL final, ou None se o link estiver quebrado."""
+    try:
+        with requests.get(item["url"], headers={"User-Agent": config["user_agent"]},
+                          timeout=config["timeout"], stream=True) as r:
+            # 401/403/429: o site só barrou o robô, no navegador abre
+            if r.status_code >= 400 and r.status_code not in (401, 403, 429):
+                return None
+            # artigo que redireciona para a home é artigo removido
+            if urlparse(item["url"]).path.strip("/") and not urlparse(r.url).path.strip("/"):
+                return None
+            if r.ok:
+                item["url"] = clean_url(r.url)
+    except requests.RequestException:
+        return None
+    return item
+
+
+def dedupe(items):
+    """Tira repetidas por URL ou título; a versão com pontuação do HN ganha."""
+    seen, unique = set(), []
+    for item in sorted(items, key=lambda i: i["score"] is None):
+        keys = {clean_url(item["url"]).rstrip("/"), re.sub(r"\W+", "", item["title"].lower())}
+        if not keys & seen:
+            unique.append(item)
+        seen |= keys
+    return sorted(unique, key=lambda i: i.get("published_at") or "", reverse=True)
+
+
 # ---------------------------------------------------------------- entrada
 
 def run(config):
+    """Coleta, filtra e valida. Devolve (itens, erros)."""
     cfg = config["news"]
     items, errors = collect_feeds(config)
 
@@ -226,27 +272,11 @@ def run(config):
         try:
             items.extend(fetch_hackernews(config))
         except RuntimeError as exc:
-            errors.append(f"Hacker News: {exc}")
-            print(f"[aviso] Hacker News: {exc}", file=sys.stderr)
+            errors.append({"source": "Hacker News", "url": HN_URL, "error": str(exc)})
 
-    # mais recentes primeiro; em URL repetida (feed + HN) fica a versão com pontuação do HN
-    items.sort(key=lambda i: i.get("published_at") or "", reverse=True)
-    seen = set()
-    unique = []
-    for item in items:
-        key = item["url"].split("#")[0].rstrip("/")
-        if key in seen:
-            continue
-        seen.add(key)
-        unique.append(item)
-    unique = unique[: cfg["limit"]]
-
-    if not unique and errors:
-        raise RuntimeError("; ".join(errors))
-
-    return export.save_report(
-        OUTPUT_FILE,
-        "Feeds RSS/Atom de sites selecionados + Hacker News (filtrado)",
-        unique,
-        {"errors": errors} if errors else None,
-    )
+    items = dedupe([i for i in items if not is_junk(i["title"], cfg["block_title"])])
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        checked = list(pool.map(lambda i: check_link(i, config), items))
+    good = dedupe([i for i in checked if i])
+    print(f"{len(items) - len(good)} links descartados")
+    return good[: cfg["limit"]], errors
