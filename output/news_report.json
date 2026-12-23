@@ -1,8 +1,231 @@
 {
-  "generated_at": "2026-12-23T04:39:05Z",
+  "generated_at": "2026-12-23T18:37:03Z",
   "source": "Feeds RSS/Atom de sites selecionados + Hacker News (filtrado)",
-  "count": 44,
+  "count": 42,
   "items": [
+    {
+      "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+      "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Amanda Caswell",
+      "published_at": "2026-12-23T18:11:58Z",
+      "tags": [
+        "AI Agents",
+        "AI Operations",
+        "Security"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Jessica Wachtel",
+      "published_at": "2026-12-23T17:00:00Z",
+      "tags": [
+        "AI",
+        "AI Models",
+        "Large Language Models"
+      ]
+    },
+    {
+      "title": "Mind the gap: Closing the AI trust gap for developers",
+      "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+      "discussion_url": null,
+      "source": "Stack Overflow Blog",
+      "score": null,
+      "comments": null,
+      "author": "Eira May",
+      "published_at": "2026-12-23T16:59:22Z",
+      "tags": [
+        "business",
+        "ai",
+        "engineering-leadership",
+        "tech-jobs"
+      ]
+    },
+    {
+      "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+      "discussion_url": null,
+      "source": "Node.js Blog",
+      "score": null,
+      "comments": null,
+      "author": "Antoine du Hamel",
+      "published_at": "2026-12-23T16:19:39Z",
+      "tags": []
+    },
+    {
+      "title": "Agentic AI resilience requires more than automating SRE firefighting",
+      "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Jason Bloomberg",
+      "published_at": "2026-12-23T15:00:00Z",
+      "tags": [
+        "AI Agents",
+        "AI Operations",
+        "Operations",
+        "sponsor-gremlin"
+      ]
+    },
+    {
+      "title": "Hyrum’s law: When AI coding choices become dependencies",
+      "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Steve Fenton",
+      "published_at": "2026-12-23T14:30:00Z",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "AI Engineering"
+      ]
+    },
+    {
+      "title": "Python's all(): Check Your Iterables for Truthiness",
+      "url": "https://realpython.com/python-all/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-23T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Prettify Your Data Structures With Pretty Print in Python",
+      "url": "https://realpython.com/python-pretty-print/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-23T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
+      "url": "https://realpython.com/python-zip-import/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-23T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Modulo String Formatting in Python",
+      "url": "https://realpython.com/python-modulo-string-formatting/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-23T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Providing Multiple Constructors in Your Python Classes",
+      "url": "https://realpython.com/python-multiple-constructors/",
+      "discussion_url": null,
+      "source": "Real Python",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-23T14:00:00Z",
+      "tags": []
+    },
+    {
+      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Olimpiu Pop",
+      "published_at": "2026-12-23T12:12:00Z",
+      "tags": [
+        "Claude",
+        "AI coding agents",
+        "Best Practices",
+        "Development"
+      ]
+    },
+    {
+      "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+      "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Viktor Petersson",
+      "published_at": "2026-12-23T11:00:00Z",
+      "tags": [
+        "Transcripts",
+        "DevSecOps",
+        "Compliance",
+        "Continuous Integration"
+      ]
+    },
+    {
+      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Tejas Kumar",
+      "published_at": "2026-12-23T09:00:00Z",
+      "tags": [
+        "Retrieval-Augmented Generation",
+        "Large language models",
+        "Artificial Intelligence",
+        "AI, ML & Data Engineering"
+      ]
+    },
+    {
+      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Matt Saunders",
+      "published_at": "2026-12-23T09:00:00Z",
+      "tags": [
+        "Cloud Security",
+        "Terraform",
+        "Hashicorp",
+        "DevOps"
+      ]
+    },
+    {
+      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+      "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Daniel Curtis",
+      "published_at": "2026-12-23T07:21:00Z",
+      "tags": [
+        "TypeScript",
+        "JavaScript",
+        "Web Development",
+        "Node.js"
+      ]
+    },
     {
       "title": "Introducing Autonomous WAF: The attack is in the pattern",
       "url": "https://blog.cloudflare.com/autonomous-waf/",
@@ -17,19 +240,6 @@
         "Security",
         "Threat Intelligence",
         "WAF"
-      ]
-    },
-    {
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51012173",
-      "source": "Hacker News",
-      "score": 318,
-      "comments": 135,
-      "author": "xnx",
-      "published_at": "2026-12-22T19:47:35Z",
-      "tags": [
-        "blog.google"
       ]
     },
     {
@@ -64,34 +274,6 @@
       ]
     },
     {
-      "title": "Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through",
-      "url": "https://thenewstack.io/replit-billing-agent-swarms/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Amanda Caswell",
-      "published_at": "2026-12-22T17:48:03Z",
-      "tags": [
-        "AI Agents",
-        "AI Engineering",
-        "Software Testing"
-      ]
-    },
-    {
-      "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
-      "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Matthew Burns",
-      "published_at": "2026-12-22T17:13:30Z",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
       "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
       "discussion_url": null,
@@ -108,22 +290,6 @@
       ]
     },
     {
-      "title": "What I expect from enterprise AI in 2027",
-      "url": "https://thenewstack.io/enterprise-ai-shifts-2027/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Walid Abu-Hadba",
-      "published_at": "2026-12-22T16:30:00Z",
-      "tags": [
-        "AI Agents",
-        "AI Operations",
-        "AI Strategy",
-        "sponsor-precisely"
-      ]
-    },
-    {
       "title": "What if your data analytics agent can learn in between requests?",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
       "discussion_url": null,
@@ -135,22 +301,6 @@
       "tags": [
         "AI & ML",
         "GitHub Copilot"
-      ]
-    },
-    {
-      "title": "The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped",
-      "url": "https://thenewstack.io/ai-agent-kill-switch/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Oladimeji Sowole",
-      "published_at": "2026-12-22T15:30:00Z",
-      "tags": [
-        "AI Agents",
-        "AI Engineering",
-        "Python",
-        "sponsor-andela"
       ]
     },
     {
@@ -170,93 +320,6 @@
       ]
     },
     {
-      "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
-      "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Olimpiu Pop",
-      "published_at": "2026-12-22T14:14:00Z",
-      "tags": [
-        "Continuous Integration",
-        "Claude",
-        "Code Reviews",
-        "DevOps"
-      ]
-    },
-    {
-      "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
-      "url": "https://realpython.com/python-zipfile/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-22T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Build a Social Network With Django – Part 1",
-      "url": "https://realpython.com/django-social-network-1/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-22T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Build a Django Front End With Bulma – Part 2",
-      "url": "https://realpython.com/django-social-front-end-2/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-22T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Using the Python defaultdict Type for Handling Missing Keys",
-      "url": "https://realpython.com/python-defaultdict/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-22T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Draw the Mandelbrot Set in Python",
-      "url": "https://realpython.com/mandelbrot-set-python/",
-      "discussion_url": null,
-      "source": "Real Python",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-22T14:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
-      "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Anthony Alford",
-      "published_at": "2026-12-22T13:00:00Z",
-      "tags": [
-        "Agents",
-        "AWS",
-        "AI, ML & Data Engineering",
-        "news"
-      ]
-    },
-    {
       "title": "Designing AI Recommendations Users Can Own",
       "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
       "discussion_url": null,
@@ -266,54 +329,6 @@
       "author": "hello@smashingmagazine.com (Victor Yocco)",
       "published_at": "2026-12-22T13:00:00Z",
       "tags": []
-    },
-    {
-      "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
-      "url": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Ashok Patidar, David Gagne, Joshua Hoke, Leela Kumili",
-      "published_at": "2026-12-22T09:00:00Z",
-      "tags": [
-        "QCon Certification Program",
-        "Domain Driven Design",
-        "Agents",
-        "Architecture ICSAET"
-      ]
-    },
-    {
-      "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
-      "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Matt Saunders",
-      "published_at": "2026-12-22T09:00:00Z",
-      "tags": [
-        "Observability",
-        "AWS Lambda",
-        "DevOps",
-        "news"
-      ]
-    },
-    {
-      "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes",
-      "url": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Daniel Curtis",
-      "published_at": "2026-12-22T08:23:00Z",
-      "tags": [
-        "Chrome",
-        "JavaScript",
-        "Web Development",
-        "HTML"
-      ]
     },
     {
       "title": "Can physics fix your LLM's hallucinations?",
@@ -427,21 +442,6 @@
         "BGP",
         "Routing Security",
         "RPKI"
-      ]
-    },
-    {
-      "title": "Prompts aren't guardrails: securing AI agents at the API layer",
-      "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
-      "discussion_url": null,
-      "source": "Stack Overflow Blog",
-      "score": null,
-      "comments": null,
-      "author": "Shoumik Chakravarty",
-      "published_at": "2026-12-18T16:25:42Z",
-      "tags": [
-        "contributed",
-        "cc-by-sa",
-        "ai"
       ]
     },
     {
@@ -572,28 +572,6 @@
       "comments": null,
       "author": "Antoine du Hamel",
       "published_at": "2026-12-09T23:46:58Z",
-      "tags": []
-    },
-    {
-      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-      "discussion_url": null,
-      "source": "Smashing Magazine",
-      "score": null,
-      "comments": null,
-      "author": "hello@smashingmagazine.com (Cosima Mielke)",
-      "published_at": "2026-12-09T11:00:00Z",
-      "tags": []
-    },
-    {
-      "title": "Node.js 26.15.0 (LTS)",
-      "url": "https://nodejs.org/en/blog/release/v26.15.0",
-      "discussion_url": null,
-      "source": "Node.js Blog",
-      "score": null,
-      "comments": null,
-      "author": "Antoine du Hamel",
-      "published_at": "2026-12-09T08:57:36Z",
       "tags": []
     }
   ]
