@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T22:35:57Z",
+  "generated_at": "2026-12-23T22:39:04Z",
   "source": "Feeds RSS/Atom selecionados + Hacker News (filtrado)",
-  "count": 269,
+  "count": 279,
   "errors": [],
   "trends": [
     {
       "term": "ai",
-      "count": 52
+      "count": 53
     },
     {
       "term": "agents",
@@ -14,14 +14,14 @@
     },
     {
       "term": "data",
-      "count": 12
-    },
-    {
-      "term": "coding",
-      "count": 10
+      "count": 13
     },
     {
       "term": "agent",
+      "count": 10
+    },
+    {
+      "term": "coding",
       "count": 10
     },
     {
@@ -675,7 +675,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=51022222",
       "source": "Hacker News",
       "score": 110,
-      "comments": 73,
+      "comments": 74,
       "author": "sohkamyung",
       "published_at": "2026-12-23T12:36:47Z",
       "tags": [
@@ -2018,7 +2018,7 @@
     },
     {
       "title": "Building a Real-Time Ads Entity Graph",
-      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?gi=785d3a0f74ae&source=rss----2615bd06b42e---4",
+      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
       "discussion_url": null,
       "source": "Netflix TechBlog",
       "score": null,
@@ -2181,7 +2181,7 @@
     },
     {
       "title": "Generative Recommendation at Netflix with Semantic IDs",
-      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?gi=c86ba56389fc&source=rss----2615bd06b42e---4",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
       "discussion_url": null,
       "source": "Netflix TechBlog",
       "score": null,
@@ -2193,6 +2193,22 @@
         "post-training",
         "generative-recommendation",
         "semantic-id"
+      ]
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Scharon Harding",
+      "published_at": "2026-12-18T22:55:08Z",
+      "tags": [
+        "Biz & IT",
+        "cloud",
+        "cloud storage",
+        "data center"
       ]
     },
     {
@@ -2249,6 +2265,22 @@
         "automation",
         "DevOps",
         "observability"
+      ]
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Dan Goodin",
+      "published_at": "2026-12-18T17:23:52Z",
+      "tags": [
+        "Biz & IT",
+        "Security",
+        "eCommerce",
+        "fraud"
       ]
     },
     {
@@ -2783,7 +2815,7 @@
     },
     {
       "title": "Isolating, observing and controlling AI agents",
-      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?gi=c184e86931ab&source=rss----2615bd06b42e---4",
+      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
       "discussion_url": null,
       "source": "Netflix TechBlog",
       "score": null,
@@ -2796,7 +2828,7 @@
     },
     {
       "title": "How Netflix Sees Inside GenAI Requests",
-      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?gi=3aab44b9f870&source=rss----2615bd06b42e---4",
+      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
       "discussion_url": null,
       "source": "Netflix TechBlog",
       "score": null,
@@ -2906,6 +2938,22 @@
       "author": null,
       "published_at": "2026-12-15T00:00:00Z",
       "tags": []
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Dan Goodin",
+      "published_at": "2026-12-14T21:38:06Z",
+      "tags": [
+        "Biz & IT",
+        "Security",
+        "exploits",
+        "IIS"
+      ]
     },
     {
       "title": "WebKit Features for Safari 27.3",
@@ -3047,8 +3095,23 @@
       ]
     },
     {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Scharon Harding",
+      "published_at": "2026-12-11T21:21:37Z",
+      "tags": [
+        "Biz & IT",
+        "Broadcom",
+        "vmware"
+      ]
+    },
+    {
       "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?gi=2db2de0c3dda&source=rss----2615bd06b42e---4",
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
       "discussion_url": null,
       "source": "Netflix TechBlog",
       "score": null,
@@ -3138,6 +3201,22 @@
       ]
     },
     {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Dan Goodin",
+      "published_at": "2026-12-10T21:02:53Z",
+      "tags": [
+        "Biz & IT",
+        "Security",
+        "NemesIIS",
+        "vulnerabilities"
+      ]
+    },
+    {
       "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
       "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
       "discussion_url": null,
@@ -3187,6 +3266,22 @@
       "tags": [
         "News & insights",
         "Company news"
+      ]
+    },
+    {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Scharon Harding",
+      "published_at": "2026-12-09T19:24:38Z",
+      "tags": [
+        "Biz & IT",
+        "Backblaze",
+        "backup",
+        "cloud"
       ]
     },
     {
@@ -3305,6 +3400,22 @@
       "author": "The Node.js Project",
       "published_at": "2026-12-09T00:00:00Z",
       "tags": []
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Dan Goodin",
+      "published_at": "2026-12-08T19:44:47Z",
+      "tags": [
+        "AI",
+        "Biz & IT",
+        "Policy",
+        "Security"
+      ]
     },
     {
       "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
@@ -3453,7 +3564,7 @@
     },
     {
       "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?gi=e489a7ffb09e&source=rss----2615bd06b42e---4",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
       "discussion_url": null,
       "source": "Netflix TechBlog",
       "score": null,
@@ -3557,6 +3668,22 @@
       ]
     },
     {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Dan Goodin",
+      "published_at": "2026-12-03T19:28:02Z",
+      "tags": [
+        "Biz & IT",
+        "Policy",
+        "Security",
+        "cryptography"
+      ]
+    },
+    {
       "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
       "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
       "discussion_url": null,
@@ -3604,6 +3731,22 @@
       "author": null,
       "published_at": "2026-12-02T08:00:00Z",
       "tags": []
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Dan Goodin",
+      "published_at": "2026-12-01T19:17:08Z",
+      "tags": [
+        "AI",
+        "Biz & IT",
+        "Features",
+        "Security"
+      ]
     },
     {
       "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
@@ -3676,6 +3819,22 @@
       ]
     },
     {
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "discussion_url": null,
+      "source": "Ars Technica",
+      "score": null,
+      "comments": null,
+      "author": "Scharon Harding",
+      "published_at": "2026-11-30T23:29:26Z",
+      "tags": [
+        "Biz & IT",
+        "microsoft",
+        "software",
+        "vmware"
+      ]
+    },
+    {
       "title": "Node.js 24.23.0 (LTS)",
       "url": "https://nodejs.org/en/blog/release/v24.23.0",
       "discussion_url": null,
@@ -3699,7 +3858,7 @@
     },
     {
       "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?gi=015413c7430e&source=rss----2615bd06b42e---4",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
       "discussion_url": null,
       "source": "Netflix TechBlog",
       "score": null,

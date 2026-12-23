@@ -1,14 +1,14 @@
 # DevNews
 
-Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
+Atualizado em 2026-12-23T22:39:04Z (UTC) · 279 notícias
 
 ## Tendências
 
-- ai: 52 notícias
+- ai: 53 notícias
 - agents: 19 notícias
-- data: 12 notícias
-- coding: 10 notícias
+- data: 13 notícias
 - agent: 10 notícias
+- coding: 10 notícias
 - code: 9 notícias
 - security: 8 notícias
 - docker: 8 notícias
@@ -166,7 +166,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 - [Why biologists sense an AI reckoning ahead](<https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/>) (MIT Technology Review)
 - [AI Agents Start Every Task Cold: Why Enterprise Data Needs Flow](<https://sdtimes.com/agentic-ai/ai-agents-start-every-task-cold-why-enterprise-data-needs-flow/>) (SD Times)
 - [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](<https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/>) (Kubernetes Blog)
-- [Building a Real-Time Ads Entity Graph](<https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?gi=785d3a0f74ae&source=rss----2615bd06b42e---4>) (Netflix TechBlog)
+- [Building a Real-Time Ads Entity Graph](<https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
 - [Highlights from Git 2.98](<https://blog.github.com/open-source/git/highlights-from-git-2-98/>) (GitHub Blog)
 - [So Your Agent Is Testing Its Own Assumptions](<https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/>) (Stack Overflow Blog)
 - [Accelerating Meta’s Migration to Post-Quantum Cryptography](<https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/>) (Meta Engineering)
@@ -184,14 +184,16 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 ## 19/12/2026
 
 - [California Compels Big Tech to Label Media to Reveal Deepfakes](<https://spectrum.ieee.org/california-deepfake-law>) (IEEE Spectrum)
-- [Generative Recommendation at Netflix with Semantic IDs](<https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?gi=c86ba56389fc&source=rss----2615bd06b42e---4>) (Netflix TechBlog)
+- [Generative Recommendation at Netflix with Semantic IDs](<https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
 
 ## 18/12/2026
 
+- [PBS station learned “important lessons” after losing access to 50TB of data](<https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/>) (Ars Technica)
 - [Introducing ❮img controls❯ for Spatial Photos and Panoramas](<https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/>) (WebKit)
 - [Define the handover before commissioning software](<https://sdtimes.com/software-development/define-the-handover-before-commissioning-software/>) (SD Times)
 - [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](<https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/>) (Kubernetes Blog)
 - [The DevOps skills AI can’t touch (and the ones it already has)](<https://sdtimes.com/devops/the-devops-skills-ai-cant-touch-and-the-ones-it-already-has/>) (SD Times)
+- [A new era of meaner, stealthier payment card skimming attacks is dawning](<https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/>) (Ars Technica)
 - [What we shipped on Docker Hub in 2026](<https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/>) (Docker Blog)
 - [Observing BGP during an RPKI outage](<https://blog.cloudflare.com/bgp-during-rpki-outage/>) (Cloudflare Blog)
 - [Prompts aren't guardrails: securing AI agents at the API layer](<https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/>) (Stack Overflow Blog)
@@ -240,8 +242,8 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 ## 15/12/2026
 
 - [Report: Real-time data architecture separates Agentic AI success from stalled pilot projects](<https://sdtimes.com/agentic-ai/report-real-time-data-architecture-separates-agentic-ai-success-from-stalled-pilot-projects/>) (SD Times)
-- [Isolating, observing and controlling AI agents](<https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?gi=c184e86931ab&source=rss----2615bd06b42e---4>) (Netflix TechBlog)
-- [How Netflix Sees Inside GenAI Requests](<https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?gi=3aab44b9f870&source=rss----2615bd06b42e---4>) (Netflix TechBlog)
+- [Isolating, observing and controlling AI agents](<https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
+- [How Netflix Sees Inside GenAI Requests](<https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
 - [One dev, a new language, three months: the story of Exact](<https://newsletter.pragmaticengineer.com/p/exact-deepdive>) (The Pragmatic Engineer)
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](<https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/>) (GitHub Blog)
 - [frame-sizing](<https://css-tricks.com/almanac/properties/f/frame-sizing/>) (CSS-Tricks)
@@ -253,6 +255,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 ## 14/12/2026
 
+- [One of the most critical Windows vulnerabilities ever keeps getting hammered](<https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/>) (Ars Technica)
 - [WebKit Features for Safari 27.3](<https://webkit.org/blog/18661/webkit-features-for-safari-27-3/>) (WebKit)
 - [Exploring AI-Assisted Privacy Vulnerability Discovery](<https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/>) (Meta Engineering)
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](<https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/>) (Meta Engineering)
@@ -269,7 +272,8 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 ## 11/12/2026
 
-- [Inference in Netflix’s Model Serving: From Classical ML to LLMs](<https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?gi=2db2de0c3dda&source=rss----2615bd06b42e---4>) (Netflix TechBlog)
+- [VMware now requires “entitlement-verified logins” to access support articles](<https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/>) (Ars Technica)
+- [Inference in Netflix’s Model Serving: From Classical ML to LLMs](<https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
 - [Styling &lt;audio> and &lt;video> with CSS](<https://css-tricks.com/styling-audio-video-css/>) (CSS-Tricks)
 - [The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences](<https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/>) (Smashing Magazine)
 - [Direct3D 12 video encoding ships in Chrome on Windows](<https://developer.chrome.com/blog/d3d12-video-encoding?hl=en>) (Chrome Developers)
@@ -279,6 +283,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 - [Release Notes for Safari Technology Preview 258](<https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/>) (WebKit)
 - [Update on the May 2026 GitHub security incident](<https://blog.github.com/security/update-on-the-may-2026-github-security-incident/>) (GitHub Blog)
+- [Critical Windows vulnerability is under mass exploitation by a hacker free-for-all](<https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/>) (Ars Technica)
 - [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](<https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/>) (Meta Engineering)
 - [The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](<https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft>) (The Pragmatic Engineer)
 - [::highlight()](<https://css-tricks.com/almanac/pseudo-selectors/h/highlight/>) (CSS-Tricks)
@@ -286,6 +291,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 ## 09/12/2026
 
+- [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](<https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/>) (Ars Technica)
 - [Battery Life Engineering for AI Glasses](<https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/>) (Meta Engineering)
 - [Creative coding from algoraves to quantum computing](<https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/>) (GitHub Blog)
 - [Building a bare-metal cloud provider with 48 people: Railway](<https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider>) (The Pragmatic Engineer)
@@ -298,6 +304,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 ## 08/12/2026
 
+- [Microsoft president says AI models converse using "language" humans don't understand](<https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/>) (Ars Technica)
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](<https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/>) (Kubernetes Blog)
 - [What’s a “software factory” anyway?](<https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory>) (The Pragmatic Engineer)
 - [What’s !important Newsletter #23](<https://css-tricks.com/newsletter/whats-important-23/>) (CSS-Tricks)
@@ -312,7 +319,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 - [How to use Docker Sandboxes with Zed and Claude Code](<https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/>) (Docker Blog)
 - [Meta Is Contributing Velox to the Linux Foundation](<https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/>) (Meta Engineering)
-- [To Catch an Uplift: Measuring the Impact of Ads on Netflix](<https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?gi=e489a7ffb09e&source=rss----2615bd06b42e---4>) (Netflix TechBlog)
+- [To Catch an Uplift: Measuring the Impact of Ads on Netflix](<https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
 - [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](<https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/>) (Meta Engineering)
 - [Let’s Create random() CSS Shapes](<https://css-tricks.com/random-css-shapes/>) (CSS-Tricks)
 - [Brazil Bets on Building Its Own AI Capabilities](<https://spectrum.ieee.org/brazil-ai-supercomputers-llms>) (IEEE Spectrum)
@@ -325,6 +332,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 ## 03/12/2026
 
+- [NSA advises immediate transition to quantum-safe crypto. What you should know.](<https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/>) (Ars Technica)
 - [The Pulse: new gig offers devs $150-$250p/h to train AI models](<https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150>) (The Pragmatic Engineer)
 
 ## 02/12/2026
@@ -335,6 +343,7 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 ## 01/12/2026
 
+- [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](<https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/>) (Ars Technica)
 - [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](<https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/>) (Kubernetes Blog)
 - [AWS builds for more ambitious agents](<https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/>) (AWS News Blog)
 - [AWS is making a higher standard of security possible](<https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/>) (AWS News Blog)
@@ -343,9 +352,10 @@ Atualizado em 2026-12-23T22:35:57Z (UTC) · 269 notícias
 
 ## 30/11/2026
 
+- [VMware migration reduces Romanoff Renovations' IT costs by 40 percent](<https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/>) (Ars Technica)
 - [Node.js 24.23.0 (LTS)](<https://nodejs.org/en/blog/release/v24.23.0>) (Node.js Blog)
 - [Node.js 26.14.0 (LTS)](<https://nodejs.org/en/blog/release/v26.14.0>) (Node.js Blog)
-- [How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](<https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?gi=015413c7430e&source=rss----2615bd06b42e---4>) (Netflix TechBlog)
+- [How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](<https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
 - [A Little Magic In December’s Hustle (2026 Wallpapers Edition)](<https://www.smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/>) (Smashing Magazine)
 
 ## 27/11/2026
