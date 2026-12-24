@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:39:04Z",
+  "generated_at": "2026-12-24T04:43:51Z",
   "source": "Feeds RSS/Atom selecionados + Hacker News (filtrado)",
   "count": 279,
   "errors": [],
@@ -10,14 +10,14 @@
     },
     {
       "term": "agents",
-      "count": 19
+      "count": 20
     },
     {
       "term": "data",
-      "count": 13
+      "count": 11
     },
     {
-      "term": "agent",
+      "term": "code",
       "count": 10
     },
     {
@@ -25,8 +25,8 @@
       "count": 10
     },
     {
-      "term": "code",
-      "count": 9
+      "term": "agent",
+      "count": 10
     },
     {
       "term": "security",
@@ -45,6 +45,14 @@
       "count": 7
     },
     {
+      "term": "claude",
+      "count": 6
+    },
+    {
+      "term": "windows",
+      "count": 6
+    },
+    {
       "term": "software",
       "count": 6
     },
@@ -55,17 +63,213 @@
     {
       "term": "meta",
       "count": 6
-    },
-    {
-      "term": "github",
-      "count": 6
-    },
-    {
-      "term": "lts",
-      "count": 6
     }
   ],
   "items": [
+    {
+      "title": "Why is the PangoLayout reporting an incorrect size when given a PangoAttrList?",
+      "url": "https://stackoverflow.com/questions/80024490/why-is-the-pangolayout-reporting-an-incorrect-size-when-given-a-pangoattrlist",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -2,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-24T04:13:56Z",
+      "tags": [
+        "gtk",
+        "pango"
+      ]
+    },
+    {
+      "title": "How to recover an INVALID partitioned index in PostgreSQL after a failed CREATE INDEX CONCURRENTLY was attached on retry?",
+      "url": "https://stackoverflow.com/questions/80024488/how-to-recover-an-invalid-partitioned-index-in-postgresql-after-a-failed-create",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-24T03:43:43Z",
+      "tags": [
+        "postgresql",
+        "indexing",
+        "database-partitioning",
+        "postgresql-16"
+      ]
+    },
+    {
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51032133",
+      "source": "Hacker News",
+      "score": 179,
+      "comments": 159,
+      "author": "frabjoused",
+      "published_at": "2026-12-24T02:13:48Z",
+      "tags": [
+        "openai.com"
+      ]
+    },
+    {
+      "title": "[$] LWN.net Weekly Edition for December 24, 2026",
+      "url": "https://lwn.net/Articles/1114481/",
+      "discussion_url": null,
+      "source": "LWN",
+      "score": null,
+      "comments": null,
+      "author": "jzb",
+      "published_at": "2026-12-24T02:04:13Z",
+      "tags": []
+    },
+    {
+      "title": "How can I move from one screen to another screen in a mobile app?",
+      "url": "https://stackoverflow.com/questions/80024475/how-can-i-move-from-one-screen-to-another-screen-in-a-mobile-app",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-24T01:41:45Z",
+      "tags": [
+        "react-native"
+      ]
+    },
+    {
+      "title": "Clear HTML in JS by adding document.write to body onunload?",
+      "url": "https://stackoverflow.com/questions/80024474/clear-html-in-js-by-adding-document-write-to-body-onunload",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-24T01:40:50Z",
+      "tags": [
+        "javascript"
+      ]
+    },
+    {
+      "title": "STR_TO_DATE Not Found in MySQL Compatibility Mode While DATE_FORMAT Works",
+      "url": "https://stackoverflow.com/questions/80024473/str-to-date-not-found-in-mysql-compatibility-mode-while-date-format-works",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-24T01:38:00Z",
+      "tags": [
+        "kingbasees"
+      ]
+    },
+    {
+      "title": "How do I use boodoo Sass source files in a custom Vite or Webpack build?",
+      "url": "https://stackoverflow.com/questions/80024471/how-do-i-use-boodoo-sass-source-files-in-a-custom-vite-or-webpack-build",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-24T01:30:06Z",
+      "tags": [
+        "css",
+        "webpack",
+        "sass",
+        "vite"
+      ]
+    },
+    {
+      "title": "How do I print the error line alongside the error produced by minicoro?",
+      "url": "https://stackoverflow.com/questions/80024469/how-do-i-print-the-error-line-alongside-the-error-produced-by-minicoro",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -1,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-24T01:22:05Z",
+      "tags": [
+        "c",
+        "coroutine"
+      ]
+    },
+    {
+      "title": "Dereference operator in C++ not working on empty? memory address?",
+      "url": "https://stackoverflow.com/questions/80024467/dereference-operator-in-c-not-working-on-empty-memory-address",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-24T01:01:02Z",
+      "tags": [
+        "c++"
+      ]
+    },
+    {
+      "title": "Super-class reference with non-standard layout",
+      "url": "https://stackoverflow.com/questions/80024465/super-class-reference-with-non-standard-layout",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-24T00:16:46Z",
+      "tags": [
+        "c++",
+        "class",
+        "pointers",
+        "pointer-to-member"
+      ]
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "discussion_url": null,
+      "source": "BBC Technology",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-23T23:54:02Z",
+      "tags": []
+    },
+    {
+      "title": "How To Fully Wipe Claude Code From My Windows 11 \"Computer",
+      "url": "https://stackoverflow.com/questions/80024461/how-to-fully-wipe-claude-code-from-my-windows-11-computer",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -8,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-23T22:58:31Z",
+      "tags": [
+        "claude-code"
+      ]
+    },
+    {
+      "title": "Rail 8 kamal - Moved a rails app to different directory and lost git and the ability to deploy",
+      "url": "https://stackoverflow.com/questions/80024460/rail-8-kamal-moved-a-rails-app-to-different-directory-and-lost-git-and-the-abi",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -2,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-23T22:48:50Z",
+      "tags": [
+        "ruby-on-rails"
+      ]
+    },
+    {
+      "title": "Source Generator works when referenced as project, but not when referenced as nuget package?",
+      "url": "https://stackoverflow.com/questions/80024459/source-generator-works-when-referenced-as-project-but-not-when-referenced-as-nu",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -4,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-23T22:38:58Z",
+      "tags": [
+        "c#",
+        "nuget-package",
+        "csharp-source-generator"
+      ]
+    },
     {
       "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
       "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
@@ -96,6 +300,19 @@
       ]
     },
     {
+      "title": "Developers share 3 ways to keep your AI agents from going rogue",
+      "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+      "discussion_url": null,
+      "source": "The Register",
+      "score": null,
+      "comments": null,
+      "author": "Joab Jackson",
+      "published_at": "2026-12-23T22:18:13Z",
+      "tags": [
+        "devops"
+      ]
+    },
+    {
       "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
       "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
       "discussion_url": null,
@@ -116,7 +333,7 @@
       "url": "https://stackoverflow.com/questions/80024455/app-works-on-emulator-which-uses-api-version-37-but-doesnt-work-on-my-pixel-10a",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -2,
+      "score": -5,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-23T21:53:43Z",
@@ -124,17 +341,6 @@
         "java",
         "android"
       ]
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "discussion_url": null,
-      "source": "BBC Technology",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-23T21:48:33Z",
-      "tags": []
     },
     {
       "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
@@ -187,7 +393,7 @@
       "url": "https://stackoverflow.com/questions/80024445/ee-install-cant-find-python-environment",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-23T19:29:22Z",
@@ -232,7 +438,7 @@
       "url": "https://stackoverflow.com/questions/80024438/why-is-boodoo-missing-runtime-dependencies-like-popper-js-or-jquery",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -5,
+      "score": -7,
       "comments": 1,
       "author": null,
       "published_at": "2026-12-23T18:38:08Z",
@@ -248,7 +454,7 @@
       "url": "https://stackoverflow.com/questions/80024435/how-do-i-import-only-the-grid-and-utility-css-from-boodoo-without-loading-the-fu",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -4,
+      "score": -5,
       "comments": 1,
       "author": null,
       "published_at": "2026-12-23T18:34:46Z",
@@ -282,9 +488,10 @@
       "author": "Zack Whittaker",
       "published_at": "2026-12-23T18:12:10Z",
       "tags": [
-        "Security",
         "AI",
-        "cybersecurity"
+        "Security",
+        "cybersecurity",
+        "In Brief"
       ]
     },
     {
@@ -363,7 +570,7 @@
       "url": "https://stackoverflow.com/questions/80024424/how-can-i-adjust-the-row-and-column-assignment-of-my-code-when-i-try-it-disappe",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
+      "score": -2,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-23T17:14:33Z",
@@ -470,7 +677,7 @@
       "url": "https://stackoverflow.com/questions/80024420/jax-rs-not-working-on-new-java-and-tomcat-versions",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 1,
+      "score": 0,
       "comments": 1,
       "author": null,
       "published_at": "2026-12-23T16:32:50Z",
@@ -670,19 +877,6 @@
       ]
     },
     {
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "discussion_url": "https://news.ycombinator.com/item?id=51022222",
-      "source": "Hacker News",
-      "score": 110,
-      "comments": 74,
-      "author": "sohkamyung",
-      "published_at": "2026-12-23T12:36:47Z",
-      "tags": [
-        "spectrum.ieee.org"
-      ]
-    },
-    {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "discussion_url": null,
@@ -804,7 +998,7 @@
       "url": "https://stackoverflow.com/questions/80024380/workflow-and-linux-tools-for-reading-and-summarizing-an-unfamiliar-c-codebase",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 3,
+      "score": 2,
       "comments": 2,
       "author": null,
       "published_at": "2026-12-23T10:17:14Z",
@@ -871,22 +1065,6 @@
       "tags": []
     },
     {
-      "title": "OpenAI Plugins MCP Server shows Endpoint unavailable and fails to reconnect/rescan (null app configuration)",
-      "url": "https://stackoverflow.com/questions/80024376/openai-plugins-mcp-server-shows-endpoint-unavailable-and-fails-to-reconnect-resc",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -2,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T09:51:35Z",
-      "tags": [
-        "oauth-2.0",
-        "openai-api",
-        "model-context-protocol",
-        "mcp-server"
-      ]
-    },
-    {
       "title": "Why does my multiline TextInput get a blurred overlay in an animated header",
       "url": "https://stackoverflow.com/questions/80024375/why-does-my-multiline-textinput-get-a-blurred-overlay-in-an-animated-header",
       "discussion_url": null,
@@ -926,7 +1104,8 @@
       "published_at": "2026-12-23T09:17:39Z",
       "tags": [
         "sharding",
-        "shardingsphere"
+        "shardingsphere",
+        "kingbasees"
       ]
     },
     {
@@ -987,27 +1166,12 @@
       "tags": []
     },
     {
-      "title": "How can I exclude counter resets when calculating per-device deltas?",
-      "url": "https://stackoverflow.com/questions/80024361/how-can-i-exclude-counter-resets-when-calculating-per-device-deltas",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-23T08:08:00Z",
-      "tags": [
-        "window-functions",
-        "apache-iotdb",
-        "tablemodel"
-      ]
-    },
-    {
       "title": "Why is signed integer overflow optimization not happening?",
       "url": "https://stackoverflow.com/questions/80024351/why-is-signed-integer-overflow-optimization-not-happening",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 10,
-      "comments": 6,
+      "comments": 5,
       "author": null,
       "published_at": "2026-12-23T07:12:45Z",
       "tags": [
@@ -1015,37 +1179,6 @@
         "gcc",
         "compiler-optimization",
         "undefined-behavior"
-      ]
-    },
-    {
-      "title": "How can I attach a timeout to an input data stream for a NWProtocolFramerImplementation?",
-      "url": "https://stackoverflow.com/questions/80024350/how-can-i-attach-a-timeout-to-an-input-data-stream-for-a-nwprotocolframerimpleme",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T07:08:18Z",
-      "tags": [
-        "swift",
-        "network-programming",
-        "network-framework"
-      ]
-    },
-    {
-      "title": "PolarDB Branch for safer DDL: test performance and application compatibility",
-      "url": "https://stackoverflow.com/questions/80024348/polardb-branch-for-safer-ddl-test-performance-and-application-compatibility",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T07:01:36Z",
-      "tags": [
-        "best-practices",
-        "database",
-        "ddl",
-        "polardb"
       ]
     },
     {
@@ -1069,7 +1202,7 @@
       "url": "https://stackoverflow.com/questions/80024339/vscode-how-do-i-fix-this",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -9,
+      "score": -11,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-23T06:04:01Z",
@@ -1077,21 +1210,6 @@
         "c++",
         "bash",
         "vs-code"
-      ]
-    },
-    {
-      "title": "Why does my linked to page's content load under the App.jsx content on the same page instead of loading on its own page in my multipage React App?",
-      "url": "https://stackoverflow.com/questions/80024336/why-does-my-linked-to-pages-content-load-under-the-app-jsx-content-on-the-same",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-23T06:00:34Z",
-      "tags": [
-        "javascript",
-        "react-router",
-        "multi-page-application"
       ]
     },
     {
@@ -1110,38 +1228,6 @@
       ]
     },
     {
-      "title": "Aligning a UIView to the left of the opened iPhone Duo status bar indicator",
-      "url": "https://stackoverflow.com/questions/80024331/aligning-a-uiview-to-the-left-of-the-opened-iphone-duo-status-bar-indicator",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T05:34:22Z",
-      "tags": [
-        "xcode",
-        "autolayout",
-        "constraints",
-        "iphone-duo"
-      ]
-    },
-    {
-      "title": "Terminology: \"format\" vs \"style\" in regard to terminal text appearance and ANSI codes that modify it",
-      "url": "https://stackoverflow.com/questions/80024321/terminology-format-vs-style-in-regard-to-terminal-text-appearance-and-ansi",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -4,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T04:48:06Z",
-      "tags": [
-        "advice",
-        "terminal",
-        "format",
-        "styles"
-      ]
-    },
-    {
       "title": "Top 10 AI stories of 2026",
       "url": "https://www.computerweekly.com/news/366655682/Top-10-AI-stories-of-2026",
       "discussion_url": null,
@@ -1151,19 +1237,6 @@
       "author": null,
       "published_at": "2026-12-23T04:15:00Z",
       "tags": []
-    },
-    {
-      "title": "MongoDB nested array update overwrites fields in other array elements",
-      "url": "https://stackoverflow.com/questions/80024314/mongodb-nested-array-update-overwrites-fields-in-other-array-elements",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 1,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-23T03:21:25Z",
-      "tags": [
-        "mongodb"
-      ]
     },
     {
       "title": "Can MySQL reduce row lock contention on hot-row updates the way PolarDB's \"hot row optimization\" does?",
@@ -1179,35 +1252,6 @@
       ]
     },
     {
-      "title": "On UI Component Handoff Between Figma and App Clients",
-      "url": "https://stackoverflow.com/questions/80024310/on-ui-component-handoff-between-figma-and-app-clients",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -4,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T02:33:07Z",
-      "tags": [
-        "advice",
-        "android",
-        "ios",
-        "figma"
-      ]
-    },
-    {
-      "title": "window.AudioContextg.gain.setValueAtTime",
-      "url": "https://stackoverflow.com/questions/80024307/window-audiocontextg-gain-setvalueattime",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-23T02:09:41Z",
-      "tags": [
-        "javascript"
-      ]
-    },
-    {
       "title": "Why TV prices are beating inflation",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "discussion_url": null,
@@ -1217,22 +1261,6 @@
       "author": null,
       "published_at": "2026-12-23T00:01:37Z",
       "tags": []
-    },
-    {
-      "title": "How to determine time & space complexity for 2 backtracking solutions for a combination sum",
-      "url": "https://stackoverflow.com/questions/80024298/how-to-determine-time-space-complexity-for-2-backtracking-solutions-for-a-comb",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-22T22:48:52Z",
-      "tags": [
-        "python",
-        "algorithm",
-        "time-complexity",
-        "backtracking"
-      ]
     },
     {
       "title": "If someone you love is freaking out about AI, have them read this article",
@@ -1505,22 +1533,6 @@
       ]
     },
     {
-      "title": "Confusion about shared pointers and destructors",
-      "url": "https://stackoverflow.com/questions/80024258/confusion-about-shared-pointers-and-destructors",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 3,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-22T16:26:19Z",
-      "tags": [
-        "c++",
-        "inheritance",
-        "overriding",
-        "destructor"
-      ]
-    },
-    {
       "title": "Zotero 11 released",
       "url": "https://lwn.net/Articles/1115788/",
       "discussion_url": null,
@@ -1556,19 +1568,6 @@
       "tags": [
         "AI & ML",
         "GitHub Copilot"
-      ]
-    },
-    {
-      "title": "Memory-centric design helps AI data centers work smarter, not harder",
-      "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Mrinal Kochar",
-      "published_at": "2026-12-22T16:00:00Z",
-      "tags": [
-        "storage"
       ]
     },
     {
@@ -1645,17 +1644,6 @@
       "comments": null,
       "author": "jzb",
       "published_at": "2026-12-22T14:45:40Z",
-      "tags": []
-    },
-    {
-      "title": "Stenberg: curl 2026 unwrapped with graphs",
-      "url": "https://lwn.net/Articles/1115783/",
-      "discussion_url": null,
-      "source": "LWN",
-      "score": null,
-      "comments": null,
-      "author": "jzb",
-      "published_at": "2026-12-22T14:20:24Z",
       "tags": []
     },
     {
