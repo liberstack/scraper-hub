@@ -1,8 +1,13 @@
 {
-  "generated_at": "2026-12-25T04:27:56Z",
+  "generated_at": "2026-12-25T18:16:40Z",
   "source": "Feeds RSS/Atom selecionados + Hacker News (filtrado)",
-  "count": 268,
+  "count": 256,
   "errors": [
+    {
+      "source": "The Register",
+      "url": "https://www.theregister.com/headlines.atom",
+      "error": "not well-formed (invalid token): line 7, column 22"
+    },
     {
       "source": "CSS-Tricks",
       "url": "https://css-tricks.com/feed/",
@@ -12,51 +17,51 @@
   "trends": [
     {
       "term": "ai",
-      "count": 53
+      "count": 46
     },
     {
       "term": "agents",
-      "count": 21
+      "count": 20
     },
     {
       "term": "coding",
-      "count": 11
-    },
-    {
-      "term": "agent",
       "count": 10
-    },
-    {
-      "term": "meta",
-      "count": 10
-    },
-    {
-      "term": "code",
-      "count": 9
-    },
-    {
-      "term": "docker",
-      "count": 9
     },
     {
       "term": "data",
+      "count": 10
+    },
+    {
+      "term": "agent",
       "count": 9
     },
     {
-      "term": "node.js",
-      "count": 8
+      "term": "meta",
+      "count": 9
     },
     {
       "term": "security",
       "count": 8
     },
     {
-      "term": "claude",
-      "count": 7
+      "term": "docker",
+      "count": 8
     },
     {
       "term": "stories",
       "count": 7
+    },
+    {
+      "term": "node.js",
+      "count": 7
+    },
+    {
+      "term": "tech",
+      "count": 6
+    },
+    {
+      "term": "aws",
+      "count": 6
     },
     {
       "term": "software",
@@ -73,31 +78,412 @@
   ],
   "items": [
     {
-      "title": "Why does strncpy break inside a for-loop?",
-      "url": "https://stackoverflow.com/questions/80024615/why-does-strncpy-break-inside-a-for-loop",
+      "title": "Ruby 4.1 released",
+      "url": "https://lwn.net/Articles/1116502/",
+      "discussion_url": null,
+      "source": "LWN",
+      "score": null,
+      "comments": null,
+      "author": "jzb",
+      "published_at": "2026-12-25T17:25:31Z",
+      "tags": []
+    },
+    {
+      "title": "Anacron backdoor discovered in Debian",
+      "url": "https://lwn.net/Articles/1116500/",
+      "discussion_url": null,
+      "source": "LWN",
+      "score": null,
+      "comments": null,
+      "author": "jzb",
+      "published_at": "2026-12-25T17:18:31Z",
+      "tags": []
+    },
+    {
+      "title": "OpenCode 2.6.7 OAuth authentication fails with invalid_client against Stack Overflow for Agents MCP",
+      "url": "https://stackoverflow.com/questions/80024682/opencode-2-6-7-oauth-authentication-fails-with-invalid-client-against-stack-over",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": -1,
-      "comments": 2,
+      "comments": 0,
       "author": null,
-      "published_at": "2026-12-25T03:42:19Z",
+      "published_at": "2026-12-25T16:34:49Z",
+      "tags": [
+        "windows",
+        "model-context-protocol",
+        "mcp-server"
+      ]
+    },
+    {
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+      "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+      "discussion_url": null,
+      "source": "The New Stack",
+      "score": null,
+      "comments": null,
+      "author": "Ritoban Mukherjee",
+      "published_at": "2026-12-25T16:16:42Z",
+      "tags": [
+        "AI Agents",
+        "Developer tools"
+      ]
+    },
+    {
+      "title": "OpenCode go or Open router 10$",
+      "url": "https://stackoverflow.com/questions/80024681/opencode-go-or-open-router-10",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -7,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-25T16:10:45Z",
+      "tags": [
+        "tooling-recommendation",
+        "python",
+        "rust",
+        "artificial-intelligence"
+      ]
+    },
+    {
+      "title": "best practices for stra - java - Laod - Service",
+      "url": "https://stackoverflow.com/questions/80024675/best-practices-for-stra-java-laod-service",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -6,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-25T15:41:10Z",
+      "tags": [
+        "java"
+      ]
+    },
+    {
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Geneva Abdul",
+      "published_at": "2026-12-25T15:10:36Z",
+      "tags": [
+        "King Charles III",
+        "Monarchy",
+        "AI (artificial intelligence)",
+        "UK news"
+      ]
+    },
+    {
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1116495/",
+      "discussion_url": null,
+      "source": "LWN",
+      "score": null,
+      "comments": null,
+      "author": "jzb",
+      "published_at": "2026-12-25T14:24:02Z",
+      "tags": []
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "discussion_url": null,
+      "source": "BBC Technology",
+      "score": null,
+      "comments": null,
+      "author": null,
+      "published_at": "2026-12-25T14:01:20Z",
+      "tags": []
+    },
+    {
+      "title": "How to test an error that is unreachable only because a database function guarantees valid data?",
+      "url": "https://stackoverflow.com/questions/80024671/how-to-test-an-error-that-is-unreachable-only-because-a-database-function-guaran",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -1,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-25T13:46:14Z",
+      "tags": [
+        ".net",
+        "postgresql",
+        "unit-testing",
+        "integration-testing"
+      ]
+    },
+    {
+      "title": "How can I find the largest element in an array using C?",
+      "url": "https://stackoverflow.com/questions/80024660/how-can-i-find-the-largest-element-in-an-array-using-c",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -2,
+      "comments": 3,
+      "author": null,
+      "published_at": "2026-12-25T12:56:32Z",
+      "tags": [
+        "arrays",
+        "c"
+      ]
+    },
+    {
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Stephen Starr in Hilliard, Ohio",
+      "published_at": "2026-12-25T12:00:53Z",
+      "tags": [
+        "Environment",
+        "Technology",
+        "Water",
+        "Pollution"
+      ]
+    },
+    {
+      "title": "Presentation: All Tech Debt is NOT Created Equal",
+      "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Joy Ebertz",
+      "published_at": "2026-12-25T11:00:00Z",
+      "tags": [
+        "Management",
+        "Transcripts",
+        "Refactoring",
+        "QCon London 2026"
+      ]
+    },
+    {
+      "title": "Why does dialog::backdrop disappear immediately on close() despite transition-behavior: allow-discrete?",
+      "url": "https://stackoverflow.com/questions/80024648/why-does-dialogbackdrop-disappear-immediately-on-close-despite-transition-be",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 2,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-25T10:56:46Z",
+      "tags": [
+        "javascript",
+        "html",
+        "css-transitions"
+      ]
+    },
+    {
+      "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+      "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Dominik Diamond",
+      "published_at": "2026-12-25T10:00:49Z",
+      "tags": [
+        "Games",
+        "Culture",
+        "Grand Theft Auto VI"
+      ]
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "discussion_url": null,
+      "source": "MIT Technology Review",
+      "score": null,
+      "comments": null,
+      "author": "Carrie Arnold",
+      "published_at": "2026-12-25T10:00:00Z",
+      "tags": [
+        "Climate change and energy",
+        "App"
+      ]
+    },
+    {
+      "title": "Why does GCC optimize away signed integer overflow checks on x86-64?",
+      "url": "https://stackoverflow.com/questions/80024637/why-does-gcc-optimize-away-signed-integer-overflow-checks-on-x86-64",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -9,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-25T09:30:38Z",
       "tags": [
         "c"
       ]
     },
     {
-      "title": "PyCharm ignores the markdown part of a class documentation and doesn't display it. Is a plugin required?",
-      "url": "https://stackoverflow.com/questions/80024613/pycharm-ignores-the-markdown-part-of-a-class-documentation-and-doesnt-display-i",
+      "title": "Does it make sense to be warned of \"‘<unknown>’ may be used uninitialized\"?",
+      "url": "https://stackoverflow.com/questions/80024635/does-it-make-sense-to-be-warned-of-unknown-may-be-used-uninitialized",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 0,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-25T09:22:37Z",
+      "tags": [
+        "c++",
+        "compiler-warnings",
+        "nvcc",
+        "unused-variables"
+      ]
+    },
+    {
+      "title": "ID of last created Listing somehow increments when fetching it by its ID",
+      "url": "https://stackoverflow.com/questions/80024634/id-of-last-created-listing-somehow-increments-when-fetching-it-by-its-id",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-25T09:16:36Z",
+      "tags": [
+        "sql",
+        "laravel",
+        "postgresql",
+        "testing"
+      ]
+    },
+    {
+      "title": "How should an allocator-aware container define a self-referential node pointer when using SoA layout allocation?",
+      "url": "https://stackoverflow.com/questions/80024633/how-should-an-allocator-aware-container-define-a-self-referential-node-pointer-w",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 1,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-25T09:15:30Z",
+      "tags": [
+        "c++",
+        "c++11",
+        "containers",
+        "allocator"
+      ]
+    },
+    {
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Renato Losio",
+      "published_at": "2026-12-25T07:09:00Z",
+      "tags": [
+        "Sharding",
+        "AWS",
+        "MySQL",
+        "Postgres"
+      ]
+    },
+    {
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/",
+      "discussion_url": null,
+      "source": "InfoQ",
+      "score": null,
+      "comments": null,
+      "author": "Olimpiu Pop",
+      "published_at": "2026-12-25T06:06:00Z",
+      "tags": [
+        "Data Lake",
+        "Java",
+        "AI Coding",
+        "Apache Parquet"
+      ]
+    },
+    {
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Robert Booth, UK technology editor",
+      "published_at": "2026-12-25T06:00:45Z",
+      "tags": [
+        "Privacy",
+        "Wearable technology",
+        "Technology policy",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "A Markdown file isn’t a guardrail",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "discussion_url": null,
+      "source": "Stack Overflow Blog",
+      "score": null,
+      "comments": null,
+      "author": "Ryan Donovan",
+      "published_at": "2026-12-25T05:40:00Z",
+      "tags": [
+        "podcast",
+        "se-tech",
+        "se-stackoverflow",
+        "security"
+      ]
+    },
+    {
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Rowena Mason Whitehall editor",
+      "published_at": "2026-12-25T05:00:45Z",
+      "tags": [
+        "Civil service",
+        "AI (artificial intelligence)",
+        "Politics",
+        "Cybercrime"
+      ]
+    },
+    {
+      "title": "Experience: I turned myself into a human chatbot",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "discussion_url": null,
+      "source": "The Guardian Tech",
+      "score": null,
+      "comments": null,
+      "author": "Tucker J Bryant",
+      "published_at": "2026-12-25T05:00:44Z",
+      "tags": [
+        "Life and style",
+        "Chatbots",
+        "AI (artificial intelligence)",
+        "Computing"
+      ]
+    },
+    {
+      "title": "Why does strncpy break inside a for-loop?",
+      "url": "https://stackoverflow.com/questions/80024615/why-does-strncpy-break-inside-a-for-loop",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": 9,
+      "comments": 4,
+      "author": null,
+      "published_at": "2026-12-25T03:42:19Z",
+      "tags": [
+        "c",
+        "strncpy"
+      ]
+    },
+    {
+      "title": "PyCharm doesn't display some part of a class documentation",
+      "url": "https://stackoverflow.com/questions/80024613/pycharm-doesnt-display-some-part-of-a-class-documentation",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -3,
       "comments": 1,
       "author": null,
       "published_at": "2026-12-25T03:19:42Z",
       "tags": [
         "python",
-        "pycharm",
-        "markdown"
+        "pycharm"
       ]
     },
     {
@@ -120,7 +506,7 @@
       "url": "https://stackoverflow.com/questions/80024608/when-should-i-use-constructor-injection-instead-of-field-injection-in-spring-boo",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
+      "score": -1,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-25T02:24:49Z",
@@ -137,7 +523,7 @@
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 2,
-      "comments": 0,
+      "comments": 1,
       "author": null,
       "published_at": "2026-12-25T02:13:27Z",
       "tags": [
@@ -167,7 +553,7 @@
       "url": "https://stackoverflow.com/questions/80024602/question-about-what-raspberry-pi-i-should-buy",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -6,
+      "score": -11,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-25T00:18:55Z",
@@ -182,8 +568,8 @@
       "url": "https://stackoverflow.com/questions/80024596/how-to-add-action-listener-to-jcombobox",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 0,
+      "score": 1,
+      "comments": 1,
       "author": null,
       "published_at": "2026-12-24T22:45:34Z",
       "tags": [
@@ -215,7 +601,6 @@
       "author": null,
       "published_at": "2026-12-24T22:11:17Z",
       "tags": [
-        "best-practices",
         "c",
         "linux",
         "gtk3"
@@ -226,8 +611,8 @@
       "url": "https://stackoverflow.com/questions/80024591/how-do-you-add-tinting-and-saturation-controls-to-a-triplanar-shader",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 0,
+      "score": -4,
+      "comments": 1,
       "author": null,
       "published_at": "2026-12-24T21:59:28Z",
       "tags": [
@@ -272,7 +657,7 @@
       "url": "https://stackoverflow.com/questions/80024586/not-letting-me-complete-my-apple-account",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -6,
+      "score": -9,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-24T20:14:39Z",
@@ -283,37 +668,11 @@
       ]
     },
     {
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Tobias Mann",
-      "published_at": "2026-12-24T19:46:48Z",
-      "tags": [
-        "personal tech"
-      ]
-    },
-    {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Jessica Lyons",
-      "published_at": "2026-12-24T19:24:22Z",
-      "tags": [
-        "security"
-      ]
-    },
-    {
       "title": "C - How to re-use lines in stdout",
       "url": "https://stackoverflow.com/questions/80024582/c-how-to-re-use-lines-in-stdout",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": 1,
+      "score": 0,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-24T19:12:24Z",
@@ -343,29 +702,14 @@
       "url": "https://stackoverflow.com/questions/80024581/how-to-automatically-calculate-equipment-loan-due-dates-in-mysql",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -4,
+      "score": -5,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-24T19:07:58Z",
       "tags": [
         "mysql",
-        "database"
-      ]
-    },
-    {
-      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Associated Press",
-      "published_at": "2026-12-24T18:55:21Z",
-      "tags": [
-        "OpenAI",
-        "US news",
-        "US politics",
-        "World news"
+        "calculated-columns",
+        "virtual-column"
       ]
     },
     {
@@ -374,7 +718,7 @@
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
       "score": 1,
-      "comments": 0,
+      "comments": 1,
       "author": null,
       "published_at": "2026-12-24T18:38:57Z",
       "tags": [
@@ -385,24 +729,11 @@
       ]
     },
     {
-      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-      "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Tobias Mann",
-      "published_at": "2026-12-24T18:28:16Z",
-      "tags": [
-        "systems"
-      ]
-    },
-    {
       "title": "How do I get this to be interactable like the 3x3 puzzle?",
       "url": "https://stackoverflow.com/questions/80024575/how-do-i-get-this-to-be-interactable-like-the-3x3-puzzle",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -5,
+      "score": -7,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-24T17:36:12Z",
@@ -411,35 +742,6 @@
         "javascript",
         "html",
         "css"
-      ]
-    },
-    {
-      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Ian Sample Science editor",
-      "published_at": "2026-12-24T17:00:28Z",
-      "tags": [
-        "Mental health",
-        "Science",
-        "Health",
-        "Technology"
-      ]
-    },
-    {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Jessica Lyons",
-      "published_at": "2026-12-24T16:48:25Z",
-      "tags": [
-        "security"
       ]
     },
     {
@@ -470,21 +772,6 @@
       ]
     },
     {
-      "title": "node.js module to move the mouse that supports wayland, x11, and windows",
-      "url": "https://stackoverflow.com/questions/80024570/node-js-module-to-move-the-mouse-that-supports-wayland-x11-and-windows",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -7,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T16:24:53Z",
-      "tags": [
-        "tooling-recommendation",
-        "javascript",
-        "node.js"
-      ]
-    },
-    {
       "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
       "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
       "discussion_url": null,
@@ -498,20 +785,6 @@
         "se-stackoverflow",
         "ai",
         "pulse-survey"
-      ]
-    },
-    {
-      "title": "How can I make html src video link on the site",
-      "url": "https://stackoverflow.com/questions/80024565/how-can-i-make-html-src-video-link-on-the-site",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -11,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T16:03:41Z",
-      "tags": [
-        "html",
-        "video"
       ]
     },
     {
@@ -539,19 +812,6 @@
       ]
     },
     {
-      "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-      "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Richard Speed",
-      "published_at": "2026-12-24T15:44:00Z",
-      "tags": [
-        "science"
-      ]
-    },
-    {
       "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
       "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
       "discussion_url": null,
@@ -572,7 +832,7 @@
       "url": "https://stackoverflow.com/questions/80024563/i-need-code-to-properly-wrap-up-stacked-elements",
       "discussion_url": null,
       "source": "Stack Overflow (perguntas)",
-      "score": -4,
+      "score": -7,
       "comments": 0,
       "author": null,
       "published_at": "2026-12-24T15:01:55Z",
@@ -594,19 +854,6 @@
         "AI",
         "Apps",
         "mcp"
-      ]
-    },
-    {
-      "title": "BSOD calls timeout on basketball machine",
-      "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Richard Speed",
-      "published_at": "2026-12-24T14:39:00Z",
-      "tags": [
-        "offbeat"
       ]
     },
     {
@@ -705,47 +952,6 @@
       ]
     },
     {
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Avram Piltch",
-      "published_at": "2026-12-24T13:30:00Z",
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Richard Speed",
-      "published_at": "2026-12-24T13:18:16Z",
-      "tags": [
-        "os platforms"
-      ]
-    },
-    {
-      "title": "How to clear the alternate screen buffer completely in ncurses on macOS Terminal without exiting alternate screen mode?",
-      "url": "https://stackoverflow.com/questions/80024543/how-to-clear-the-alternate-screen-buffer-completely-in-ncurses-on-macos-terminal",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T13:14:14Z",
-      "tags": [
-        "c",
-        "terminal",
-        "ncurses"
-      ]
-    },
-    {
       "title": "A question on joining to strings { .join() } or adding to them { += }",
       "url": "https://stackoverflow.com/questions/80024540/a-question-on-joining-to-strings-join-or-adding-to-them",
       "discussion_url": null,
@@ -771,35 +977,6 @@
       "tags": []
     },
     {
-      "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Simon Sharwood",
-      "published_at": "2026-12-24T12:39:00Z",
-      "tags": [
-        "os platforms"
-      ]
-    },
-    {
-      "title": "Flutter in_app_purchase: offer code redemption sheet stays open on \"Redeem\" in production (works in sandbox), even though the purchase successful",
-      "url": "https://stackoverflow.com/questions/80024535/flutter-in-app-purchase-offer-code-redemption-sheet-stays-open-on-redeem-in-p",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -2,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T12:33:48Z",
-      "tags": [
-        "ios",
-        "flutter",
-        "app-store-connect",
-        "storekit"
-      ]
-    },
-    {
       "title": "ICO failed to halt child benefit fiasco despite known failures",
       "url": "https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures",
       "discussion_url": null,
@@ -809,37 +986,6 @@
       "author": null,
       "published_at": "2026-12-24T12:30:00Z",
       "tags": []
-    },
-    {
-      "title": "How to generate valid JSON-LD LocalBusiness schema in Laravel without bad escape sequence errors?",
-      "url": "https://stackoverflow.com/questions/80024533/how-to-generate-valid-json-ld-localbusiness-schema-in-laravel-without-bad-escape",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T12:18:45Z",
-      "tags": [
-        "php",
-        "laravel",
-        "schema.org",
-        "json-ld"
-      ]
-    },
-    {
-      "title": "Can multiple Docker containers with different IPs be used to perform a DDoS attack?",
-      "url": "https://stackoverflow.com/questions/80024531/can-multiple-docker-containers-with-different-ips-be-used-to-perform-a-ddos-atta",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T12:17:42Z",
-      "tags": [
-        "docker",
-        "network-programming",
-        "ddos"
-      ]
     },
     {
       "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
@@ -874,21 +1020,6 @@
       ]
     },
     {
-      "title": "How do I get an IOCP event when a certain subprocess terminates?",
-      "url": "https://stackoverflow.com/questions/80024526/how-do-i-get-an-iocp-event-when-a-certain-subprocess-terminates",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 4,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T11:54:31Z",
-      "tags": [
-        "c++",
-        "winapi",
-        "iocp"
-      ]
-    },
-    {
       "title": "Testing AI Systems: Same Techniques on a Different Landscape",
       "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/",
       "discussion_url": null,
@@ -905,34 +1036,6 @@
       ]
     },
     {
-      "title": "The rules of the internet are made by people who show up. You should show up",
-      "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
-      "discussion_url": null,
-      "source": "The Register",
-      "score": null,
-      "comments": null,
-      "author": "Simon Sharwood",
-      "published_at": "2026-12-24T11:18:00Z",
-      "tags": [
-        "networks"
-      ]
-    },
-    {
-      "title": "Mimic GitFlow release workflow in Fork client",
-      "url": "https://stackoverflow.com/questions/80024522/mimic-gitflow-release-workflow-in-fork-client",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -2,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T11:03:17Z",
-      "tags": [
-        "git",
-        "git-flow",
-        "git-fork-client"
-      ]
-    },
-    {
       "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
       "url": "https://www.infoq.com/articles/architecture-trends-2026/",
       "discussion_url": null,
@@ -946,36 +1049,6 @@
         "Quantum Computing",
         "Retrieval-Augmented Generation",
         "Micro Frontends"
-      ]
-    },
-    {
-      "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
-      "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Emily Peck",
-      "published_at": "2026-12-24T10:00:15Z",
-      "tags": [
-        "Interiors",
-        "Homes",
-        "Life and style",
-        "Technology"
-      ]
-    },
-    {
-      "title": "40 video games you may have missed in 2026",
-      "url": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Guardian Staff",
-      "published_at": "2026-12-24T10:00:04Z",
-      "tags": [
-        "Games",
-        "Culture"
       ]
     },
     {
@@ -1010,50 +1083,6 @@
       ]
     },
     {
-      "title": "Flickering Picturebox/Panel",
-      "url": "https://stackoverflow.com/questions/80024512/flickering-picturebox-panel",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 0,
-      "comments": 0,
-      "author": null,
-      "published_at": "2026-12-24T09:32:07Z",
-      "tags": [
-        "c#",
-        "winforms",
-        "bitmap",
-        "controls"
-      ]
-    },
-    {
-      "title": "I have a bug in my C++ code but I can't find it",
-      "url": "https://stackoverflow.com/questions/80024507/i-have-a-bug-in-my-c-code-but-i-cant-find-it",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -8,
-      "comments": 1,
-      "author": null,
-      "published_at": "2026-12-24T07:57:10Z",
-      "tags": [
-        "c++",
-        "debugging"
-      ]
-    },
-    {
-      "title": "Clerk components aren't rendering",
-      "url": "https://stackoverflow.com/questions/80024503/clerk-components-arent-rendering",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": -3,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-24T07:29:13Z",
-      "tags": [
-        "reactjs",
-        "clerk"
-      ]
-    },
-    {
       "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
       "url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/",
       "discussion_url": null,
@@ -1079,22 +1108,6 @@
       "author": null,
       "published_at": "2026-12-24T07:15:00Z",
       "tags": []
-    },
-    {
-      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "George Francis Lee",
-      "published_at": "2026-12-24T07:00:54Z",
-      "tags": [
-        "AI (artificial intelligence)",
-        "Chatbots",
-        "University of Oxford",
-        "UK news"
-      ]
     },
     {
       "title": "Post Office scandal inquiry report to come five years after its first hearing",
@@ -1141,19 +1154,6 @@
       "tags": []
     },
     {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51032936",
-      "source": "Hacker News",
-      "score": 136,
-      "comments": 63,
-      "author": "abixb",
-      "published_at": "2026-12-24T03:58:11Z",
-      "tags": [
-        "arstechnica.com"
-      ]
-    },
-    {
       "title": "[$] LWN.net Weekly Edition for December 24, 2026",
       "url": "https://lwn.net/Articles/1114481/",
       "discussion_url": null,
@@ -1174,6 +1174,19 @@
       "author": "The Rust Release Team",
       "published_at": "2026-12-24T00:00:00Z",
       "tags": []
+    },
+    {
+      "title": "Rail 8 kamal - Moved a rails app to different directory and lost git and the ability to deploy",
+      "url": "https://stackoverflow.com/questions/80024460/rail-8-kamal-moved-a-rails-app-to-different-directory-and-lost-git-and-the-abi",
+      "discussion_url": null,
+      "source": "Stack Overflow (perguntas)",
+      "score": -2,
+      "comments": 0,
+      "author": null,
+      "published_at": "2026-12-23T22:48:50Z",
+      "tags": [
+        "ruby-on-rails"
+      ]
     },
     {
       "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
@@ -1236,19 +1249,17 @@
       ]
     },
     {
-      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
-      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/",
+      "title": "App works on emulator which uses API version 37 but doesn't work on my Pixel 10a",
+      "url": "https://stackoverflow.com/questions/80024455/app-works-on-emulator-which-uses-api-version-37-but-doesnt-work-on-my-pixel-10a",
       "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Sergio De Simone",
-      "published_at": "2026-12-23T21:00:00Z",
+      "source": "Stack Overflow (perguntas)",
+      "score": -6,
+      "comments": 1,
+      "author": null,
+      "published_at": "2026-12-23T21:53:43Z",
       "tags": [
-        "Android",
-        "Cross Platform",
-        "MacOS",
-        "Mobile"
+        "java",
+        "android"
       ]
     },
     {
@@ -1337,22 +1348,6 @@
       "author": "corbet",
       "published_at": "2026-12-23T17:30:02Z",
       "tags": []
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "discussion_url": null,
-      "source": "The Guardian Tech",
-      "score": null,
-      "comments": null,
-      "author": "Rebecca Bailey and agencies",
-      "published_at": "2026-12-23T17:14:53Z",
-      "tags": [
-        "China",
-        "Critical minerals",
-        "Technology",
-        "AI (artificial intelligence)"
-      ]
     },
     {
       "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
@@ -1460,17 +1455,6 @@
       "tags": []
     },
     {
-      "title": "Larson: How does your timezone affect CVE dwell times?",
-      "url": "https://lwn.net/Articles/1116171/",
-      "discussion_url": null,
-      "source": "LWN",
-      "score": null,
-      "comments": null,
-      "author": "jzb",
-      "published_at": "2026-12-23T14:37:56Z",
-      "tags": []
-    },
-    {
       "title": "Hyrum’s law: When AI coding choices become dependencies",
       "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
       "discussion_url": null,
@@ -1484,28 +1468,6 @@
         "AI Agents",
         "AI Engineering"
       ]
-    },
-    {
-      "title": "Security updates for Wednesday",
-      "url": "https://lwn.net/Articles/1116170/",
-      "discussion_url": null,
-      "source": "LWN",
-      "score": null,
-      "comments": null,
-      "author": "jzb",
-      "published_at": "2026-12-23T14:11:12Z",
-      "tags": []
-    },
-    {
-      "title": "Two stable kernels to spread holiday cheer",
-      "url": "https://lwn.net/Articles/1115828/",
-      "discussion_url": null,
-      "source": "LWN",
-      "score": null,
-      "comments": null,
-      "author": "jzb",
-      "published_at": "2026-12-23T14:01:53Z",
-      "tags": []
     },
     {
       "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -1556,52 +1518,6 @@
         "Microfluidics",
         "Cooling",
         "Data-centers"
-      ]
-    },
-    {
-      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
-      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Olimpiu Pop",
-      "published_at": "2026-12-23T12:12:00Z",
-      "tags": [
-        "Claude",
-        "AI coding agents",
-        "Best Practices",
-        "Development"
-      ]
-    },
-    {
-      "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
-      "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/",
-      "discussion_url": null,
-      "source": "InfoQ",
-      "score": null,
-      "comments": null,
-      "author": "Viktor Petersson",
-      "published_at": "2026-12-23T11:00:00Z",
-      "tags": [
-        "Transcripts",
-        "DevSecOps",
-        "Compliance",
-        "Continuous Integration"
-      ]
-    },
-    {
-      "title": "Workflow and Linux tools for reading and summarizing an unfamiliar C codebase?",
-      "url": "https://stackoverflow.com/questions/80024380/workflow-and-linux-tools-for-reading-and-summarizing-an-unfamiliar-c-codebase",
-      "discussion_url": null,
-      "source": "Stack Overflow (perguntas)",
-      "score": 6,
-      "comments": 2,
-      "author": null,
-      "published_at": "2026-12-23T10:17:14Z",
-      "tags": [
-        "tooling-recommendation",
-        "c"
       ]
     },
     {
@@ -1761,19 +1677,6 @@
       "author": null,
       "published_at": "2026-12-22T17:21:29Z",
       "tags": []
-    },
-    {
-      "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
-      "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
-      "discussion_url": null,
-      "source": "The New Stack",
-      "score": null,
-      "comments": null,
-      "author": "Matthew Burns",
-      "published_at": "2026-12-22T17:13:30Z",
-      "tags": [
-        "AI"
-      ]
     },
     {
       "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
@@ -1992,17 +1895,6 @@
       "tags": []
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "discussion_url": null,
-      "source": "BBC Technology",
-      "score": null,
-      "comments": null,
-      "author": null,
-      "published_at": "2026-12-21T22:46:57Z",
-      "tags": []
-    },
-    {
       "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
       "url": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
       "discussion_url": null,
@@ -2061,22 +1953,6 @@
         "NewsWire",
         "agentic software development",
         "AI"
-      ]
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "discussion_url": null,
-      "source": "MIT Technology Review",
-      "score": null,
-      "comments": null,
-      "author": "James O'Donnell",
-      "published_at": "2026-12-21T19:26:41Z",
-      "tags": [
-        "Artificial intelligence",
-        "App",
-        "artificial intelligence",
-        "The Algorithm"
       ]
     },
     {
@@ -2408,22 +2284,6 @@
       "tags": [
         "contributed",
         "cc-by-sa",
-        "ai"
-      ]
-    },
-    {
-      "title": "Harnessing the cache to make your favorite AI faster",
-      "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
-      "discussion_url": null,
-      "source": "Stack Overflow Blog",
-      "score": null,
-      "comments": null,
-      "author": "Phoebe Sajor",
-      "published_at": "2026-12-18T08:40:00Z",
-      "tags": [
-        "podcast",
-        "se-tech",
-        "se-stackoverflow",
         "ai"
       ]
     },
@@ -3766,21 +3626,6 @@
       "author": "The Rust Release Team",
       "published_at": "2026-11-27T00:00:00Z",
       "tags": []
-    },
-    {
-      "title": "Do inconsistent docs hurt AI coding agents?",
-      "url": "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
-      "discussion_url": null,
-      "source": "Microsoft DevBlogs",
-      "score": null,
-      "comments": null,
-      "author": "Waldek Mastykarz",
-      "published_at": "2026-11-25T11:46:06Z",
-      "tags": [
-        "AI",
-        "Agent Experience",
-        "AX"
-      ]
     }
   ]
 }

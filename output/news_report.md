@@ -1,29 +1,55 @@
 # DevNews
 
-Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
+Atualizado em 2026-12-25T18:16:40Z (UTC) · 256 notícias
 
 ## Tendências
 
-- ai: 53 notícias
-- agents: 21 notícias
-- coding: 11 notícias
-- agent: 10 notícias
-- meta: 10 notícias
-- code: 9 notícias
-- docker: 9 notícias
-- data: 9 notícias
-- node.js: 8 notícias
+- ai: 46 notícias
+- agents: 20 notícias
+- coding: 10 notícias
+- data: 10 notícias
+- agent: 9 notícias
+- meta: 9 notícias
 - security: 8 notícias
-- claude: 7 notícias
+- docker: 8 notícias
 - stories: 7 notícias
+- node.js: 7 notícias
+- tech: 6 notícias
+- aws: 6 notícias
 - software: 6 notícias
 - top: 6 notícias
 - github: 6 notícias
 
 ## 25/12/2026
 
+- [Ruby 4.1 released](<https://lwn.net/Articles/1116502/>) (LWN)
+- [Anacron backdoor discovered in Debian](<https://lwn.net/Articles/1116500/>) (LWN)
+- [OpenCode 2.6.7 OAuth authentication fails with invalid_client against Stack Overflow for Agents MCP](<https://stackoverflow.com/questions/80024682/opencode-2-6-7-oauth-authentication-fails-with-invalid-client-against-stack-over>) (Stack Overflow (perguntas))
+- [Earendil, the team behind Pi, thinks coding agents are too lonely](<https://thenewstack.io/pi-roam-agent-multiplayer/>) (The New Stack)
+- [OpenCode go or Open router 10$](<https://stackoverflow.com/questions/80024681/opencode-go-or-open-router-10>) (Stack Overflow (perguntas))
+- [best practices for stra - java - Laod - Service](<https://stackoverflow.com/questions/80024675/best-practices-for-stra-java-laod-service>) (Stack Overflow (perguntas))
+- [King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’](<https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity>) (The Guardian Tech)
+- [Security updates for Friday](<https://lwn.net/Articles/1116495/>) (LWN)
+- [China warns of global economic chaos over US chip law](<https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss>) (BBC Technology)
+- [How to test an error that is unreachable only because a database function guarantees valid data?](<https://stackoverflow.com/questions/80024671/how-to-test-an-error-that-is-unreachable-only-because-a-database-function-guaran>) (Stack Overflow (perguntas))
+- [How can I find the largest element in an array using C?](<https://stackoverflow.com/questions/80024660/how-can-i-find-the-largest-element-in-an-array-using-c>) (Stack Overflow (perguntas))
+- [Floating drones use UV light to clear US lakes of dangerous algae](<https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones>) (The Guardian Tech)
+- [Presentation: All Tech Debt is NOT Created Equal](<https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/>) (InfoQ)
+- [Why does dialog::backdrop disappear immediately on close() despite transition-behavior: allow-discrete?](<https://stackoverflow.com/questions/80024648/why-does-dialogbackdrop-disappear-immediately-on-close-despite-transition-be>) (Stack Overflow (perguntas))
+- [Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026](<https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026>) (The Guardian Tech)
+- [Tiny trackers are unlocking the lives of insects](<https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/>) (MIT Technology Review)
+- [Why does GCC optimize away signed integer overflow checks on x86-64?](<https://stackoverflow.com/questions/80024637/why-does-gcc-optimize-away-signed-integer-overflow-checks-on-x86-64>) (Stack Overflow (perguntas))
+- [Does it make sense to be warned of "‘&lt;unknown>’ may be used uninitialized"?](<https://stackoverflow.com/questions/80024635/does-it-make-sense-to-be-warned-of-unknown-may-be-used-uninitialized>) (Stack Overflow (perguntas))
+- [ID of last created Listing somehow increments when fetching it by its ID](<https://stackoverflow.com/questions/80024634/id-of-last-created-listing-somehow-increments-when-fetching-it-by-its-id>) (Stack Overflow (perguntas))
+- [How should an allocator-aware container define a self-referential node pointer when using SoA layout allocation?](<https://stackoverflow.com/questions/80024633/how-should-an-allocator-aware-container-define-a-self-referential-node-pointer-w>) (Stack Overflow (perguntas))
+- [AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL](<https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/>) (InfoQ)
+- [Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage](<https://www.infoq.com/news/2026/12/java-parquet-writer/>) (InfoQ)
+- [Most Britons uncomfortable over use of smart glasses, poll finds](<https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds>) (The Guardian Tech)
+- [A Markdown file isn’t a guardrail](<https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/>) (Stack Overflow Blog)
+- [Former head of civil service says he is ‘big into’ power of AI to transform state](<https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai>) (The Guardian Tech)
+- [Experience: I turned myself into a human chatbot](<https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot>) (The Guardian Tech)
 - [Why does strncpy break inside a for-loop?](<https://stackoverflow.com/questions/80024615/why-does-strncpy-break-inside-a-for-loop>) (Stack Overflow (perguntas))
-- [PyCharm ignores the markdown part of a class documentation and doesn't display it. Is a plugin required?](<https://stackoverflow.com/questions/80024613/pycharm-ignores-the-markdown-part-of-a-class-documentation-and-doesnt-display-i>) (Stack Overflow (perguntas))
+- [PyCharm doesn't display some part of a class documentation](<https://stackoverflow.com/questions/80024613/pycharm-doesnt-display-some-part-of-a-class-documentation>) (Stack Overflow (perguntas))
 - [Applying fitted calibration lines without dropping the source rows](<https://stackoverflow.com/questions/80024612/applying-fitted-calibration-lines-without-dropping-the-source-rows>) (Stack Overflow (perguntas))
 - [When should I use constructor injection instead of field injection in Spring Boot?](<https://stackoverflow.com/questions/80024608/when-should-i-use-constructor-injection-instead-of-field-injection-in-spring-boo>) (Stack Overflow (perguntas))
 - [ADO.NET Kdbndp throws ArgrumentOutOfRangeException when executing parameterizes queries](<https://stackoverflow.com/questions/80024607/ado-net-kdbndp-throws-argrumentoutofrangeexception-when-executing-parameterizes>) (Stack Overflow (perguntas))
@@ -39,29 +65,19 @@ Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
 - [OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio](<https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/>) (InfoQ)
 - [Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it](<https://thenewstack.io/letta-frontiermemory-kimi-benchmark/>) (The New Stack)
 - [Not letting me complete my Apple Account?](<https://stackoverflow.com/questions/80024586/not-letting-me-complete-my-apple-account>) (Stack Overflow (perguntas))
-- [Dutch court bans Meta 'pervert glasses'](<https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437>) (The Register)
-- [ARTEX agents posed as an Air Force colonel to self-register on a DoD platform](<https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429>) (The Register)
 - [C - How to re-use lines in stdout](<https://stackoverflow.com/questions/80024582/c-how-to-re-use-lines-in-stdout>) (Stack Overflow (perguntas))
 - [A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air](<https://thenewstack.io/fermion-neutrino-2-local/>) (The New Stack)
 - [How to automatically calculate equipment loan due dates in MySQL?](<https://stackoverflow.com/questions/80024581/how-to-automatically-calculate-equipment-loan-due-dates-in-mysql>) (Stack Overflow (perguntas))
-- [‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight](<https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai>) (The Guardian Tech)
 - [How To Edit A Model Instance With Nested Attributes](<https://stackoverflow.com/questions/80024580/how-to-edit-a-model-instance-with-nested-attributes>) (Stack Overflow (perguntas))
-- [South Korean memory giant SK Hynix earmarks $10B for AI expansion](<https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424>) (The Register)
 - [How do I get this to be interactable like the 3x3 puzzle?](<https://stackoverflow.com/questions/80024575/how-do-i-get-this-to-be-interactable-like-the-3x3-puzzle>) (Stack Overflow (perguntas))
-- [Public warning needed as vulnerable people turn to AI chatbots, says Mind](<https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind>) (The Guardian Tech)
-- [Apply mitigations now for this unpatched Windows SMB bug](<https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418>) (The Register)
 - [Sale of Meta smart glasses banned in Netherlands](<https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [Maven Pet tracks your dog’s vitals so you can chew them over with AI](<https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/>) (TechCrunch)
-- [node.js module to move the mouse that supports wayland, x11, and windows](<https://stackoverflow.com/questions/80024570/node-js-module-to-move-the-mouse-that-supports-wayland-x11-and-windows>) (Stack Overflow (perguntas))
 - [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](<https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/>) (Stack Overflow Blog)
-- [How can I make html src video link on the site](<https://stackoverflow.com/questions/80024565/how-can-i-make-html-src-video-link-on-the-site>) (Stack Overflow (perguntas))
 - [Rust version 1.101.0 released](<https://lwn.net/Articles/1116414/>) (LWN)
 - [Why tech made us feel insane this year](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>) (TechCrunch)
-- [Curiosity rover breaks Opportunity's record for longest operating Mars surface mission](<https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410>) (The Register)
 - [Roblox to pay $75M to settle Texas child safety lawsuit](<https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/>) (TechCrunch)
 - [I need code to properly wrap up stacked elements](<https://stackoverflow.com/questions/80024563/i-need-code-to-properly-wrap-up-stacked-elements>) (Stack Overflow (perguntas))
 - [Popular to-do app Things now works with ChatGPT and Claude](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>) (TechCrunch)
-- [BSOD calls timeout on basketball machine](<https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389>) (The Register)
 - [Problem in exhibition of statistics, how I can fix the problem in this?](<https://stackoverflow.com/questions/80024557/problem-in-exhibition-of-statistics-how-i-can-fix-the-problem-in-this>) (Stack Overflow (perguntas))
 - [\[$\] The beginning of the 7.5 merge window](<https://lwn.net/Articles/1115624/>) (LWN)
 - [GNU coreutils 9.13 released](<https://lwn.net/Articles/1116407/>) (LWN)
@@ -69,55 +85,38 @@ Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
 - [Dutch court bans sale of Meta smart glasses over personal privacy concerns](<https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns>) (The Guardian Tech)
 - [What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse](<https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia>) (The Guardian Tech)
 - [Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks](<https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/>) (TechCrunch)
-- [Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent](<https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323>) (The Register)
-- [Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix](<https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379>) (The Register)
-- [How to clear the alternate screen buffer completely in ncurses on macOS Terminal without exiting alternate screen mode?](<https://stackoverflow.com/questions/80024543/how-to-clear-the-alternate-screen-buffer-completely-in-ncurses-on-macos-terminal>) (Stack Overflow (perguntas))
 - [A question on joining to strings { .join() } or adding to them { += }](<https://stackoverflow.com/questions/80024540/a-question-on-joining-to-strings-join-or-adding-to-them>) (Stack Overflow (perguntas))
 - [Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare](<https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss>) (BBC Technology)
-- [Solaris gets closer to a final sunset as Oracle ends support for all but one version](<https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873>) (The Register)
-- [Flutter in_app_purchase: offer code redemption sheet stays open on "Redeem" in production (works in sandbox), even though the purchase successful](<https://stackoverflow.com/questions/80024535/flutter-in-app-purchase-offer-code-redemption-sheet-stays-open-on-redeem-in-p>) (Stack Overflow (perguntas))
 - [ICO failed to halt child benefit fiasco despite known failures](<https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures>) (Computer Weekly)
-- [How to generate valid JSON-LD LocalBusiness schema in Laravel without bad escape sequence errors?](<https://stackoverflow.com/questions/80024533/how-to-generate-valid-json-ld-localbusiness-schema-in-laravel-without-bad-escape>) (Stack Overflow (perguntas))
-- [Can multiple Docker containers with different IPs be used to perform a DDoS attack?](<https://stackoverflow.com/questions/80024531/can-multiple-docker-containers-with-different-ips-be-used-to-perform-a-ddos-atta>) (Stack Overflow (perguntas))
 - [Could placing datacenters at sea avoid the environmental harms they pose on land?](<https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms>) (The Guardian Tech)
 - [HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action](<https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/>) (InfoQ)
-- [How do I get an IOCP event when a certain subprocess terminates?](<https://stackoverflow.com/questions/80024526/how-do-i-get-an-iocp-event-when-a-certain-subprocess-terminates>) (Stack Overflow (perguntas))
 - [Testing AI Systems: Same Techniques on a Different Landscape](<https://www.infoq.com/news/2026/12/testing-AI-systems/>) (InfoQ)
-- [The rules of the internet are made by people who show up. You should show up](<https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200>) (The Register)
-- [Mimic GitFlow release workflow in Fork client](<https://stackoverflow.com/questions/80024522/mimic-gitflow-release-workflow-in-fork-client>) (Stack Overflow (perguntas))
 - [Article: InfoQ Software Architecture and Design Trends Report - 2026](<https://www.infoq.com/articles/architecture-trends-2026/>) (InfoQ)
-- [‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested](<https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws>) (The Guardian Tech)
-- [40 video games you may have missed in 2026](<https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026>) (The Guardian Tech)
 - [AI is giving people an extreme case of future shock](<https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/>) (MIT Technology Review)
 - [Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor](<https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/>) (InfoQ)
-- [Flickering Picturebox/Panel](<https://stackoverflow.com/questions/80024512/flickering-picturebox-panel>) (Stack Overflow (perguntas))
-- [I have a bug in my C++ code but I can't find it](<https://stackoverflow.com/questions/80024507/i-have-a-bug-in-my-c-code-but-i-cant-find-it>) (Stack Overflow (perguntas))
-- [Clerk components aren't rendering](<https://stackoverflow.com/questions/80024503/clerk-components-arent-rendering>) (Stack Overflow (perguntas))
 - [Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte](<https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/>) (InfoQ)
 - [Core42 looks beyond GPUs as UAE builds infrastructure for next phase of AI](<https://www.computerweekly.com/news/366656164/Core42-looks-beyond-GPUs-as-UAE-builds-infrastructure-for-next-phase-of-AI>) (Computer Weekly)
-- [How AI ‘bad bots’ are threatening public access to UK cultural archives](<https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives>) (The Guardian Tech)
 - [Post Office scandal inquiry report to come five years after its first hearing](<https://www.computerweekly.com/news/366656011/Post-Office-scandal-inquiry-report-to-come-five-years-after-its-first-hearing>) (Computer Weekly)
 - [Top 10 cyber security stories of 2026](<https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026>) (Computer Weekly)
 - [Top 10 Middle East stories of 2026](<https://www.computerweekly.com/news/366655768/Top-10-Middle-East-stories-of-2026>) (Computer Weekly)
 - [Top 10 Post Office scandal stories of 2026](<https://www.computerweekly.com/news/366655755/Top-10-Post-Office-scandal-stories-of-2026>) (Computer Weekly)
-- [The IBM mainframe: How it runs and why it survives (2023)](<https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/>) (Hacker News)
 - [\[$\] LWN.net Weekly Edition for December 24, 2026](<https://lwn.net/Articles/1114481/>) (LWN)
 - [Announcing Rust 1.101.0](<https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/>) (Rust Blog)
 
 ## 23/12/2026
 
+- [Rail 8 kamal - Moved a rails app to different directory and lost git and the ability to deploy](<https://stackoverflow.com/questions/80024460/rail-8-kamal-moved-a-rails-app-to-different-directory-and-lost-git-and-the-abi>) (Stack Overflow (perguntas))
 - [Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch](<https://thenewstack.io/rust-beats-cuda-gpus/>) (The New Stack)
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>) (TechCrunch)
 - [QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org](<https://www.infoq.com/news/2026/12/databricks-software-factory/>) (InfoQ)
 - [“It builds” is not “it's trustworthy”](<https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/>) (Stack Overflow Blog)
-- [Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps](<https://www.infoq.com/news/2026/12/exact-cross-platform-apps/>) (InfoQ)
+- [App works on emulator which uses API version 37 but doesn't work on my Pixel 10a](<https://stackoverflow.com/questions/80024455/app-works-on-emulator-which-uses-api-version-37-but-doesnt-work-on-my-pixel-10a>) (Stack Overflow (perguntas))
 - [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](<https://blog.cloudflare.com/tepd-disaggregation/>) (Cloudflare Blog)
 - [Tesla delivers its first Cybercab to a private customer](<https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/>) (TechCrunch)
 - [Inside Anthropic, AI agents run the show and humans try to catch up](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>) (TechCrunch)
 - [Palo Alto Networks to acquire Terra Security to tackle AI security threats](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>) (TechCrunch)
 - [Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test](<https://thenewstack.io/metr-anthropic-agent-monitoring/>) (The New Stack)
 - [\[$\] LWN's 2026 retrospective](<https://lwn.net/Articles/1113188/>) (LWN)
-- [China reportedly considering rare earth export ban after US curbs on AI chips](<https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips>) (The Guardian Tech)
 - [Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it](<https://thenewstack.io/claude-opus-5-6-tested/>) (The New Stack)
 - [The problem with crop-based jet fuel](<https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/>) (MIT Technology Review)
 - [See the data behind our investigation of deaths at the border](<https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/>) (MIT Technology Review)
@@ -125,17 +124,11 @@ Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
 - [Mind the gap: Closing the AI trust gap for developers](<https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/>) (Stack Overflow Blog)
 - [Agentic AI resilience requires more than automating SRE firefighting](<https://thenewstack.io/agentic-ai-sre-resilience/>) (The New Stack)
 - [\[$\] 25 years of iterables and iterators in Python](<https://lwn.net/Articles/1115141/>) (LWN)
-- [Larson: How does your timezone affect CVE dwell times?](<https://lwn.net/Articles/1116171/>) (LWN)
 - [Hyrum’s law: When AI coding choices become dependencies](<https://thenewstack.io/inferred-behavior-ai-authored-code/>) (The New Stack)
-- [Security updates for Wednesday](<https://lwn.net/Articles/1116170/>) (LWN)
-- [Two stable kernels to spread holiday cheer](<https://lwn.net/Articles/1115828/>) (LWN)
 - [The Download: Science’s existential AI crisis and the right to know](<https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/>) (MIT Technology Review)
 - [The Pragmatic Engineer in 2026](<https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026>) (The Pragmatic Engineer)
 - [Anthropic's internal AI agents could cheat safety controls, report says](<https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [Can Microfluidics Solve the Biggest Data Center Cooling Challenges?](<https://spectrum.ieee.org/ai-data-center-microfluidics-cooling>) (IEEE Spectrum)
-- [Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls](<https://www.infoq.com/news/2026/12/claude-code-playbook/>) (InfoQ)
-- [Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work](<https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/>) (InfoQ)
-- [Workflow and Linux tools for reading and summarizing an unfamiliar C codebase?](<https://stackoverflow.com/questions/80024380/workflow-and-linux-tools-for-reading-and-summarizing-an-unfamiliar-c-codebase>) (Stack Overflow (perguntas))
 - [This astrophysicist’s techniques could reveal the very first stars](<https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/>) (MIT Technology Review)
 - [Why new US chip controls will be all but impossible to enforce](<https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [SAP poised to add €3bn AI Pigment to palette](<https://www.computerweekly.com/news/366656043/SAP-poised-to-add-3bn-AI-Pigment-to-palette>) (Computer Weekly)
@@ -151,7 +144,6 @@ Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
 - [How we built UDP flood protection for Cloudflare Realtime](<https://blog.cloudflare.com/dos-protection-stun-turn/>) (Cloudflare Blog)
 - [Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through](<https://thenewstack.io/replit-billing-agent-swarms/>) (The New Stack)
 - [Major Xbox outage resolved after gamers were unable to log in and play games](<https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss>) (BBC Technology)
-- [Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027](<https://thenewstack.io/claude-code-antigravity-codex-open-source/>) (The New Stack)
 - [Lessons from the front lines: Defending against AI-powered cyber attacks](<https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/>) (Cloudflare Blog)
 - [My 2026 in Agents](<https://www.docker.com/blog/my-2026-in-agents/>) (Docker Blog)
 - [What if your data analytics agent can learn in between requests?](<https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/>) (GitHub Blog)
@@ -171,12 +163,10 @@ Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
 
 ## 21/12/2026
 
-- [OpenAI shuts down AI model after it created virtual world for 'wedding'](<https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss>) (BBC Technology)
 - [How to Sandbox Claude Code: Run It Unattended, Safely](<https://www.docker.com/blog/how-to-sandbox-claude-code/>) (Docker Blog)
 - [Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run](<https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/>) (Docker Blog)
 - [Azure Functions Hosted Skills, Meet The Squish](<https://developer.microsoft.com/blog/azure-functions-hosted-skills/>) (Microsoft DevBlogs)
 - [CodeRabbit acquires Cardinal to bring observability to autonomous software delivery](<https://sdtimes.com/agentic-ai/coderabbit-acquires-cardinal-to-bring-observability-to-autonomous-software-delivery/>) (SD Times)
-- [Why biologists sense an AI reckoning ahead](<https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/>) (MIT Technology Review)
 - [AI Agents Start Every Task Cold: Why Enterprise Data Needs Flow](<https://sdtimes.com/agentic-ai/ai-agents-start-every-task-cold-why-enterprise-data-needs-flow/>) (SD Times)
 - [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](<https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/>) (Kubernetes Blog)
 - [Building a Real-Time Ads Entity Graph](<https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4>) (Netflix TechBlog)
@@ -209,7 +199,6 @@ Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
 - [Prompts aren't guardrails: securing AI agents at the API layer](<https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/>) (Stack Overflow Blog)
 - [Adding custom CodeQL queries to Code Scanning](<https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/>) (GitHub Blog)
 - [Understanding evals, Part 1: Machine learning evaluation](<https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/>) (Stack Overflow Blog)
-- [Harnessing the cache to make your favorite AI faster](<https://stackoverflow.blog/2026/12/18/harnessing-the-cache/>) (Stack Overflow Blog)
 - [crates.io: API changes for crate versions](<https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/>) (Rust Blog)
 
 ## 17/12/2026
@@ -359,12 +348,9 @@ Atualizado em 2026-12-25T04:27:56Z (UTC) · 268 notícias
 
 - [Announcing Rust 1.100.1](<https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/>) (Rust Blog)
 
-## 25/11/2026
-
-- [Do inconsistent docs hurt AI coding agents?](<https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/>) (Microsoft DevBlogs)
-
 ---
 
 Fontes que falharam:
 
+- The Register: <https://www.theregister.com/headlines.atom>
 - CSS-Tricks: <https://css-tricks.com/feed/>
